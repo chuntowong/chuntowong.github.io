@@ -1,0 +1,283 @@
+code,name,region,ratio_change,stock_growth,london
+E06000001,Hartlepool,North East,-5.12,9.52,Rest of England
+E06000002,Middlesbrough,North East,-7.16,10.0,Rest of England
+E06000003,Redcar and Cleveland,North East,13.16,6.35,Rest of England
+E06000004,Stockton-on-Tees,North East,-1.54,7.14,Rest of England
+E06000005,Darlington,North East,-7.43,10.2,Rest of England
+E06000006,Halton,North West,7.24,5.36,Rest of England
+E06000007,Warrington,North West,10.45,7.78,Rest of England
+E06000008,Blackburn with Darwen,North West,3.14,6.67,Rest of England
+E06000009,Blackpool,North West,-18.37,4.29,Rest of England
+E06000010,"Kingston upon Hull, City of",Yorkshire and The Humber,3.68,6.84,Rest of England
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,1.82,13.29,Rest of England
+E06000012,North East Lincolnshire,Yorkshire and The Humber,-12.15,2.74,Rest of England
+E06000013,North Lincolnshire,Yorkshire and The Humber,15.35,5.41,Rest of England
+E06000014,York,Yorkshire and The Humber,15.66,5.75,Rest of England
+E06000015,Derby,East Midlands,36.34,6.48,Rest of England
+E06000016,Leicester,East Midlands,49.39,7.81,Rest of England
+E06000017,Rutland,East Midlands,1.66,12.5,Rest of England
+E06000018,Nottingham,East Midlands,36.9,6.87,Rest of England
+E06000019,"Herefordshire, County of",West Midlands,-2.55,8.33,Rest of England
+E06000020,Telford and Wrekin,West Midlands,7.39,18.31,Rest of England
+E06000021,Stoke-on-Trent,West Midlands,8.0,5.31,Rest of England
+E06000022,Bath and North East Somerset,South West,12.55,10.26,Rest of England
+E06000023,"Bristol, City of",South West,28.23,8.33,Rest of England
+E06000024,North Somerset,South West,19.06,9.57,Rest of England
+E06000025,South Gloucestershire,South West,12.93,13.27,Rest of England
+E06000026,Plymouth,South West,9.21,6.96,Rest of England
+E06000027,Torbay,South West,5.58,7.69,Rest of England
+E06000030,Swindon,South West,17.67,10.75,Rest of England
+E06000031,Peterborough,East of England,34.91,15.19,Rest of England
+E06000032,Luton,East of England,24.49,9.09,Rest of England
+E06000033,Southend-on-Sea,East of England,38.43,5.0,Rest of England
+E06000034,Thurrock,East of England,31.41,9.23,Rest of England
+E06000035,Medway,South East,30.82,8.04,Rest of England
+E06000036,Bracknell Forest,South East,26.06,14.58,Rest of England
+E06000037,West Berkshire,South East,9.25,9.09,Rest of England
+E06000038,Reading,South East,1.5,11.94,Rest of England
+E06000039,Slough,South East,27.84,11.54,Rest of England
+E06000040,Windsor and Maidenhead,South East,14.55,8.06,Rest of England
+E06000041,Wokingham,South East,21.55,17.19,Rest of England
+E06000042,Milton Keynes,South East,18.62,17.92,Rest of England
+E06000043,Brighton and Hove,South East,12.2,6.35,Rest of England
+E06000044,Portsmouth,South East,11.11,3.37,Rest of England
+E06000045,Southampton,South East,16.35,6.86,Rest of England
+E06000046,Isle of Wight,South East,9.91,8.7,Rest of England
+E06000047,County Durham,North East,-4.74,6.75,Rest of England
+E06000049,Cheshire East,North West,11.73,13.69,Rest of England
+E06000050,Cheshire West and Chester,North West,0.0,11.33,Rest of England
+E06000051,Shropshire,West Midlands,5.91,10.14,Rest of England
+E06000052,Cornwall,South West,1.04,10.57,Rest of England
+E06000054,Wiltshire,South West,6.05,11.0,Rest of England
+E06000055,Bedford,East of England,22.47,15.71,Rest of England
+E06000056,Central Bedfordshire,East of England,18.76,17.86,Rest of England
+E06000057,Northumberland,North East,-5.42,9.33,Rest of England
+E07000008,Cambridge,East of England,5.93,13.73,Rest of England
+E07000009,East Cambridgeshire,East of England,16.39,10.81,Rest of England
+E07000010,Fenland,East of England,25.87,11.63,Rest of England
+E07000011,Huntingdonshire,East of England,21.08,12.16,Rest of England
+E07000012,South Cambridgeshire,East of England,20.77,15.87,Rest of England
+E07000032,Amber Valley,East Midlands,22.52,7.14,Rest of England
+E07000033,Bolsover,East Midlands,23.68,11.43,Rest of England
+E07000034,Chesterfield,East Midlands,5.84,4.08,Rest of England
+E07000035,Derbyshire Dales,East Midlands,11.15,5.88,Rest of England
+E07000036,Erewash,East Midlands,7.49,3.92,Rest of England
+E07000037,High Peak,East Midlands,12.3,7.32,Rest of England
+E07000038,North East Derbyshire,East Midlands,-1.44,8.89,Rest of England
+E07000039,South Derbyshire,East Midlands,12.22,24.39,Rest of England
+E07000040,East Devon,South West,-14.6,13.64,Rest of England
+E07000041,Exeter,South West,22.62,11.54,Rest of England
+E07000042,Mid Devon,South West,3.0,8.57,Rest of England
+E07000043,North Devon,South West,0.54,11.11,Rest of England
+E07000044,South Hams,South West,7.59,9.09,Rest of England
+E07000045,Teignbridge,South West,11.28,10.0,Rest of England
+E07000046,Torridge,South West,5.85,12.9,Rest of England
+E07000047,West Devon,South West,-10.27,8.0,Rest of England
+E07000061,Eastbourne,South East,24.38,4.17,Rest of England
+E07000062,Hastings,South East,23.27,4.65,Rest of England
+E07000063,Lewes,South East,25.05,9.09,Rest of England
+E07000064,Rother,South East,3.31,4.44,Rest of England
+E07000065,Wealden,South East,0.52,11.94,Rest of England
+E07000066,Basildon,East of England,28.85,5.26,Rest of England
+E07000067,Braintree,East of England,11.72,11.11,Rest of England
+E07000068,Brentwood,East of England,14.84,9.09,Rest of England
+E07000069,Castle Point,East of England,-3.3,2.63,Rest of England
+E07000070,Chelmsford,East of England,4.25,12.5,Rest of England
+E07000071,Colchester,East of England,13.27,11.69,Rest of England
+E07000072,Epping Forest,East of England,5.51,5.45,Rest of England
+E07000073,Harlow,East of England,42.83,13.89,Rest of England
+E07000074,Maldon,East of England,28.67,11.11,Rest of England
+E07000075,Rochford,East of England,14.2,8.57,Rest of England
+E07000076,Tendring,East of England,38.01,10.29,Rest of England
+E07000077,Uttlesford,East of England,6.37,20.59,Rest of England
+E07000078,Cheltenham,South West,7.62,7.41,Rest of England
+E07000079,Cotswold,South West,12.03,14.63,Rest of England
+E07000080,Forest of Dean,South West,25.28,10.81,Rest of England
+E07000081,Gloucester,South West,31.74,9.26,Rest of England
+E07000082,Stroud,South West,18.18,11.76,Rest of England
+E07000083,Tewkesbury,South West,-3.55,21.05,Rest of England
+E07000084,Basingstoke and Deane,South East,15.37,10.96,Rest of England
+E07000085,East Hampshire,South East,2.31,12.0,Rest of England
+E07000086,Eastleigh,South East,10.14,12.96,Rest of England
+E07000087,Fareham,South East,11.32,4.08,Rest of England
+E07000088,Gosport,South East,22.74,2.7,Rest of England
+E07000089,Hart,South East,14.87,16.22,Rest of England
+E07000090,Havant,South East,9.84,7.55,Rest of England
+E07000091,New Forest,South East,20.19,3.7,Rest of England
+E07000092,Rushmoor,South East,20.69,10.53,Rest of England
+E07000093,Test Valley,South East,6.23,15.69,Rest of England
+E07000094,Winchester,South East,18.68,16.0,Rest of England
+E07000095,Broxbourne,East of England,24.2,7.5,Rest of England
+E07000096,Dacorum,East of England,36.06,7.94,Rest of England
+E07000098,Hertsmere,East of England,-1.58,9.52,Rest of England
+E07000099,North Hertfordshire,East of England,30.9,7.14,Rest of England
+E07000102,Three Rivers,East of England,13.05,5.41,Rest of England
+E07000103,Watford,East of England,25.6,12.82,Rest of England
+E07000105,Ashford,South East,6.21,15.69,Rest of England
+E07000106,Canterbury,South East,3.58,7.69,Rest of England
+E07000107,Dartford,South East,22.68,19.05,Rest of England
+E07000108,Dover,South East,3.65,9.62,Rest of England
+E07000109,Gravesham,South East,30.72,7.14,Rest of England
+E07000110,Maidstone,South East,10.42,16.18,Rest of England
+E07000111,Sevenoaks,South East,25.07,6.12,Rest of England
+E07000112,Folkestone and Hythe,South East,18.39,8.0,Rest of England
+E07000113,Swale,South East,26.91,15.0,Rest of England
+E07000114,Thanet,South East,1.11,7.58,Rest of England
+E07000115,Tonbridge and Malling,South East,26.3,11.76,Rest of England
+E07000116,Tunbridge Wells,South East,13.68,8.16,Rest of England
+E07000117,Burnley,North West,7.32,7.5,Rest of England
+E07000118,Chorley,North West,3.81,10.42,Rest of England
+E07000119,Fylde,North West,1.69,10.53,Rest of England
+E07000120,Hyndburn,North West,12.07,5.56,Rest of England
+E07000121,Lancaster,North West,9.06,8.2,Rest of England
+E07000122,Pendle,North West,26.01,5.0,Rest of England
+E07000123,Preston,North West,-4.5,13.33,Rest of England
+E07000124,Ribble Valley,North West,-7.5,15.38,Rest of England
+E07000125,Rossendale,North West,6.43,6.45,Rest of England
+E07000126,South Ribble,North West,-13.91,8.33,Rest of England
+E07000127,West Lancashire,North West,-5.1,8.16,Rest of England
+E07000128,Wyre,North West,-5.14,9.8,Rest of England
+E07000129,Blaby,East Midlands,15.64,12.5,Rest of England
+E07000130,Charnwood,East Midlands,27.55,11.27,Rest of England
+E07000131,Harborough,East Midlands,26.86,21.62,Rest of England
+E07000132,Hinckley and Bosworth,East Midlands,34.38,10.42,Rest of England
+E07000133,Melton,East Midlands,4.57,13.64,Rest of England
+E07000134,North West Leicestershire,East Midlands,18.87,19.51,Rest of England
+E07000135,Oadby and Wigston,East Midlands,27.46,4.35,Rest of England
+E07000136,Boston,East Midlands,3.17,10.34,Rest of England
+E07000137,East Lindsey,East Midlands,20.14,25.0,Rest of England
+E07000138,Lincoln,East Midlands,4.9,4.55,Rest of England
+E07000139,North Kesteven,East Midlands,10.46,12.24,Rest of England
+E07000140,South Holland,East Midlands,10.64,12.82,Rest of England
+E07000141,South Kesteven,East Midlands,-1.68,9.84,Rest of England
+E07000142,West Lindsey,East Midlands,6.44,14.63,Rest of England
+E07000143,Breckland,East of England,7.97,11.86,Rest of England
+E07000144,Broadland,East of England,3.84,10.71,Rest of England
+E07000145,Great Yarmouth,East of England,18.49,8.7,Rest of England
+E07000146,King's Lynn and West Norfolk,East of England,21.65,2.7,Rest of England
+E07000147,North Norfolk,East of England,13.37,7.41,Rest of England
+E07000148,Norwich,East of England,2.32,7.81,Rest of England
+E07000149,South Norfolk,East of England,5.84,17.54,Rest of England
+E07000170,Ashfield,East Midlands,12.47,7.41,Rest of England
+E07000171,Bassetlaw,East Midlands,10.22,14.0,Rest of England
+E07000172,Broxtowe,East Midlands,42.81,6.12,Rest of England
+E07000173,Gedling,East Midlands,56.26,5.77,Rest of England
+E07000174,Mansfield,East Midlands,3.02,8.33,Rest of England
+E07000175,Newark and Sherwood,East Midlands,-0.62,11.54,Rest of England
+E07000176,Rushcliffe,East Midlands,39.35,14.58,Rest of England
+E07000177,Cherwell,South East,2.33,21.67,Rest of England
+E07000178,Oxford,South East,9.79,3.45,Rest of England
+E07000179,South Oxfordshire,South East,-6.66,17.24,Rest of England
+E07000180,Vale of White Horse,South East,8.24,23.08,Rest of England
+E07000181,West Oxfordshire,South East,0.88,17.39,Rest of England
+E07000192,Cannock Chase,West Midlands,18.64,9.52,Rest of England
+E07000193,East Staffordshire,West Midlands,6.13,12.0,Rest of England
+E07000194,Lichfield,West Midlands,1.48,11.36,Rest of England
+E07000195,Newcastle-under-Lyme,West Midlands,10.19,3.64,Rest of England
+E07000196,South Staffordshire,West Midlands,10.59,6.52,Rest of England
+E07000197,Stafford,West Midlands,9.21,10.34,Rest of England
+E07000198,Staffordshire Moorlands,West Midlands,42.25,2.27,Rest of England
+E07000199,Tamworth,West Midlands,12.5,9.38,Rest of England
+E07000200,Babergh,East of England,9.21,10.0,Rest of England
+E07000202,Ipswich,East of England,25.49,3.33,Rest of England
+E07000203,Mid Suffolk,East of England,-2.6,13.95,Rest of England
+E07000207,Elmbridge,South East,13.45,5.26,Rest of England
+E07000208,Epsom and Ewell,South East,2.95,6.45,Rest of England
+E07000209,Guildford,South East,-0.46,7.02,Rest of England
+E07000210,Mole Valley,South East,23.94,8.11,Rest of England
+E07000211,Reigate and Banstead,South East,13.29,10.34,Rest of England
+E07000212,Runnymede,South East,21.75,11.43,Rest of England
+E07000213,Spelthorne,South East,27.68,7.32,Rest of England
+E07000214,Surrey Heath,South East,8.34,11.43,Rest of England
+E07000215,Tandridge,South East,-5.03,8.57,Rest of England
+E07000216,Waverley,South East,-2.67,9.62,Rest of England
+E07000217,Woking,South East,-15.19,7.14,Rest of England
+E07000218,North Warwickshire,West Midlands,-3.02,11.11,Rest of England
+E07000219,Nuneaton and Bedworth,West Midlands,19.25,10.91,Rest of England
+E07000220,Rugby,West Midlands,28.52,18.18,Rest of England
+E07000221,Stratford-on-Avon,West Midlands,9.82,19.64,Rest of England
+E07000222,Warwick,West Midlands,11.41,13.11,Rest of England
+E07000223,Adur,South East,-1.96,3.57,Rest of England
+E07000224,Arun,South East,-9.44,9.72,Rest of England
+E07000225,Chichester,South East,10.69,12.73,Rest of England
+E07000226,Crawley,South East,8.7,6.82,Rest of England
+E07000227,Horsham,South East,-0.26,13.79,Rest of England
+E07000228,Mid Sussex,South East,1.91,13.11,Rest of England
+E07000229,Worthing,South East,13.05,6.12,Rest of England
+E07000234,Bromsgrove,West Midlands,8.05,7.5,Rest of England
+E07000235,Malvern Hills,West Midlands,13.77,11.76,Rest of England
+E07000236,Redditch,West Midlands,14.53,5.56,Rest of England
+E07000237,Worcester,West Midlands,7.35,9.09,Rest of England
+E07000238,Wychavon,West Midlands,10.18,14.81,Rest of England
+E07000239,Wyre Forest,West Midlands,-0.69,6.52,Rest of England
+E07000240,St Albans,East of England,15.76,6.78,Rest of England
+E07000241,Welwyn Hatfield,East of England,5.92,8.7,Rest of England
+E07000242,East Hertfordshire,East of England,7.2,13.33,Rest of England
+E07000243,Stevenage,East of England,44.03,5.56,Rest of England
+E08000001,Bolton,North West,23.45,4.92,Rest of England
+E08000002,Bury,North West,21.23,3.66,Rest of England
+E08000003,Manchester,North West,39.35,11.06,Rest of England
+E08000004,Oldham,North West,9.42,5.32,Rest of England
+E08000005,Rochdale,North West,15.61,7.69,Rest of England
+E08000006,Salford,North West,38.34,20.91,Rest of England
+E08000007,Stockport,North West,29.41,4.72,Rest of England
+E08000008,Tameside,North West,13.81,4.95,Rest of England
+E08000009,Trafford,North West,37.47,6.19,Rest of England
+E08000010,Wigan,North West,11.03,7.75,Rest of England
+E08000011,Knowsley,North West,16.29,12.5,Rest of England
+E08000012,Liverpool,North West,8.74,8.37,Rest of England
+E08000013,St. Helens,North West,12.17,6.17,Rest of England
+E08000014,Sefton,North West,3.7,4.76,Rest of England
+E08000015,Wirral,North West,13.37,4.79,Rest of England
+E08000017,Doncaster,Yorkshire and The Humber,6.9,9.09,Rest of England
+E08000018,Rotherham,Yorkshire and The Humber,17.94,7.02,Rest of England
+E08000021,Newcastle upon Tyne,North East,-3.07,9.92,Rest of England
+E08000022,North Tyneside,North East,-6.15,6.25,Rest of England
+E08000023,South Tyneside,North East,5.36,4.29,Rest of England
+E08000024,Sunderland,North East,0.72,7.26,Rest of England
+E08000025,Birmingham,West Midlands,17.77,7.03,Rest of England
+E08000026,Coventry,West Midlands,22.11,9.63,Rest of England
+E08000027,Dudley,West Midlands,8.5,4.41,Rest of England
+E08000028,Sandwell,West Midlands,33.4,5.43,Rest of England
+E08000029,Solihull,West Midlands,20.39,7.87,Rest of England
+E08000030,Walsall,West Midlands,19.23,5.31,Rest of England
+E08000031,Wolverhampton,West Midlands,15.23,6.48,Rest of England
+E08000032,Bradford,Yorkshire and The Humber,-0.78,6.67,Rest of England
+E08000033,Calderdale,Yorkshire and The Humber,-3.73,4.3,Rest of England
+E08000034,Kirklees,Yorkshire and The Humber,9.53,4.37,Rest of England
+E08000035,Leeds,Yorkshire and The Humber,13.82,8.88,Rest of England
+E08000036,Wakefield,Yorkshire and The Humber,9.68,10.74,Rest of England
+E08000037,Gateshead,North East,1.07,2.15,Rest of England
+E09000001,City of London,London,-0.97,33.33,London
+E09000002,Barking and Dagenham,London,64.01,11.11,London
+E09000003,Barnet,London,29.6,13.19,London
+E09000004,Bexley,London,26.23,5.21,London
+E09000005,Brent,London,13.5,17.39,London
+E09000006,Bromley,London,1.1,4.38,London
+E09000007,Camden,London,-7.92,7.84,London
+E09000008,Croydon,London,20.45,12.67,London
+E09000009,Ealing,London,3.35,11.45,London
+E09000010,Enfield,London,9.22,4.84,London
+E09000011,Greenwich,London,20.06,15.89,London
+E09000012,Hackney,London,-6.78,12.26,London
+E09000013,Hammersmith and Fulham,London,-14.52,16.67,London
+E09000014,Haringey,London,12.6,9.35,London
+E09000015,Harrow,London,7.12,10.23,London
+E09000016,Havering,London,22.33,7.92,London
+E09000017,Hillingdon,London,41.24,9.26,London
+E09000018,Hounslow,London,24.05,13.13,London
+E09000019,Islington,London,-10.08,7.92,London
+E09000020,Kensington and Chelsea,London,-26.4,4.65,London
+E09000021,Kingston upon Thames,London,13.3,7.58,London
+E09000022,Lambeth,London,-2.78,8.82,London
+E09000023,Lewisham,London,12.09,9.02,London
+E09000024,Merton,London,2.27,6.02,London
+E09000025,Newham,London,4.53,23.15,London
+E09000026,Redbridge,London,39.45,4.85,London
+E09000027,Richmond upon Thames,London,4.28,3.61,London
+E09000028,Southwark,London,-2.62,14.06,London
+E09000029,Sutton,London,10.82,7.41,London
+E09000030,Tower Hamlets,London,-5.09,27.93,London
+E09000031,Waltham Forest,London,13.32,11.0,London
+E09000032,Wandsworth,London,-4.96,13.77,London
+E09000033,Westminster,London,-14.76,9.92,London

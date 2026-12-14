@@ -1,0 +1,262 @@
+region,year,ratio
+East Midlands,1997,3.01
+East Midlands,1998,3.13
+East Midlands,1999,3.32
+East Midlands,2000,3.43
+East Midlands,2001,3.62
+East Midlands,2002,4.03
+East Midlands,2003,5.11
+East Midlands,2004,5.96
+East Midlands,2005,6.17
+East Midlands,2006,6.19
+East Midlands,2007,6.47
+East Midlands,2008,6.18
+East Midlands,2009,5.68
+East Midlands,2010,5.89
+East Midlands,2011,5.89
+East Midlands,2012,5.83
+East Midlands,2013,5.71
+East Midlands,2014,5.99
+East Midlands,2015,6.4
+East Midlands,2016,6.37
+East Midlands,2017,6.75
+East Midlands,2018,6.7
+East Midlands,2019,6.67
+East Midlands,2020,6.89
+East Midlands,2021,7.83
+East Midlands,2022,7.56
+East Midlands,2023,7.46
+East Midlands,2024,7.11
+East Midlands,2025,6.97
+East of England,1997,3.81
+East of England,1998,3.82
+East of England,1999,4.0
+East of England,2000,4.52
+East of England,2001,4.94
+East of England,2002,5.96
+East of England,2003,6.71
+East of England,2004,7.34
+East of England,2005,7.48
+East of England,2006,7.69
+East of England,2007,8.06
+East of England,2008,7.86
+East of England,2009,7.3
+East of England,2010,7.62
+East of England,2011,7.53
+East of England,2012,7.45
+East of England,2013,7.36
+East of England,2014,7.87
+East of England,2015,8.43
+East of England,2016,9.27
+East of England,2017,10.03
+East of England,2018,10.05
+East of England,2019,9.54
+East of England,2020,9.61
+East of England,2021,10.66
+East of England,2022,10.48
+East of England,2023,10.33
+East of England,2024,9.42
+East of England,2025,9.18
+London,1997,4.17
+London,1998,4.92
+London,1999,5.04
+London,2000,5.73
+London,2001,6.52
+London,2002,7.14
+London,2003,8.17
+London,2004,8.21
+London,2005,8.58
+London,2006,8.53
+London,2007,9.0
+London,2008,9.16
+London,2009,8.03
+London,2010,8.78
+London,2011,8.89
+London,2012,9.34
+London,2013,10.17
+London,2014,11.87
+London,2015,13.0
+London,2016,14.33
+London,2017,14.83
+London,2018,14.63
+London,2019,14.41
+London,2020,13.41
+London,2021,14.79
+London,2022,13.86
+London,2023,13.75
+London,2024,12.26
+London,2025,12.22
+North East,1997,2.67
+North East,1998,2.64
+North East,1999,2.73
+North East,2000,2.69
+North East,2001,2.61
+North East,2002,2.81
+North East,2003,3.51
+North East,2004,4.4
+North East,2005,4.74
+North East,2006,5.3
+North East,2007,5.44
+North East,2008,5.27
+North East,2009,4.91
+North East,2010,5.18
+North East,2011,4.45
+North East,2012,4.67
+North East,2013,4.62
+North East,2014,4.7
+North East,2015,4.7
+North East,2016,4.93
+North East,2017,5.12
+North East,2018,5.02
+North East,2019,4.68
+North East,2020,4.84
+North East,2021,5.38
+North East,2022,4.83
+North East,2023,4.9
+North East,2024,4.72
+North East,2025,4.67
+North West,1997,2.72
+North West,1998,2.7
+North West,1999,2.79
+North West,2000,2.69
+North West,2001,2.8
+North West,2002,3.04
+North West,2003,3.67
+North West,2004,4.61
+North West,2005,5.1
+North West,2006,5.56
+North West,2007,5.9
+North West,2008,5.59
+North West,2009,5.09
+North West,2010,5.41
+North West,2011,4.99
+North West,2012,5.02
+North West,2013,5.04
+North West,2014,5.32
+North West,2015,5.18
+North West,2016,5.2
+North West,2017,5.39
+North West,2018,5.53
+North West,2019,5.46
+North West,2020,5.44
+North West,2021,6.4
+North West,2022,6.27
+North West,2023,5.97
+North West,2024,5.9
+North West,2025,5.94
+South East,1997,4.17
+South East,1998,4.47
+South East,1999,4.85
+South East,2000,5.32
+South East,2001,6.06
+South East,2002,6.68
+South East,2003,7.43
+South East,2004,7.99
+South East,2005,8.19
+South East,2006,8.52
+South East,2007,8.95
+South East,2008,8.75
+South East,2009,7.6
+South East,2010,8.36
+South East,2011,8.14
+South East,2012,8.09
+South East,2013,8.43
+South East,2014,8.9
+South East,2015,9.38
+South East,2016,10.57
+South East,2017,10.82
+South East,2018,10.88
+South East,2019,10.4
+South East,2020,10.44
+South East,2021,11.32
+South East,2022,11.31
+South East,2023,10.93
+South East,2024,9.95
+South East,2025,9.85
+South West,1997,3.78
+South West,1998,4.04
+South West,1999,4.17
+South West,2000,4.58
+South West,2001,4.96
+South West,2002,6.03
+South West,2003,7.56
+South West,2004,8.2
+South West,2005,8.48
+South West,2006,8.66
+South West,2007,8.73
+South West,2008,8.59
+South West,2009,7.59
+South West,2010,8.24
+South West,2011,8.0
+South West,2012,7.82
+South West,2013,7.56
+South West,2014,7.94
+South West,2015,8.41
+South West,2016,8.59
+South West,2017,8.92
+South West,2018,8.98
+South West,2019,9.12
+South West,2020,9.02
+South West,2021,10.34
+South West,2022,9.78
+South West,2023,9.41
+South West,2024,8.62
+South West,2025,8.22
+West Midlands,1997,3.2
+West Midlands,1998,3.23
+West Midlands,1999,3.5
+West Midlands,2000,3.66
+West Midlands,2001,3.71
+West Midlands,2002,4.43
+West Midlands,2003,5.03
+West Midlands,2004,6.21
+West Midlands,2005,6.14
+West Midlands,2006,6.52
+West Midlands,2007,6.82
+West Midlands,2008,6.53
+West Midlands,2009,5.9
+West Midlands,2010,6.28
+West Midlands,2011,6.04
+West Midlands,2012,5.86
+West Midlands,2013,6.05
+West Midlands,2014,6.18
+West Midlands,2015,6.58
+West Midlands,2016,6.36
+West Midlands,2017,6.68
+West Midlands,2018,6.94
+West Midlands,2019,6.8
+West Midlands,2020,7.04
+West Midlands,2021,7.61
+West Midlands,2022,7.38
+West Midlands,2023,7.26
+West Midlands,2024,6.97
+West Midlands,2025,6.93
+Yorkshire and The Humber,1997,2.7
+Yorkshire and The Humber,1998,2.66
+Yorkshire and The Humber,1999,2.7
+Yorkshire and The Humber,2000,2.62
+Yorkshire and The Humber,2001,2.64
+Yorkshire and The Humber,2002,2.86
+Yorkshire and The Humber,2003,3.56
+Yorkshire and The Humber,2004,4.38
+Yorkshire and The Humber,2005,4.86
+Yorkshire and The Humber,2006,5.49
+Yorkshire and The Humber,2007,5.59
+Yorkshire and The Humber,2008,5.4
+Yorkshire and The Humber,2009,4.91
+Yorkshire and The Humber,2010,5.22
+Yorkshire and The Humber,2011,4.77
+Yorkshire and The Humber,2012,4.87
+Yorkshire and The Humber,2013,4.87
+Yorkshire and The Humber,2014,4.96
+Yorkshire and The Humber,2015,5.07
+Yorkshire and The Humber,2016,5.0
+Yorkshire and The Humber,2017,5.39
+Yorkshire and The Humber,2018,5.25
+Yorkshire and The Humber,2019,5.22
+Yorkshire and The Humber,2020,5.3
+Yorkshire and The Humber,2021,5.94
+Yorkshire and The Humber,2022,5.72
+Yorkshire and The Humber,2023,5.46
+Yorkshire and The Humber,2024,5.44
+Yorkshire and The Humber,2025,5.51
