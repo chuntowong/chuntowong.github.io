@@ -1,0 +1,184 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_prices_earnings.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "value": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "baseYear",
+      "value": 1997,
+      "bind": {
+        "input": "range",
+        "min": 1997,
+        "max": 2020,
+        "step": 1,
+        "name": "Base year "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "calculate": "datum.year == baseYear ? datum.value : null",
+      "as": "base_value"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "max",
+          "field": "base_value",
+          "as": "base"
+        }
+      ],
+      "groupby": [
+        "series"
+      ]
+    },
+    {
+      "calculate": "datum.value / datum.base * 100",
+      "as": "index"
+    },
+    {
+      "filter": "datum.year >= baseYear"
+    },
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    }
+  ],
+  "width": 480,
+  "height": 280,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": {
+      "expr": "'House prices and earnings in England, ' + baseYear + ' = 100'"
+    },
+    "subtitle": [
+      "Median price of existing homes and median full-time earnings, as an index. Move the slider to change the base year",
+      "Source: ONS"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "index",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ]
+      }
+    },
+    "color": {
+      "field": "series",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "House prices",
+          "Earnings"
+        ],
+        "range": [
+          "#E0112b",
+          "#363E86"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          3
+        ],
+        "color": "#999"
+      },
+      "encoding": {
+        "y": {
+          "datum": 100
+        },
+        "x": null,
+        "color": null
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "tooltip": [
+          {
+            "field": "series",
+            "title": "Series"
+          },
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "index",
+            "title": "Index",
+            "format": ".0f"
+          },
+          {
+            "field": "value",
+            "title": "£",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 11
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "aggregate": "max"
+        },
+        "y": {
+          "field": "index",
+          "type": "quantitative",
+          "aggregate": {
+            "argmax": "date"
+          }
+        },
+        "text": {
+          "field": "series",
+          "type": "nominal",
+          "aggregate": {
+            "argmax": "date"
+          }
+        }
+      }
+    }
+  ]
+}

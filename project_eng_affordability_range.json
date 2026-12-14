@@ -1,0 +1,119 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Chart 2. The spread of affordability across England's councils each year: outer band 10th to 90th percentile, inner band 25th to 75th, line the median council. Percentiles calculated in pandas (Week 8). ONS data.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_ratio_range.csv",
+    "format": {
+      "parse": {
+        "year": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    }
+  ],
+  "width": 480,
+  "height": 280,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "England: house prices compared with earnings, by council",
+    "subtitle": [
+      "Median price of existing homes divided by median full-time earnings. Line: middle council. Bands: middle half and middle 80% of councils",
+      "Source: ONS, house price (existing dwellings) to workplace-based earnings ratio"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "color": "#363E86",
+        "opacity": 0.15
+      },
+      "encoding": {
+        "y": {
+          "field": "p10",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ],
+            "labelExpr": "datum.value + '×'"
+          }
+        },
+        "y2": {
+          "field": "p90"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "area",
+        "color": "#363E86",
+        "opacity": 0.3
+      },
+      "encoding": {
+        "y": {
+          "field": "p25",
+          "type": "quantitative"
+        },
+        "y2": {
+          "field": "p75"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#363E86",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "y": {
+          "field": "median",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "median",
+            "title": "Middle council",
+            "format": ".1f"
+          },
+          {
+            "field": "p10",
+            "title": "10th percentile",
+            "format": ".1f"
+          },
+          {
+            "field": "p90",
+            "title": "90th percentile",
+            "format": ".1f"
+          }
+        ]
+      }
+    }
+  ]
+}

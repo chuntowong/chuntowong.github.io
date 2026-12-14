@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" type="text/css" href="Example3.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Devolution Dashboard</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <style>
+        /* Six charts in a grid: 2 columns x 3 rows */
+        #charts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        #charts figure {
+            margin: 0;
+            overflow-x: auto;
+        }
+        /* On a phone, one chart per row (Week 5: CSS media queries) */
+        @media (max-width: 700px) {
+            #charts {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <p><a href="index.html">Home</a> | <a href="portfolio.html">Portfolio</a></p>
+
+    <h1 class="big" style="margin-bottom: 0px;">
+        Devolution Dashboard
+    </h1>
+    <p style="margin-top: 0px; color: darkblue">
+        Chun To Wong | <a href="https://www.linkedin.com/in/chun-to-wong/">LinkedIn</a> | <a
+            href="https://www.github.com/chuntowong">GitHub</a>
+    </p>
+
+    <section>
+        <div class="chart-description">
+            <p>
+                [Write your text here]
+            </p>
+            <p>
+                <a href="[Paste your public Colab link here]">Colab notebook: downloading the six series with a loop</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Six empty places for charts, with ids c1 to c6 -->
+    <div id="charts">
+        <figure id="c1"></figure>
+        <figure id="c2"></figure>
+        <figure id="c3"></figure>
+        <figure id="c4"></figure>
+        <figure id="c5"></figure>
+        <figure id="c6"></figure>
+    </div>
+
+    <script>
+        // 1. A template chart: the same for every chart, except the data link and the title
+        let templateSpec = {
+            "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+            "title": {
+                "text": "",
+                "subtitle": "ILO unemployment rate, %. Source: ONS (LMS)",
+                "anchor": "start",
+                "subtitleFontSize": 10,
+                "subtitleColor": "grey"
+            },
+            "view": {"stroke": "transparent"},
+            "data": {"url": ""},
+            "width": 300,
+            "height": 160,
+            "mark": {"type": "line", "color": "#363E86", "strokeWidth": 1.5},
+            "encoding": {
+                "x": {"field": "date", "type": "temporal", "title": null, "axis": {"grid": false}},
+                "y": {"field": "value", "type": "quantitative", "title": null,
+                      "scale": {"domain": [0, 15]},
+                      "axis": {"gridDash": [2, 4], "labelExpr": "datum.value + '%'"}}
+            }
+        };
+
+        // 2. The lists to loop over: ONS series IDs, and the area each one covers
+        let seriesCodes = ["YCNN", "YCNM", "ZSFB", "YCNI", "YCNC", "YCNG"];
+        let seriesNames = ["Scotland", "Wales", "Northern Ireland", "London", "North East", "West Midlands"];
+
+        // 3. Where the data files are: the "data" folder next to this page
+        let baseUrl = "data/";
+
+        // 4. The loop: one chart per series
+        for (let i = 0; i < seriesCodes.length; i++) {
+            let spec = structuredClone(templateSpec);
+            spec.data.url = `${baseUrl}unemp_${seriesCodes[i]}.json`;
+            spec.title.text = seriesNames[i];
+            console.log(spec.data.url);
+            vegaEmbed(`#c${i + 1}`, spec);
+        }
+    </script>
+</body>
+
+</html>

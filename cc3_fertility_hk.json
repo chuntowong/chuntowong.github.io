@@ -1,0 +1,118 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC3 chart 1. Live chart from the World Bank API: Hong Kong total fertility rate (SP.DYN.TFRT.IN). 'property': '[1]' picks the data out of the [metadata, data] response; per_page=100 gets every year; the filter removes empty years. A rule layer marks the replacement rate (2.1).",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/hkg/indicator/SP.DYN.TFRT.IN?format=json&per_page=100",
+    "format": {
+      "property": "[1]"
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.value != null"
+    }
+  ],
+  "width": 400,
+  "height": 280,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Hong Kong: total fertility rate",
+    "subtitle": [
+      "Births per woman. Dashed line: replacement level (2.1)",
+      "Source: World Bank API"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#363E86",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ]
+          },
+          "scale": {
+            "domain": [
+              0,
+              6
+            ]
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "y": 2.1
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          2
+        ],
+        "color": "grey"
+      },
+      "encoding": {
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "y": 2.1,
+            "label": "Replacement level"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dy": -7,
+        "color": "grey",
+        "fontSize": 10
+      },
+      "encoding": {
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        },
+        "x": {
+          "value": 400
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ]
+}

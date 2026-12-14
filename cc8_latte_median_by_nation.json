@@ -1,0 +1,88 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC8 chart 2. Median latte price each year in the four UK nations, 2017 to 2025. Years with fewer than 30 prices are left out (Northern Ireland in 2017, 2018 and 2020). Legend on top, as the lines end close together.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/cc8_latte_median_by_nation.csv",
+    "format": {
+      "parse": {
+        "year": "date:'%Y'"
+      }
+    }
+  },
+  "width": 400,
+  "height": 260,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Median price of a latte, by UK nation",
+    "subtitle": [
+      "£, 2017 to 2025. Years with fewer than 30 prices left out",
+      "Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false,
+        "format": "%Y"
+      }
+    },
+    "y": {
+      "field": "median",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          2,
+          4.5
+        ]
+      },
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ],
+        "labelExpr": "'£' + format(datum.value, '.2f')"
+      }
+    },
+    "color": {
+      "field": "nation",
+      "type": "nominal",
+      "legend": {
+        "title": null,
+        "orient": "top",
+        "direction": "horizontal"
+      },
+      "scale": {
+        "domain": [
+          "England",
+          "Scotland",
+          "Wales",
+          "Northern Ireland"
+        ],
+        "range": [
+          "#A7B4BB",
+          "#363E86",
+          "#E0112b",
+          "#159382"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2,
+        "point": true
+      }
+    }
+  ]
+}

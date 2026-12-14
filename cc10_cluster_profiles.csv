@@ -1,0 +1,25 @@
+group,indicator,z,councils
+Group 1,GDP per head (£),1.3545891760362707,11
+Group 2,GDP per head (£),-0.11123648978349661,14
+Group 3,GDP per head (£),-0.3169753345613957,7
+Group 4,GDP per head (£),-0.5854917230263196,19
+Group 1,Productivity (index),0.8377205529373442,11
+Group 2,Productivity (index),0.5632978368913472,14
+Group 3,Productivity (index),-0.21219761914373078,7
+Group 4,Productivity (index),-0.8218796034096567,19
+Group 1,Median pay (£ a year),0.20267557753250068,11
+Group 2,Median pay (£ a year),0.8707429357688692,14
+Group 3,Median pay (£ a year),-0.31470003881624703,7
+Group 4,Median pay (£ a year),-0.6429964306267298,19
+Group 1,Unemployment (%),0.15194694028423988,11
+Group 2,Unemployment (%),-0.38316486690314017,14
+Group 3,Unemployment (%),1.3491511900316973,7
+Group 4,Unemployment (%),-0.3026929756160285,19
+Group 1,Aged 65+ (%),-1.1735123886690673,11
+Group 2,Aged 65+ (%),0.1327090018280063,14
+Group 3,Aged 65+ (%),-0.11036757238068191,7
+Group 4,Aged 65+ (%),0.6222780661280233,19
+Group 1,High anxiety (%),0.4198067733547418,11
+Group 2,High anxiety (%),-0.9838944634422431,14
+Group 3,High anxiety (%),1.4249798652500834,7
+Group 4,High anxiety (%),-0.04306374081374816,19

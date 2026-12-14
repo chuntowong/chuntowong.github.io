@@ -1,0 +1,116 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Intro chart. England's median house price divided by median earnings, 1997 to 2025 (ONS Table 1c). A basic line chart (Weeks 1-2); the label on the last point uses argmax (Week 4).",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_national.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "ratio": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    },
+    {
+      "calculate": "format(datum.ratio, '.1f') + '×'",
+      "as": "label"
+    }
+  ],
+  "width": 480,
+  "height": 260,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "How many years of earnings does a home cost in England?",
+    "subtitle": [
+      "Median price of existing homes divided by median full-time earnings, 1997 to 2025",
+      "Source: ONS"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "ratio",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "zero": true
+      },
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ],
+        "labelExpr": "datum.value + '×'"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#363E86",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "ratio",
+            "title": "Price ÷ earnings",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "color": "#363E86"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "aggregate": "max"
+        },
+        "y": {
+          "field": "ratio",
+          "type": "quantitative",
+          "aggregate": {
+            "argmax": "date"
+          }
+        },
+        "text": {
+          "field": "label",
+          "type": "nominal",
+          "aggregate": {
+            "argmax": "date"
+          }
+        }
+      }
+    }
+  ]
+}

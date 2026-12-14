@@ -1,0 +1,483 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC4 chart 1: a rough re-creation of Tufte's 'worst graphic' (Lecture 2), data typed in from the slide. Two blocks on one chart with a fake broken y-axis (values shifted, labels put back with a ternary labelExpr). Shifted bands behind each area imitate the 3D effect.",
+  "data": {
+    "values": [
+      {
+        "year": 1972,
+        "under25": 72.0,
+        "over25": 28.0
+      },
+      {
+        "year": 1973,
+        "under25": 70.8,
+        "over25": 29.2
+      },
+      {
+        "year": 1974,
+        "under25": 67.2,
+        "over25": 32.8
+      },
+      {
+        "year": 1975,
+        "under25": 66.4,
+        "over25": 33.6
+      },
+      {
+        "year": 1976,
+        "under25": 67.0,
+        "over25": 33.0
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "datum.under25 - 58",
+      "as": "u"
+    },
+    {
+      "calculate": "datum.over25 - 28",
+      "as": "o"
+    },
+    {
+      "calculate": "datum.u - 1.6",
+      "as": "u_side"
+    },
+    {
+      "calculate": "datum.o + 1.2",
+      "as": "o_side"
+    },
+    {
+      "calculate": "datum.year - 0.12",
+      "as": "year_side"
+    }
+  ],
+  "width": 260,
+  "height": 440,
+  "background": "#fbf7e8",
+  "view": {
+    "stroke": "black"
+  },
+  "title": {
+    "text": "AGE STRUCTURE OF COLLEGE ENROLLMENT",
+    "fontSize": 10,
+    "anchor": "middle"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "color": "#3f9b4f",
+        "interpolate": "monotone",
+        "stroke": "black",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "year_side",
+          "type": "quantitative"
+        },
+        "y": {
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              14
+            ]
+          },
+          "axis": {
+            "title": "Percent of total enrollment",
+            "titleFontSize": 9,
+            "grid": false,
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "labelExpr": "datum.value < 7 ? datum.value + 28 : datum.value + 58",
+            "labelOverlap": false,
+            "tickCount": 15
+          },
+          "field": "u_side"
+        },
+        "y2": {
+          "field": "u"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "area",
+        "color": "#f3ea4a",
+        "interpolate": "monotone",
+        "stroke": "black",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1972,
+              1976
+            ]
+          },
+          "axis": {
+            "values": [
+              1972,
+              1973,
+              1974,
+              1975,
+              1976
+            ],
+            "format": "d",
+            "grid": false
+          }
+        },
+        "y": {
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              14
+            ]
+          },
+          "axis": {
+            "title": "Percent of total enrollment",
+            "titleFontSize": 9,
+            "grid": false,
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "labelExpr": "datum.value < 7 ? datum.value + 28 : datum.value + 58",
+            "labelOverlap": false,
+            "tickCount": 15
+          },
+          "field": "u"
+        },
+        "y2": {
+          "datum": 14
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "area",
+        "color": "#4a8fd8",
+        "interpolate": "monotone",
+        "stroke": "black",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "year_side",
+          "type": "quantitative"
+        },
+        "y": {
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              14
+            ]
+          },
+          "axis": {
+            "title": "Percent of total enrollment",
+            "titleFontSize": 9,
+            "grid": false,
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "labelExpr": "datum.value < 7 ? datum.value + 28 : datum.value + 58",
+            "labelOverlap": false,
+            "tickCount": 15
+          },
+          "field": "o"
+        },
+        "y2": {
+          "field": "o_side"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "area",
+        "color": "#e8473f",
+        "interpolate": "monotone",
+        "stroke": "black",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1972,
+              1976
+            ]
+          },
+          "axis": {
+            "values": [
+              1972,
+              1973,
+              1974,
+              1975,
+              1976
+            ],
+            "format": "d",
+            "grid": false
+          }
+        },
+        "y": {
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              14
+            ]
+          },
+          "axis": {
+            "title": "Percent of total enrollment",
+            "titleFontSize": 9,
+            "grid": false,
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "labelExpr": "datum.value < 7 ? datum.value + 28 : datum.value + 58",
+            "labelOverlap": false,
+            "tickCount": 15
+          },
+          "field": "o"
+        },
+        "y2": {
+          "datum": 0
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 8,
+        "dy": 8,
+        "dx": 8
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1972,
+              1976
+            ]
+          },
+          "axis": {
+            "values": [
+              1972,
+              1973,
+              1974,
+              1975,
+              1976
+            ],
+            "format": "d",
+            "grid": false
+          }
+        },
+        "y": {
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              14
+            ]
+          },
+          "axis": {
+            "title": "Percent of total enrollment",
+            "titleFontSize": 9,
+            "grid": false,
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "labelExpr": "datum.value < 7 ? datum.value + 28 : datum.value + 58",
+            "labelOverlap": false,
+            "tickCount": 15
+          },
+          "field": "u"
+        },
+        "text": {
+          "field": "under25",
+          "format": ".1f"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 8,
+        "dy": 8,
+        "dx": 8
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1972,
+              1976
+            ]
+          },
+          "axis": {
+            "values": [
+              1972,
+              1973,
+              1974,
+              1975,
+              1976
+            ],
+            "format": "d",
+            "grid": false
+          }
+        },
+        "y": {
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              14
+            ]
+          },
+          "axis": {
+            "title": "Percent of total enrollment",
+            "titleFontSize": 9,
+            "grid": false,
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "labelExpr": "datum.value < 7 ? datum.value + 28 : datum.value + 58",
+            "labelOverlap": false,
+            "tickCount": 15
+          },
+          "field": "o"
+        },
+        "text": {
+          "field": "over25",
+          "format": ".1f"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "y": 7.55,
+            "t": "UNDER 25"
+          },
+          {
+            "y": 6.45,
+            "t": "25 AND OVER"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 7,
+        "align": "right"
+      },
+      "encoding": {
+        "x": {
+          "value": 256
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "t"
+        }
+      }
+    }
+  ]
+}

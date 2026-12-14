@@ -1,0 +1,183 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Chart 8. Each dot is a council in England: growth in its dwelling stock 2014 to 2024 (GOV.UK Live Table 125) against the percentage change in its house price to earnings ratio (ONS). A radio button (Week 9, W2_radio) switches between all councils and a within-region comparison: a joinaggregate (Week 9 rebasing) finds each region's average council, and a calculate subtracts it, so regional gaps (London v the North) no longer drive the fit line. Line: least-squares fit (Week 9). Association, not cause.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_supply_v_affordability.csv",
+    "format": {
+      "parse": {
+        "stock_growth": "number",
+        "ratio_change": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "compare",
+      "value": "All councils",
+      "bind": {
+        "input": "radio",
+        "options": [
+          "All councils",
+          "Within region"
+        ],
+        "name": "Compare "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "joinaggregate": [
+        {
+          "op": "mean",
+          "field": "stock_growth",
+          "as": "region_growth"
+        },
+        {
+          "op": "mean",
+          "field": "ratio_change",
+          "as": "region_change"
+        }
+      ],
+      "groupby": [
+        "region"
+      ]
+    },
+    {
+      "calculate": "compare == 'Within region' ? datum.stock_growth - datum.region_growth : datum.stock_growth",
+      "as": "x"
+    },
+    {
+      "calculate": "compare == 'Within region' ? datum.ratio_change - datum.region_change : datum.ratio_change",
+      "as": "y"
+    }
+  ],
+  "width": 460,
+  "height": 320,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Did councils that built more see prices rise less?",
+    "subtitle": {
+      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region average), 2014 to 2024, % changes. Line: least-squares fit', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit. Red: London boroughs', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
+    },
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "x",
+      "type": "quantitative",
+      "title": "Growth in number of homes, 2014 to 2024 (%)",
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ]
+      }
+    },
+    "y": {
+      "field": "y",
+      "type": "quantitative",
+      "title": "Change in price-to-earnings ratio (%)",
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "zero": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#bbb"
+      },
+      "encoding": {
+        "x": null,
+        "y": {
+          "field": "zero",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 40,
+        "opacity": 0.7
+      },
+      "encoding": {
+        "color": {
+          "field": "london",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "London",
+              "Rest of England"
+            ],
+            "range": [
+              "#E0112b",
+              "#363E86"
+            ]
+          },
+          "legend": {
+            "orient": "top"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "title": "Council"
+          },
+          {
+            "field": "region",
+            "title": "Region"
+          },
+          {
+            "field": "stock_growth",
+            "title": "Growth in homes (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "ratio_change",
+            "title": "Change in ratio (%)",
+            "format": "+.1f"
+          },
+          {
+            "field": "region_growth",
+            "title": "Region average growth (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "regression": "y",
+          "on": "x"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#3C3C3B",
+        "strokeDash": [
+          5,
+          3
+        ],
+        "strokeWidth": 1.8
+      }
+    }
+  ]
+}

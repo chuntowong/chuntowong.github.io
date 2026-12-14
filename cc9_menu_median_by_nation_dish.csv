@@ -1,0 +1,203 @@
+dish,nation,year,median,count
+cappuccino,England,2017,2.4,1043
+cappuccino,England,2018,2.5,1572
+cappuccino,England,2019,2.5,1838
+cappuccino,England,2020,2.6,1343
+cappuccino,England,2021,2.75,2027
+cappuccino,England,2022,2.95,3618
+cappuccino,England,2023,3.15,5295
+cappuccino,England,2024,3.3,6219
+cappuccino,England,2025,3.5,8323
+cappuccino,Northern Ireland,2022,2.9,36
+cappuccino,Northern Ireland,2023,3.2,47
+cappuccino,Northern Ireland,2024,3.275,60
+cappuccino,Northern Ireland,2025,3.6,55
+cappuccino,Scotland,2017,2.5,97
+cappuccino,Scotland,2018,2.5,155
+cappuccino,Scotland,2019,2.5,189
+cappuccino,Scotland,2020,2.7,123
+cappuccino,Scotland,2021,2.795,174
+cappuccino,Scotland,2022,2.95,408
+cappuccino,Scotland,2023,3.2,552
+cappuccino,Scotland,2024,3.3,591
+cappuccino,Scotland,2025,3.5,885
+cappuccino,Wales,2017,2.3,54
+cappuccino,Wales,2018,2.3,100
+cappuccino,Wales,2019,2.5,81
+cappuccino,Wales,2020,2.5,68
+cappuccino,Wales,2021,2.6,175
+cappuccino,Wales,2022,2.9,224
+cappuccino,Wales,2023,3.0,272
+cappuccino,Wales,2024,3.2,397
+cappuccino,Wales,2025,3.45,498
+cheeseburger,England,2017,5.5,581
+cheeseburger,England,2018,5.59,849
+cheeseburger,England,2019,6.49,975
+cheeseburger,England,2020,6.0,757
+cheeseburger,England,2021,6.5,934
+cheeseburger,England,2022,8.0,1615
+cheeseburger,England,2023,8.65,2294
+cheeseburger,England,2024,9.0,2647
+cheeseburger,England,2025,9.7,3298
+cheeseburger,Northern Ireland,2024,6.5,33
+cheeseburger,Scotland,2017,6.725,50
+cheeseburger,Scotland,2018,5.95,95
+cheeseburger,Scotland,2019,7.95,127
+cheeseburger,Scotland,2020,7.0,61
+cheeseburger,Scotland,2021,7.625,112
+cheeseburger,Scotland,2022,8.5,150
+cheeseburger,Scotland,2023,8.0,233
+cheeseburger,Scotland,2024,7.5,240
+cheeseburger,Scotland,2025,9.95,342
+cheeseburger,Wales,2018,5.35,40
+cheeseburger,Wales,2019,5.5,33
+cheeseburger,Wales,2020,4.7,41
+cheeseburger,Wales,2021,5.0,69
+cheeseburger,Wales,2022,7.5,97
+cheeseburger,Wales,2023,9.225,158
+cheeseburger,Wales,2024,9.35,226
+cheeseburger,Wales,2025,8.6,293
+chicken tikka masala,England,2017,7.49,313
+chicken tikka masala,England,2018,7.95,497
+chicken tikka masala,England,2019,8.0,448
+chicken tikka masala,England,2020,8.2,362
+chicken tikka masala,England,2021,8.37,504
+chicken tikka masala,England,2022,9.295,796
+chicken tikka masala,England,2023,10.09,955
+chicken tikka masala,England,2024,10.25,1288
+chicken tikka masala,England,2025,10.5,1566
+chicken tikka masala,Scotland,2018,7.5,33
+chicken tikka masala,Scotland,2019,8.75,37
+chicken tikka masala,Scotland,2022,8.850000000000001,52
+chicken tikka masala,Scotland,2023,10.95,93
+chicken tikka masala,Scotland,2024,10.95,99
+chicken tikka masala,Scotland,2025,10.95,141
+chicken tikka masala,Wales,2018,7.995,52
+chicken tikka masala,Wales,2019,8.0,43
+chicken tikka masala,Wales,2020,7.9,39
+chicken tikka masala,Wales,2021,8.95,52
+chicken tikka masala,Wales,2022,8.95,92
+chicken tikka masala,Wales,2023,9.95,84
+chicken tikka masala,Wales,2024,10.5,111
+chicken tikka masala,Wales,2025,10.99,129
+fish & chips,England,2017,9.49,766
+fish & chips,England,2018,9.95,1432
+fish & chips,England,2019,9.99,1484
+fish & chips,England,2020,10.0,865
+fish & chips,England,2021,10.49,935
+fish & chips,England,2022,12.0,1661
+fish & chips,England,2023,12.95,2411
+fish & chips,England,2024,13.75,2734
+fish & chips,England,2025,14.0,3490
+fish & chips,Scotland,2017,9.245000000000001,54
+fish & chips,Scotland,2018,10.95,101
+fish & chips,Scotland,2019,9.95,160
+fish & chips,Scotland,2020,9.925,88
+fish & chips,Scotland,2021,10.0,85
+fish & chips,Scotland,2022,13.95,197
+fish & chips,Scotland,2023,13.95,304
+fish & chips,Scotland,2024,14.95,353
+fish & chips,Scotland,2025,15.0,416
+fish & chips,Wales,2017,7.99,69
+fish & chips,Wales,2018,7.325,82
+fish & chips,Wales,2019,7.75,79
+fish & chips,Wales,2020,7.99,55
+fish & chips,Wales,2021,10.95,90
+fish & chips,Wales,2022,11.39,112
+fish & chips,Wales,2023,12.969999999999999,204
+fish & chips,Wales,2024,12.95,267
+fish & chips,Wales,2025,13.969999999999999,312
+flat white,England,2017,2.6,419
+flat white,England,2018,2.6,832
+flat white,England,2019,2.65,1022
+flat white,England,2020,2.7,806
+flat white,England,2021,2.8,1377
+flat white,England,2022,2.95,2565
+flat white,England,2023,3.2,3855
+flat white,England,2024,3.3,4752
+flat white,England,2025,3.5,6743
+flat white,Northern Ireland,2023,3.2,32
+flat white,Northern Ireland,2024,3.25,50
+flat white,Northern Ireland,2025,3.6,52
+flat white,Scotland,2017,2.6,54
+flat white,Scotland,2018,2.7,73
+flat white,Scotland,2019,2.55,107
+flat white,Scotland,2020,2.7,80
+flat white,Scotland,2021,2.8,142
+flat white,Scotland,2022,2.95,303
+flat white,Scotland,2023,3.2,449
+flat white,Scotland,2024,3.35,513
+flat white,Scotland,2025,3.5,766
+flat white,Wales,2018,2.1,38
+flat white,Wales,2019,2.5,32
+flat white,Wales,2020,2.5,35
+flat white,Wales,2021,2.7,104
+flat white,Wales,2022,2.895,156
+flat white,Wales,2023,3.1,198
+flat white,Wales,2024,3.2,270
+flat white,Wales,2025,3.47,344
+latte,England,2017,2.5,1370
+latte,England,2018,2.65,2197
+latte,England,2019,2.8,2686
+latte,England,2020,2.8,2021
+latte,England,2021,3.0,3404
+latte,England,2022,3.2,6333
+latte,England,2023,3.5,9965
+latte,England,2024,3.7,12685
+latte,England,2025,3.95,20057
+latte,Northern Ireland,2019,2.825,32
+latte,Northern Ireland,2021,2.9,45
+latte,Northern Ireland,2022,3.0,64
+latte,Northern Ireland,2023,3.3,82
+latte,Northern Ireland,2024,3.5,107
+latte,Northern Ireland,2025,3.95,137
+latte,Scotland,2017,2.5,93
+latte,Scotland,2018,2.6,177
+latte,Scotland,2019,2.7,240
+latte,Scotland,2020,2.8,167
+latte,Scotland,2021,2.95,253
+latte,Scotland,2022,3.2,599
+latte,Scotland,2023,3.5,891
+latte,Scotland,2024,3.6,1015
+latte,Scotland,2025,3.9,1843
+latte,Wales,2017,2.4,73
+latte,Wales,2018,2.47,104
+latte,Wales,2019,2.5,94
+latte,Wales,2020,2.5,57
+latte,Wales,2021,2.7,206
+latte,Wales,2022,3.0,297
+latte,Wales,2023,3.125,378
+latte,Wales,2024,3.4,594
+latte,Wales,2025,3.5,809
+margherita,England,2017,6.99,461
+margherita,England,2018,6.5,780
+margherita,England,2019,7.5,978
+margherita,England,2020,7.5,713
+margherita,England,2021,8.0,960
+margherita,England,2022,8.95,1706
+margherita,England,2023,9.75,2526
+margherita,England,2024,9.99,2987
+margherita,England,2025,10.0,3928
+margherita,Northern Ireland,2019,6.0,31
+margherita,Northern Ireland,2022,7.5,32
+margherita,Northern Ireland,2023,9.95,55
+margherita,Northern Ireland,2024,10.375,30
+margherita,Northern Ireland,2025,10.0,59
+margherita,Scotland,2017,6.375,38
+margherita,Scotland,2018,7.5,51
+margherita,Scotland,2019,7.95,71
+margherita,Scotland,2020,7.5,47
+margherita,Scotland,2021,8.75,78
+margherita,Scotland,2022,8.5,159
+margherita,Scotland,2023,9.5,226
+margherita,Scotland,2024,10.0,250
+margherita,Scotland,2025,10.0,351
+margherita,Wales,2017,7.390000000000001,36
+margherita,Wales,2018,6.495,42
+margherita,Wales,2019,6.5,65
+margherita,Wales,2020,7.0,31
+margherita,Wales,2021,8.925,76
+margherita,Wales,2022,8.75,129
+margherita,Wales,2023,9.95,127
+margherita,Wales,2024,10.0,170
+margherita,Wales,2025,10.0,227

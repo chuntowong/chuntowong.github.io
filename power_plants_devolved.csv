@@ -1,0 +1,892 @@
+name,latitude,longitude,capacity_mw,fuel_category,nation,fuel
+14 Tullywiggan Road,54.6221,-6.7398,1.0,Biomass,Northern Ireland,Biomass and other
+New Holland,58.9133,-2.8689,1.0,Wind,Scotland,Wind
+Moorhouse Farm,55.9039,-2.2508,1.0,Wind,Scotland,Wind
+Craigahulliar Landfill Gas,55.1965,-6.6106,1.0,Biomass,Northern Ireland,Biomass and other
+Waen Biogas (Waste AD),53.2632,-3.4263,1.0,Biomass,Wales,Biomass and other
+Sunnyside wind cluster,55.379,-3.9489,1.0,Wind,Scotland,Wind
+Bryn Pica AD / Tomorrow's Valley (Waste AD) - resubmission,51.7383,-3.436,1.0,Biomass,Wales,Biomass and other
+Rhosygilwen Solar Farm,52.0352,-4.6212,1.0,Solar,Wales,Solar
+Innerwick Hydro,56.6003,-4.3052,1.0,Hydro,Scotland,Hydro
+Hywind 2,57.5108,-1.8028,1.0,Storage,Scotland,Biomass and other
+Killan Farm Solar Array Extens,51.6265,-4.0459,1.0,Solar,Wales,Solar
+GlaxoSmithKline (Waste AD),55.5945,-4.6302,1.0,Biomass,Scotland,Biomass and other
+Glen Fyne 'Merk' Hydro,56.238,-5.0681,1.0,Hydro,Scotland,Hydro
+Hammerfest (EMEC),58.9628,-3.4937,1.0,Other,Scotland,Biomass and other
+Knolton Farmhouse Cheese Solar Farm,52.9588,-2.9559,1.0,Solar,Wales,Solar
+European Marine Energy Centre (EMEC),58.7329,-3.3248,1.0,Other,Scotland,Biomass and other
+Magherafelt,54.769,-6.6477,1.0,Wind,Northern Ireland,Wind
+Lower Melville Wood,56.2926,-3.1325,1.0,Biomass,Scotland,Biomass and other
+Deerdykes Composting and Organics Recycling Facility (Waste AD),55.9704,-3.9575,1.0,Biomass,Scotland,Biomass and other
+Lodge Farm 1,51.7263,-5.0609,1.0,Wind,Wales,Wind
+Loch An Laoigh Hydro,57.4036,-5.304,1.0,Hydro,Scotland,Hydro
+Leacann Hydro,56.1725,-5.1883,1.0,Hydro,Scotland,Hydro
+Yonderton Farm,57.4308,-1.9419,1.0,Wind,Scotland,Wind
+Bruach Caorainn Hydro Scheme,56.1744,-4.5474,1.1,Hydro,Scotland,Hydro
+Nevis Range,56.847,-4.9453,1.1,Hydro,Scotland,Hydro
+Reservoir Road (Farm AD),54.3203,-6.2893,1.1,Biomass,Northern Ireland,Biomass and other
+Beinn Eagagach Hydro,56.6439,-3.8218,1.1,Hydro,Scotland,Hydro
+Rhug Estate,52.9875,-3.4446,1.2,Solar,Wales,Solar
+Barkip Landfill Site,55.7181,-4.7186,1.2,Biomass,Scotland,Biomass and other
+Invervar Hydro - resubmission,56.6061,-4.1769,1.2,Hydro,Scotland,Hydro
+Cairnmore Solar Park (extension),57.3081,-2.8238,1.2,Solar,Scotland,Solar
+Airport Road West,54.626,-5.8729,1.2,Biomass,Northern Ireland,Biomass and other
+Macphie of Glenbervie,56.9152,-2.3876,1.2,Biomass,Scotland,Biomass and other
+Langwell Estate hydro scheme,57.9695,-5.0632,1.2,Hydro,Scotland,Hydro
+West Roucan Farm,55.0951,-3.5336,1.2,Biomass,Scotland,Biomass and other
+Tythegston Landfill Site,51.4964,-3.6566,1.2,Biomass,Wales,Biomass and other
+Loch Dubh,57.4667,-4.0833,1.2,Hydro,Scotland,Hydro
+SeaGen Tidal Farm,54.3518,-5.539,1.2,Other,Northern Ireland,Biomass and other
+Kerry Falls,57.7203,-5.6792,1.25,Hydro,Scotland,Hydro
+Gilford Road,54.4105,-6.4131,1.3,Solar,Northern Ireland,Solar
+Ben Glas,56.3299,-4.7172,1.3,Hydro,Scotland,Hydro
+Allt Cheanna Mhuir Hydro,56.9748,-5.12,1.3,Hydro,Scotland,Hydro
+Allt Ladaidh Hydro,57.0604,-4.9225,1.3,Hydro,Scotland,Hydro
+Aldi Distribution Centre,55.8787,-3.6482,1.3,Solar,Scotland,Solar
+Garlaff Landfill,55.4297,-4.3041,1.3,Biomass,Scotland,Biomass and other
+Carnoch,56.6868,-5.5073,1.35,Hydro,Scotland,Hydro
+Dura Park Bynea Industrial Site,51.6676,-4.0897,1.4,Solar,Wales,Solar
+Innerhadden Burn Hydro,56.6302,-4.1868,1.4,Hydro,Scotland,Hydro
+River Taodail Hydro,57.4231,-5.4216,1.4,Hydro,Scotland,Hydro
+Nant y Caws Landfill Site,51.8369,-4.2192,1.4,Biomass,Wales,Biomass and other
+Gelliargwellt Uchaf Farm AD,51.6645,-3.2693,1.4,Biomass,Wales,Biomass and other
+Donich Water Hydro,56.1726,-4.8768,1.4,Hydro,Scotland,Hydro
+Marshill Farm,55.6871,-3.9334,1.5,Wind,Scotland,Wind
+Aldi - Cardiff,51.5002,-3.1181,1.5,Solar,Wales,Solar
+Longlands Lane,51.5633,-3.7479,1.5,Wind,Wales,Wind
+Ardtornish Estate-Upgrade to existing,56.5583,-5.6873,1.5,Hydro,Scotland,Hydro
+Easter Melrose Wind Energy Project,57.6606,-2.4175,1.5,Wind,Scotland,Wind
+Eas a Ghaill,56.4044,-4.925,1.5,Hydro,Scotland,Hydro
+Bonerbo Wind Turbines (resubmission),56.2594,-2.7467,1.5,Wind,Scotland,Wind
+Craigannet Farm Wind Turbine,56.0455,-4.0685,1.5,Wind,Scotland,Wind
+Millerhill AD (Waste AD),55.9255,-3.0834,1.5,Biomass,Scotland,Biomass and other
+Aberporth Solar Farm,52.1234,-4.5632,1.5,Solar,Wales,Solar
+Ferneylea Farm,55.9148,-2.4178,1.5,Wind,Scotland,Wind
+Noble Foods,56.1641,-3.1593,1.5,Wind,Scotland,Wind
+Allt Garbh hydro,57.2559,-5.0186,1.5,Hydro,Scotland,Hydro
+Monan Hill Wind Turbines,57.9417,-6.8318,1.5,Wind,Scotland,Wind
+FMC Technologies,56.0564,-3.4466,1.5,Wind,Scotland,Wind
+F M C Land  Pitreavie Business Park,56.054,-3.4443,1.5,Wind,Scotland,Wind
+Pure Malt Products AD,55.9566,-2.7707,1.5,Biomass,Scotland,Biomass and other
+Skeddoway Farm Wind Turbine,56.1665,-3.1593,1.5,Wind,Scotland,Wind
+West of Rhiwfelin Fach Farm,51.5589,-3.3914,1.5,Wind,Wales,Wind
+Gortahurk Road,54.2195,-7.5402,1.5,Biomass,Northern Ireland,Biomass and other
+Glenfiddich Distillery,57.4549,-3.123,1.5,Biomass,Scotland,Biomass and other
+Badachro hydro scheme - resubmission,57.6778,-5.7076,1.5,Hydro,Scotland,Hydro
+Southrigg,55.8711,-3.7295,1.5,Wind,Scotland,Wind
+Thorfinn Wind Farm - NM1500,59.1131,-3.1438,1.5,Wind,Scotland,Wind
+Skeddoway Farm Wind Turbine (Resubmission),56.1665,-3.1593,1.5,Wind,Scotland,Wind
+Bodtegir,53.0175,-3.4988,1.5,Wind,Wales,Wind
+Pont Andrew,51.7753,-4.1376,1.54,Solar,Wales,Solar
+Lawrence Landfill,51.7745,-5.0008,1.6,Wind,Wales,Wind
+Princes Gate Spring Water,51.772,-4.6844,1.6,Wind,Wales,Wind
+Easter Tolmauds,57.157,-2.6219,1.6,Wind,Scotland,Wind
+Myreton Crossroads,57.599,-2.8425,1.6,Wind,Scotland,Wind
+North Red Bog,57.5876,-2.0091,1.6,Wind,Scotland,Wind
+Connaught Road,54.7661,-6.3071,1.7,Wind,Northern Ireland,Wind
+Hill of Balquhindachy extension,57.4724,-2.241,1.7,Wind,Scotland,Wind
+Upper Wheedlemont Farm,57.3233,-2.8752,1.7,Wind,Scotland,Wind
+Lochhead Landfill CHP,56.0969,-3.4694,1.7,Biomass,Scotland,Biomass and other
+Seaview Farm,51.4955,-3.6958,1.7,Solar,Wales,Solar
+Mucomir,56.9107,-4.9852,1.75,Hydro,Scotland,Hydro
+Mackies Dairy PV,57.3779,-2.3891,1.8,Solar,Scotland,Solar
+Gallowhill,59.2766,-2.9822,1.8,Wind,Scotland,Wind
+Myres Hill,55.6919,-4.279,1.8,Wind,Scotland,Wind
+Kingspan,53.2897,-3.2008,1.8,Wind,Wales,Wind
+Flotta,58.8412,-3.0973,1.8,Wind,Scotland,Wind
+Barns of Ayre Wind Turbines (2),58.9217,-2.7156,1.8,Wind,Scotland,Wind
+Binn Landfill,56.3103,-3.3335,1.9,Biomass,Scotland,Biomass and other
+Turret water treatment works,56.373,-3.8393,1.9,Hydro,Scotland,Hydro
+Greengairs Landfill Scheme Phase II,55.905,-3.945,1.9,Biomass,Scotland,Biomass and other
+Greengairs Landfill Scheme Phase I,55.8152,-3.9405,1.9,Biomass,Scotland,Biomass and other
+Derrydarroch,56.8322,-5.0801,1.9,Hydro,Scotland,Hydro
+Bruar Hydro Scheme,56.8315,-3.9299,1.9,Hydro,Scotland,Hydro
+Ederline Hydro,56.1778,-5.3402,1.9,Hydro,Scotland,Hydro
+River Coiltie Hydro Scheme,57.3167,-4.5048,1.9,Hydro,Scotland,Hydro
+Flint Landfill Site Castle Park,53.256,-3.1392,2.0,Solar,Wales,Solar
+Clearwell Farm - solar,51.5617,-3.0894,2.0,Solar,Wales,Solar
+West Hill  Flotta,58.827,-3.1231,2.0,Wind,Scotland,Wind
+Goathill Quarry Turbine,56.0864,-3.3203,2.0,Wind,Scotland,Wind
+Newry Biomass Phase 1 (Gasification),54.2175,-6.3367,2.0,Biomass,Northern Ireland,Biomass and other
+Keltneyburn Hydro,56.6139,-4.0027,2.0,Hydro,Scotland,Hydro
+Chaorach Hydro,56.3944,-4.4925,2.0,Hydro,Scotland,Hydro
+Inver Hydro,55.8681,-6.0909,2.0,Hydro,Scotland,Hydro
+Inchdairnie,56.1782,-3.2115,2.0,Biomass,Scotland,Biomass and other
+Abhainn Gleann Nam Fiadh,56.7839,-4.7711,2.0,Hydro,Scotland,Hydro
+Morfa Farm,51.4216,-3.4977,2.0,Solar,Wales,Solar
+Morayhill AD,57.5182,-4.0889,2.0,Biomass,Scotland,Biomass and other
+Oatslie Landfill Gas,55.8556,-3.1645,2.0,Biomass,Scotland,Biomass and other
+Chonais Hydro,57.4917,-5.2603,2.0,Hydro,Scotland,Hydro
+Fall of Warness Tidal Demonstrator (EMEC),59.1399,-2.8057,2.0,Other,Scotland,Biomass and other
+Lochhead,56.0985,-3.4724,2.0,Biomass,Scotland,Biomass and other
+River Lochy Hydro,56.4049,-4.9226,2.0,Hydro,Scotland,Hydro
+River Pattack (resubmission),56.9166,-4.3855,2.0,Hydro,Scotland,Hydro
+Ardtalnaig Hydro Scheme (resubmission),56.5256,-4.1335,2.0,Hydro,Scotland,Hydro
+Briton Ferry,51.6422,-3.831,2.0,Biomass,Wales,Biomass and other
+Docksway Landfill Scheme,51.5623,-3.004,2.0,Biomass,Wales,Biomass and other
+Garbhaig Hydro Scheme,57.6813,-5.5196,2.0,Hydro,Scotland,Hydro
+Lochhead Landfill Scheme,56.647,-2.8408,2.0,Biomass,Scotland,Biomass and other
+Loch Eilde Mor Hydro (Kinlochleven extension),56.7298,-4.9172,2.0,Hydro,Scotland,Hydro
+Avondale Quarry (Pilot),55.9903,-3.6789,2.0,Biomass,Scotland,Biomass and other
+Crockbrack,54.6145,-6.9552,2.0,Wind,Northern Ireland,Wind
+Greengairs Landfill Scheme Phase III,55.905,-3.945,2.0,Biomass,Scotland,Biomass and other
+Grudie,57.6499,-5.4127,2.0,Hydro,Scotland,Hydro
+Cardiff Organic Waste Treatment Project (resubmission),51.4772,-3.1365,2.0,Biomass,Wales,Biomass and other
+Lochay Compensation Set,54.9667,-3.4667,2.0,Hydro,Scotland,Hydro
+Auchencarroch Landfill Extension,55.9972,-4.5326,2.0,Biomass,Scotland,Biomass and other
+Forss,58.5927,-3.5259,2.0,Wind,Scotland,Wind
+Ghuilbinn Hydro Scheme,56.8878,-4.5765,2.0,Hydro,Scotland,Hydro
+Hill of Easterton Extension,57.3761,-2.3933,2.0,Wind,Scotland,Wind
+Birkhall Estate,57.0045,-3.0814,2.0,Hydro,Scotland,Hydro
+Drummond Moor Landfill,55.8822,-3.0774,2.0,Biomass,Scotland,Biomass and other
+Uisge Dubh Hydro,57.3742,-5.3271,2.0,Hydro,Scotland,Hydro
+Drumjohn,54.941,-3.9278,2.0,Hydro,Scotland,Hydro
+Greengairs Landfill Scheme Phase IV,55.905,-3.945,2.0,Biomass,Scotland,Biomass and other
+Kilmelfort,56.2727,-5.4897,2.08,Hydro,Scotland,Hydro
+Culligran Compensation Set,57.346,-4.7627,2.1,Hydro,Scotland,Hydro
+Ruabon,52.9977,-3.0444,2.1,Biomass,Wales,Biomass and other
+BH Energy - Biogas (AD),54.6193,-5.7889,2.1,Biomass,Northern Ireland,Biomass and other
+Allt Fionn - resubmission,56.3492,-4.7007,2.1,Hydro,Scotland,Hydro
+Auchencarroch Landfill,55.9968,-4.5334,2.1,Biomass,Scotland,Biomass and other
+Tyrone Energy 1,54.8521,-7.4065,2.1,Biomass,Northern Ireland,Biomass and other
+Dunbar,55.9725,-2.4566,2.2,Biomass,Scotland,Biomass and other
+Land At Court Farm,51.4979,-3.5174,2.2,Solar,Wales,Solar
+Loch Ericht,56.824,-4.372,2.2,Hydro,Scotland,Hydro
+The Rosti Factory,55.7247,-3.9606,2.2,Wind,Scotland,Wind
+Greengairs Landfill Scheme Phase V,55.905,-3.945,2.2,Biomass,Scotland,Biomass and other
+Barkip Anaerobic Digestor (Waste AD),55.7181,-4.7186,2.2,Biomass,Scotland,Biomass and other
+Greengairs Landfill Scheme Phase VI,55.905,-3.945,2.2,Biomass,Scotland,Biomass and other
+Bonnyrigg,55.8865,-3.1255,2.2,Biomass,Scotland,Biomass and other
+Tarbothill Landfill Site,57.2122,-2.0745,2.2,Biomass,Scotland,Biomass and other
+Black Dog,57.2205,-2.0604,2.2,Biomass,Scotland,Biomass and other
+Braevallich,56.2112,-5.2805,2.2,Hydro,Scotland,Hydro
+Briton / Neath,51.6431,-3.8325,2.2,Biomass,Wales,Biomass and other
+Courtstone Wind Turbine,57.392,-2.261,2.3,Wind,Scotland,Wind
+Wind Turbine 1,54.6879,-6.0196,2.3,Wind,Northern Ireland,Wind
+Mornflake Oats Wind Turbine,57.6599,-2.6462,2.3,Wind,Scotland,Wind
+Auchinlea Landfill Site,55.8096,-3.9004,2.3,Biomass,Scotland,Biomass and other
+Gairnieston Farm,57.5936,-2.424,2.3,Wind,Scotland,Wind
+Pen y Bont,52.9671,-3.0556,2.3,Biomass,Wales,Biomass and other
+ANP Newport Wind Turbine,51.5559,-2.9738,2.3,Wind,Wales,Wind
+G24 Innovations Turbine,51.5067,-3.1042,2.3,Wind,Wales,Wind
+Thorfinn Wind Farm - NM2000,59.109,-3.1404,2.3,Wind,Scotland,Wind
+Bogenlea Farm,57.5663,-2.2999,2.3,Wind,Scotland,Wind
+Denhill,57.4112,-2.341,2.3,Wind,Scotland,Wind
+Burgar Hill (land Near)  Evie,59.1176,-3.1492,2.3,Wind,Scotland,Wind
+St John's Well,57.4266,-2.3252,2.4,Wind,Scotland,Wind
+Cairnhill Farm solar park,57.5603,-2.3723,2.4,Solar,Scotland,Solar
+Cumbernauld BioPlant  (Waste AD),55.9704,-3.9575,2.4,Biomass,Scotland,Biomass and other
+Lussa,56.0328,-5.787,2.4,Hydro,Scotland,Hydro
+Energen biogas cumbernauld,55.9697,-3.958,2.4,Biomass,Scotland,Biomass and other
+Castle of Auchry Farm,57.2828,-2.4477,2.4,Wind,Scotland,Wind
+Plascow wind cluster (resubmission),54.9563,-3.7602,2.4,Wind,Scotland,Wind
+Auchinderran Wind Farm,57.5814,-2.6468,2.4,Wind,Scotland,Wind
+Gawnsmoss Cluster,57.6223,-2.613,2.4,Wind,Scotland,Wind
+Upper Ardgrain Wind Farm,57.4064,-2.0598,2.4,Wind,Scotland,Wind
+Kaimes Landfill Site,55.8837,-3.3956,2.4,Biomass,Scotland,Biomass and other
+Mains of Hatton,57.6153,-2.0667,2.4,Wind,Scotland,Wind
+Brockholes Wind Cluster,55.8666,-2.2879,2.4,Wind,Scotland,Wind
+LADEHEAD FARM - WIND TURBINES,55.6495,-3.9221,2.4,Wind,Scotland,Wind
+Withyhedge Generation Plant,51.8577,-4.9522,2.4,Biomass,Wales,Biomass and other
+Mullardoch Tunnel,57.3387,-4.9449,2.4,Hydro,Scotland,Hydro
+Rosehill Wind Turbines,56.055,-3.8281,2.4,Wind,Scotland,Wind
+Garrogie,57.1859,-4.4818,2.4,Hydro,Scotland,Hydro
+West Knock Wind Cluster,57.4938,-2.0268,2.4,Wind,Scotland,Wind
+Storr Lochs,57.3,-6.25,2.4,Hydro,Scotland,Hydro
+Dunlop Landfill Gas Scheme,55.7319,-4.4763,2.4,Biomass,Scotland,Biomass and other
+Balcas Timber Biomass CHP Plant,54.3073,-7.6639,2.5,Biomass,Northern Ireland,Biomass and other
+GlaxoSmithKline Wind Project (Turbine 4),55.5929,-4.6182,2.5,Wind,Scotland,Wind
+Hill of Easterton,57.3761,-2.3933,2.5,Wind,Scotland,Wind
+Damhead Farm,55.8539,-3.9335,2.5,Wind,Scotland,Wind
+Maesgwyn Wind Farm - extension,51.7406,-3.6442,2.5,Wind,Wales,Wind
+Cuaich,56.9562,-4.211,2.5,Hydro,Scotland,Hydro
+Inverlael,57.8235,-5.0553,2.5,Hydro,Scotland,Hydro
+Nash Waste Water Treatment Works Turbine,51.5511,-2.9591,2.5,Wind,Wales,Wind
+Corkey Wind Farm Extension (Resubmission),55.0445,-6.2797,2.5,Wind,Northern Ireland,Wind
+Craig Wind Farm (Extension),54.8685,-5.0871,2.5,Wind,Scotland,Wind
+Langstone Court Road Solar Farm,51.6009,-2.9121,2.5,Solar,Wales,Solar
+Crockagarron Ext,54.5516,-7.009,2.5,Wind,Northern Ireland,Wind
+Land West of Roberts Wall Far,51.6712,-4.7464,2.5,Solar,Wales,Solar
+Ben Aketil Extension,57.4298,-6.4583,2.6,Wind,Scotland,Wind
+Woodlands Wind Farm,55.6333,-3.9105,2.6,Wind,Scotland,Wind
+Moel Maelogen A,53.1363,-3.725,2.6,Wind,Wales,Wind
+Land at Darran Farm,51.6882,-3.1804,2.6,Solar,Wales,Solar
+Hafoty Ucha '2' and '3' Wind Turbine,52.9962,-3.5883,2.6,Wind,Wales,Wind
+Harbour Road,55.5471,-4.6814,2.6,Biomass,Scotland,Biomass and other
+Cairnmore Farm,57.3153,-2.8137,2.6,Wind,Scotland,Wind
+Loch Sminig Wind Project,58.3836,-6.493,2.7,Wind,Scotland,Wind
+Bu Farm,59.0973,-2.6601,2.7,Wind,Scotland,Wind
+Brynpica Landfill Site,51.6579,-3.4832,2.7,Biomass,Wales,Biomass and other
+Silent Valley Landfill Scheme,51.7557,-3.1821,2.7,Biomass,Wales,Biomass and other
+Rothiesholm,59.0973,-2.6601,2.7,Wind,Scotland,Wind
+Land at Morfa Camp,52.59,-4.0967,2.8,Solar,Wales,Solar
+Summerston Landfill,55.9174,-4.2737,2.8,Biomass,Scotland,Biomass and other
+Elan Valley Hydro Scheme,52.2946,-3.6144,2.9,Hydro,Wales,Hydro
+Llandulas Landfill Scheme,53.2922,-3.6367,2.9,Biomass,Wales,Biomass and other
+Lednock,56.3745,-3.9975,3.0,Hydro,Scotland,Hydro
+Granville Ecopark,54.491,-6.8121,3.0,Biomass,Northern Ireland,Biomass and other
+Blazer Fuels,53.1213,-3.323,3.0,Biomass,Wales,Biomass and other
+Douglas Water,56.2149,-5.1533,3.0,Hydro,Scotland,Hydro
+Stormy Down (Waste AD),51.5072,-3.6713,3.0,Biomass,Wales,Biomass and other
+Cathkin Braes,55.7971,-4.2153,3.0,Wind,Scotland,Wind
+Gremista Wind Farm,60.1924,-1.1671,3.0,Wind,Scotland,Wind
+Tully Quarry,54.8371,-6.1986,3.0,Biomass,Northern Ireland,Biomass and other
+Tiree,56.4992,-6.8692,3.0,Oil,Scotland,Fossil fuels
+Achanalt,57.6108,-4.916,3.0,Hydro,Scotland,Hydro
+Bronwylfa Reservoir,53.0318,-3.0594,3.0,Solar,Wales,Solar
+Garlaff Landfill (Extension),55.4297,-4.3041,3.0,Biomass,Scotland,Biomass and other
+River E,57.2135,-4.4506,3.0,Hydro,Scotland,Hydro
+Cia Aig,56.9537,-5.0076,3.0,Hydro,Scotland,Hydro
+Felinfach,52.1972,-4.1689,3.2,Biomass,Wales,Biomass and other
+Castle Pill - Repowering,51.72,-5.0128,3.2,Wind,Wales,Wind
+PwllfaWatkin Landfill Gas Site,51.7355,-3.8602,3.2,Biomass,Wales,Biomass and other
+St Johns Wells Wind Cluster Extension,57.4182,-2.3353,3.2,Wind,Scotland,Wind
+Cottonmount Quarry,54.682,-6.0171,3.2,Biomass,Northern Ireland,Biomass and other
+Skelmonae Wind Farm,57.4208,-2.1898,3.2,Wind,Scotland,Wind
+Cuileig Hydro Scheme,57.7633,-5.0392,3.3,Hydro,Scotland,Hydro
+Redcourt Farm,51.8493,-4.3548,3.3,Solar,Wales,Solar
+Corntown Farm,51.4796,-3.5305,3.4,Solar,Wales,Solar
+Black Rock,57.6692,-4.3504,3.5,Hydro,Scotland,Hydro
+Kingairloch,56.6214,-5.5289,3.5,Hydro,Scotland,Hydro
+Pulteney Distillery,58.4347,-3.0855,3.5,Biomass,Scotland,Biomass and other
+Land NW Of Pickhill Bridge Farm,53.0242,-2.9255,3.6,Solar,Wales,Solar
+Parc Cynog,51.7569,-4.5297,3.6,Wind,Wales,Wind
+Gelli Gron,52.9348,-4.354,3.6,Solar,Wales,Solar
+Burradale Hill,60.1648,-1.2361,3.7,Wind,Scotland,Wind
+Treguff,51.4308,-3.4073,3.74,Solar,Wales,Solar
+Caergarw Farm,51.5401,-3.6997,3.8,Solar,Wales,Solar
+Cairnmore Solar Park,57.3086,-2.8272,3.8,Solar,Scotland,Solar
+Toyota Motor Manufacturing Uk - Deeside,53.2279,-3.0248,3.8,Solar,Wales,Solar
+Stormy Down Solar Farm,51.512,-3.6708,3.8,Solar,Wales,Solar
+Bombardier Factory,54.6688,-5.9426,3.8,Solar,Northern Ireland,Solar
+Llancayo Solar Farm,51.7227,-2.9165,3.9,Solar,Wales,Solar
+Greenoakhill,55.839,-4.1318,3.9,Biomass,Scotland,Biomass and other
+Blaen Bowi Wind Farm,51.9971,-4.4413,3.9,Wind,Wales,Wind
+East Culkae,54.79,-4.445,3.9,Solar,Scotland,Solar
+Bilbster,58.4488,-3.2498,3.9,Wind,Scotland,Wind
+Braich Ddu,52.5951,-3.9576,3.9,Wind,Wales,Wind
+Caegarw,51.5377,-3.7163,3.9,Solar,Wales,Solar
+Arnish Moor,58.1766,-6.4383,3.9,Wind,Scotland,Wind
+New Mains of Guynd,56.574,-2.7091,3.99,Solar,Scotland,Solar
+Sron Mor,57.0569,-4.23,4.0,Hydro,Scotland,Hydro
+Avondale,55.905,-3.945,4.0,Biomass,Scotland,Biomass and other
+Greendykeside,55.912,-3.9032,4.0,Wind,Scotland,Wind
+Burnfoot Hill Extension,56.2154,-3.7689,4.0,Wind,Scotland,Wind
+Sesswick A,53.0318,-2.9146,4.0,Solar,Wales,Solar
+The Fall of Warness Tidal Scheme  (EMEC),59.1399,-2.8057,4.0,Other,Scotland,Biomass and other
+Wormit Solar Farm,56.4157,-2.9627,4.0,Solar,Scotland,Solar
+Pen Bryn Oer Wind Farm,51.7749,-3.2759,4.0,Wind,Wales,Wind
+Oakdale,51.6869,-3.1714,4.0,Wind,Wales,Wind
+Cockett Valley,51.637,-4.013,4.0,Solar,Wales,Solar
+Dundee,56.4836,-2.8938,4.0,Wind,Scotland,Wind
+Kinblethmont,56.615,-2.5987,4.0,Solar,Scotland,Solar
+Middle Balbeggie,56.1537,-3.1645,4.0,Wind,Scotland,Wind
+Maldie,58.2603,-4.9819,4.0,Hydro,Scotland,Hydro
+Lairg,58.0287,-4.4146,4.0,Hydro,Scotland,Hydro
+Lamby Way Landfill Site,51.4983,-3.1222,4.0,Biomass,Wales,Biomass and other
+Lubreoch,56.5419,-4.5174,4.0,Hydro,Scotland,Hydro
+Dalchonzie,56.3734,-4.0411,4.0,Hydro,Scotland,Hydro
+Land to North West of Lodge Farm (Park Farm),51.6198,-2.9922,4.0,Solar,Wales,Solar
+Inverfarigaig,57.2799,-4.455,4.0,Hydro,Scotland,Hydro
+Agricultural Land at Trecastle,51.5238,-3.4252,4.0,Solar,Wales,Solar
+Manmoel Road Solar Park,51.7037,-3.1793,4.1,Solar,Wales,Solar
+William's Farm,53.029,-2.9213,4.2,Solar,Wales,Solar
+Stoneyhill Landfill Site,57.459,-1.8724,4.3,Biomass,Scotland,Biomass and other
+Hammar's Hill,59.0957,-3.0727,4.3,Wind,Scotland,Wind
+Ardoch and Over Enoch Wind Farm (Over Enoch),55.7102,-4.2521,4.3,Wind,Scotland,Wind
+Langton (FIT),51.9647,-4.9931,4.35,Solar,Wales,Solar
+Fferm Bryn Bachau,52.9075,-4.334,4.4,Solar,Wales,Solar
+Llyn Brianne Dam,52.1203,-3.7699,4.4,Hydro,Wales,Hydro
+Little Byth,57.607,-2.2901,4.5,Wind,Scotland,Wind
+Llyn Celyn,52.9438,-3.6712,4.5,Hydro,Wales,Hydro
+Port of Barry (Resubmission) - Site 1,51.3962,-3.2543,4.5,Solar,Wales,Solar
+North Yell Wind Farm (Garth Community Wind Farm),60.6661,-1.0052,4.5,Wind,Scotland,Wind
+Keith Hill (resubmission),55.8173,-2.8255,4.5,Wind,Scotland,Wind
+Maes Bach,51.5639,-3.2916,4.56,Solar,Wales,Solar
+Muirake,57.6114,-2.7244,4.6,Wind,Scotland,Wind
+Strath of Brydock,57.6262,-2.5811,4.6,Wind,Scotland,Wind
+The Michelin Tyre Factory - Ballymena,54.8728,-6.1986,4.6,Wind,Northern Ireland,Wind
+Greenhill Croft,57.5946,-2.2011,4.6,Wind,Scotland,Wind
+Yonderton Wind Cluster,57.587,-2.4166,4.6,Wind,Scotland,Wind
+Milton of Fisherie Wind Cluster,57.6204,-2.4191,4.6,Wind,Scotland,Wind
+Haddo,57.4287,-2.3076,4.6,Wind,Scotland,Wind
+Netherton of Windyhills,57.6027,-2.8559,4.6,Wind,Scotland,Wind
+Mossmorran,56.0905,-3.3177,4.6,Wind,Scotland,Wind
+Ystgellog Farm Wind Farm,53.3938,-4.4003,4.6,Wind,Wales,Wind
+Ballymena,54.8795,-6.2332,4.6,Wind,Northern Ireland,Wind
+Droop Hill Wind Farm x,56.9229,-2.4007,4.6,Wind,Scotland,Wind
+Clondermot Turbines,54.9679,-7.3129,4.6,Wind,Northern Ireland,Wind
+Brotherton (formerly Paul Matthew Hill wind turbines),56.8147,-2.3718,4.6,Wind,Scotland,Wind
+National Wind Turbine Test Site,55.6907,-4.2844,4.7,Wind,Scotland,Wind
+Mynydd Y Gwrhyd Windfarm (resubmission),51.7784,-3.8472,4.7,Wind,Wales,Wind
+Pen Rhiw,51.6725,-3.3811,4.75,Solar,Wales,Solar
+Pogbie Wind Farm 2,55.8395,-2.8421,4.8,Wind,Scotland,Wind
+Crookedstone,54.6707,-6.1985,4.83,Solar,Northern Ireland,Solar
+Oak Cottage,51.8233,-4.8613,4.87,Solar,Wales,Solar
+Dale Farm,54.6538,-6.7392,4.9,Solar,Northern Ireland,Solar
+Newport (Began Road),51.5508,-3.1003,4.9,Solar,Wales,Solar
+Hill of Lybster,58.6024,-3.6881,4.9,Wind,Scotland,Wind
+Upper Pant-Ysgawen Farm/Crumlin,51.6718,-3.1523,4.9,Solar,Wales,Solar
+Nefyn (Tyddyn Cae),52.9138,-4.4789,4.92,Solar,Wales,Solar
+Brackagh Quarry,54.8112,-6.7082,4.98,Wind,Northern Ireland,Wind
+Cwrt Henllys,51.6214,-3.0794,4.99,Solar,Wales,Solar
+Woden Park,51.4679,-3.2432,4.99,Solar,Wales,Solar
+Corkey,55.0436,-6.2873,5.0,Wind,Northern Ireland,Wind
+Elliot's Hill,54.7389,-6.119,5.0,Wind,Northern Ireland,Wind
+Middle Balbeggie,56.1479,-3.1467,5.0,Solar,Scotland,Solar
+North Tenement,51.7771,-4.9882,5.0,Solar,Wales,Solar
+Land At Cwm Bargoed,51.7461,-3.3172,5.0,Solar,Wales,Solar
+Newton Down,51.5022,-3.669,5.0,Wind,Wales,Wind
+Nanthenfoel Farms,52.1511,-4.1352,5.0,Solar,Wales,Solar
+Corby Knowe,54.7902,-6.1778,5.0,Wind,Northern Ireland,Wind
+Liddeston Ridge Solar Park (Milford Haven),51.7184,-5.0439,5.0,Solar,Wales,Solar
+Dunore,54.681,-6.231,5.0,Solar,Northern Ireland,Solar
+Land Opposite Tyn Y Pistyll,52.9874,-3.0704,5.0,Solar,Wales,Solar
+Mamhilad Solar Farm,51.7126,-2.9935,5.0,Solar,Wales,Solar
+Cwm Derwyn Farm,51.4162,-3.3144,5.0,Solar,Wales,Solar
+Llancadle Farm,51.4066,-3.3862,5.0,Solar,Wales,Solar
+Berthlwyd Farm,51.5834,-3.3322,5.0,Solar,Wales,Solar
+Southbrook Solar Farm,51.5873,-2.7227,5.0,Solar,Wales,Solar
+Biglis Farm,51.4233,-3.2395,5.0,Solar,Wales,Solar
+Betty Hill,58.5356,-4.1947,5.0,Wind,Scotland,Wind
+Bessy Bell 1,54.704,-7.4405,5.0,Wind,Northern Ireland,Wind
+Balhearty Solar,56.143,-3.712,5.0,Solar,Scotland,Solar
+Baglan Bay Solar Farm - Phase 1,51.6094,-3.8295,5.0,Solar,Wales,Solar
+West Strathore Solar Limited,56.1648,-3.151,5.0,Solar,Scotland,Solar
+Popehill Farm,51.7737,-4.9877,5.0,Solar,Wales,Solar
+Port of Barry (Resubmission) - Site 2,51.3962,-3.2543,5.0,Solar,Wales,Solar
+Pressock Farm,56.635,-2.7043,5.0,Solar,Scotland,Solar
+Penycae Solar Farm,52.9888,-3.0596,5.0,Solar,Wales,Solar
+Owenreagh Wind Farm,54.8097,-7.339,5.0,Wind,Northern Ireland,Wind
+Pant-Y-Moch Farm,51.5998,-3.7646,5.0,Solar,Wales,Solar
+Parc Cynog,51.7592,-4.5337,5.0,Solar,Wales,Solar
+Parkhill Solar Farm,56.6038,-2.586,5.0,Solar,Scotland,Solar
+Solutia,51.5666,-2.9626,5.0,Wind,Wales,Wind
+Rigged Hill,55.0219,-6.8198,5.0,Wind,Northern Ireland,Wind
+Site To North East Of  Lochcraigs Farm,55.6575,-4.7432,5.0,Solar,Scotland,Solar
+Slieve Rushen Phase 1 Wind Farm,54.1903,-7.6284,5.0,Wind,Northern Ireland,Wind
+Burgar Hill,59.1176,-3.1492,5.0,Wind,Scotland,Wind
+Rosedew Farm,51.3976,-3.4707,5.0,Solar,Wales,Solar
+Brynwhilach solar park,51.6866,-3.9582,5.0,Solar,Wales,Solar
+Ffos Las,51.725,-4.2386,5.0,Solar,Wales,Solar
+House O'Hill,57.6219,-2.0425,5.0,Wind,Scotland,Wind
+Kinmel 2 CIC,53.2868,-3.5252,5.0,Solar,Wales,Solar
+Kinmel 1 CIC,53.2868,-3.5252,5.0,Solar,Wales,Solar
+Kinegar Quarry (resubmission),55.9348,-2.3637,5.0,Wind,Scotland,Wind
+Foyers Falls,57.2461,-4.4901,5.0,Hydro,Scotland,Hydro
+Invergordon Pellet Mill,57.7054,-4.1599,5.0,Biomass,Scotland,Biomass and other
+Jordanston Solar Farm,51.6754,-4.7959,5.0,Solar,Wales,Solar
+Glasgow Renewable Energy and Recycling Centre (Waste AD),55.834,-4.2447,5.0,Biomass,Scotland,Biomass and other
+Little Neath,51.662,-5.01,5.1,Solar,Wales,Solar
+Owenreagh Extension,54.8066,-7.3341,5.1,Wind,Northern Ireland,Wind
+Pogbie Wind Farm 1,55.8218,-2.833,5.1,Wind,Scotland,Wind
+Tullynaskeagh,54.303,-5.625,5.1,Solar,Northern Ireland,Solar
+Hill of Lybster (Extension),58.6024,-3.6881,5.2,Wind,Scotland,Wind
+Clochnahill Wind Farm,56.9335,-2.2906,5.2,Wind,Scotland,Wind
+Forss Extension,58.5927,-3.5259,5.2,Wind,Scotland,Wind
+Wogaston Solar Farm,51.6685,-5.0209,5.3,Solar,Wales,Solar
+Wrexham Social Housing PV,53.0409,-2.9899,5.4,Solar,Wales,Solar
+Dyffryn Brodyn,51.9112,-4.5907,5.4,Wind,Wales,Wind
+NI Cluster Lough Road,54.5584,-6.1909,5.4,Solar,Northern Ireland,Solar
+Cardiff Waste Water Treatment,51.4855,-3.1464,5.5,Biomass,Wales,Biomass and other
+Diageo Biomass Energy Project,56.1897,-3.0559,5.5,Biomass,Scotland,Biomass and other
+Pentre farm,51.7587,-4.1224,5.5,Solar,Wales,Solar
+Acharn Forest Killin Biomass Plant,56.4529,-4.3342,5.6,Biomass,Scotland,Biomass and other
+Trysglwyn,53.3748,-4.3465,5.6,Wind,Wales,Wind
+Torrance Farm Wind Park Extension,55.8766,-3.7452,5.7,Wind,Scotland,Wind
+Oak Grove Farm,51.6107,-2.7209,5.7,Solar,Wales,Solar
+Crundale / Fenton Home Farm (extension),51.8236,-4.9284,5.9,Solar,Wales,Solar
+Land South Of Bryn Cyrnau Isaf (resubmission),51.8338,-4.2807,5.9,Solar,Wales,Solar
+289 Finvoy Road,54.9638,-6.493,5.9,Solar,Northern Ireland,Solar
+Lendrum's Bridge,54.3927,-7.1834,5.9,Wind,Northern Ireland,Wind
+NI Cluster Moira Road,54.6077,-6.1899,5.94,Solar,Northern Ireland,Solar
+Ballyboley Solar (Carrowdore),54.5716,-5.5692,6.0,Solar,Northern Ireland,Solar
+Llynfi Afan Renewable Energy Park,51.6427,-3.6147,6.0,Wind,Wales,Wind
+Lochhead,55.6959,-3.9823,6.0,Wind,Scotland,Wind
+Inner Sound Phase 1A (MeyGen),58.7418,-3.116,6.0,Other,Scotland,Biomass and other
+Tangy Wind Farm Extension/Tangy 2,55.4786,-5.5305,6.0,Wind,Scotland,Wind
+Bowmore,56.1833,-2.5667,6.0,Oil,Scotland,Fossil fuels
+Carcant Wind Farm,55.7648,-3.0176,6.0,Wind,Scotland,Wind
+AMBLESTON SOLAR PANELS,51.8992,-4.8665,6.0,Solar,Wales,Solar
+Rhyd-y-Pandy Solar Farm,51.6965,-3.9394,6.0,Solar,Wales,Solar
+Rhewl Farm,51.634,-2.7312,6.0,Solar,Wales,Solar
+Pen-Y-Fan A,51.7008,-3.1691,6.0,Solar,Wales,Solar
+Whitton Mawr,51.4413,-3.324,6.0,Solar,Wales,Solar
+Loch Gair,56.0696,-5.3294,6.0,Hydro,Scotland,Hydro
+Stonebyres,55.6667,-3.85,6.0,Hydro,Scotland,Hydro
+St Fergus Moss Wind Farm,57.572,-1.9111,6.0,Wind,Scotland,Wind
+Ardrossan Extension,55.6439,-4.8061,6.0,Wind,Scotland,Wind
+Srondoire Community Wind Farm,55.9341,-5.4805,6.0,Wind,Scotland,Wind
+Yerbeston Gate Farm,51.7473,-4.7945,6.1,Solar,Wales,Solar
+Golden Hill,51.6849,-4.9078,6.2,Solar,Wales,Solar
+Achairn,58.4385,-3.2015,6.2,Wind,Scotland,Wind
+SPD 4 Gelliwern,51.7,-3.9928,6.24,Solar,Wales,Solar
+Saron,51.7953,-4.0184,6.33,Solar,Wales,Solar
+Ark Hill,56.5709,-3.0481,6.4,Wind,Scotland,Wind
+Penrhys Wind Farm/Ferndale Power Factory,51.6511,-3.4512,6.4,Wind,Wales,Wind
+Millour Hill Community Windfarm (Extension) resubmission,55.7358,-4.7809,6.4,Wind,Scotland,Wind
+Crugmore Farm,52.0918,-4.6206,6.4,Solar,Wales,Solar
+Knockcairn Road,54.6088,-6.1672,6.5,Solar,Northern Ireland,Solar
+South Antrim Solar Park - Phase 1,54.6943,-6.2341,6.5,Solar,Northern Ireland,Solar
+Home Farm,51.4745,-3.2928,6.7,Solar,Wales,Solar
+Pen-Y-Cae,51.7874,-4.0291,6.76,Solar,Wales,Solar
+Jacksbank Wind Farm (Glenbervie),56.9399,-2.3866,6.8,Wind,Scotland,Wind
+Muirhall Extension,55.7584,-3.6055,6.8,Wind,Scotland,Wind
+Lochcarnan Community Windfarm,57.2337,-7.3479,6.9,Wind,Scotland,Wind
+Hill of Skilmafilly Cloffrickford (Denmore) Wind Farm,57.4535,-2.1647,6.9,Wind,Scotland,Wind
+Hill of Auquhirie,56.9552,-3.1772,6.9,Wind,Scotland,Wind
+Hill of Fiddes,57.3109,-2.1096,6.9,Wind,Scotland,Wind
+Strath of Brydock,57.6262,-2.5811,6.9,Wind,Scotland,Wind
+Shielburn Farm,57.4998,-2.542,6.9,Wind,Scotland,Wind
+Eshmore,54.5506,-6.943,6.9,Wind,Northern Ireland,Wind
+Clentrie Wind Farm (Gevens),56.1177,-3.2526,6.9,Wind,Scotland,Wind
+Slieveglass,54.6355,-7.5692,6.9,Wind,Northern Ireland,Wind
+Deuchries,57.5907,-2.6157,6.9,Wind,Scotland,Wind
+Auchadaduie Wind Farm,55.5447,-5.6602,6.9,Wind,Scotland,Wind
+Glenbuck II,55.0101,-6.4124,6.9,Wind,Northern Ireland,Wind
+Hoprigshiels Community Wind Farm,55.9207,-2.3915,6.9,Wind,Scotland,Wind
+West Hall Solar Farm,51.3949,-3.4049,7.0,Solar,Wales,Solar
+Ballinderry Road Solar Phase 2 (Lisburn),54.5132,-6.0883,7.0,Solar,Northern Ireland,Solar
+Levenmouth demonstration turbine (Fife Energy Park),56.1607,-2.958,7.0,Wind,Scotland,Wind
+Trecatti,51.7431,-3.2814,7.0,Biomass,Wales,Biomass and other
+Weycock Road,51.4178,-3.3075,7.0,Solar,Wales,Solar
+Altamuskin,54.5222,-7.0946,7.1,Wind,Northern Ireland,Wind
+Altamuskin Extension,54.5128,-7.1113,7.1,Wind,Northern Ireland,Wind
+Trench Farm,52.9454,-2.9179,7.2,Solar,Wales,Solar
+Ardoch and Over Enoch Wind Farm (Ardoch),55.72,-4.2537,7.2,Wind,Scotland,Wind
+Millar Farm,54.7415,-6.2388,7.21,Solar,Northern Ireland,Solar
+Lendrum's Bridge Extension,54.3938,-7.1489,7.3,Wind,Northern Ireland,Wind
+South Cathkin Landfill Site,55.7912,-4.1946,7.4,Biomass,Scotland,Biomass and other
+Garn Solar Farm,51.4537,-3.3886,7.4,Solar,Wales,Solar
+BROWNIELEYS - 3 WIND TURBINES,56.8399,-2.3791,7.5,Wind,Scotland,Wind
+Lairg Wind Farm,58.0027,-4.3487,7.5,Wind,Scotland,Wind
+GlaxoSmithKline Wind Project,55.5979,-4.6339,7.5,Wind,Scotland,Wind
+Sutton Mawr Farm,51.4186,-3.327,7.5,Solar,Wales,Solar
+Crockbaravally Wind Farm,54.553,-7.0477,7.5,Wind,Northern Ireland,Wind
+Tullo Wind Farm North Extension (Shiels Wind Farm),56.844,-2.4101,7.5,Wind,Scotland,Wind
+Maesgwyn solar farm,51.7658,-3.6212,7.5,Solar,Wales,Solar
+Cuckoo Grove Farm,51.8099,-5.0074,7.5,Solar,Wales,Solar
+Blantyre Muir Wind Farm extension,55.7416,-4.09,7.5,Wind,Scotland,Wind
+Fasnakyle Compensation Set,57.3272,-4.7946,7.5,Hydro,Scotland,Hydro
+West Farm,51.6987,-4.9012,7.63,Solar,Wales,Solar
+Abergelli,51.7007,-3.9476,7.68,Solar,Wales,Solar
+St John Hill,56.8935,-2.2724,7.7,Wind,Scotland,Wind
+Hagshaw Hill (S15) Wind Farm  Lanarkshire,55.5554,-3.9203,7.8,Wind,Scotland,Wind
+Lough Hill,54.6343,-7.6052,7.8,Wind,Northern Ireland,Wind
+Gaur,56.6785,-4.5085,7.9,Hydro,Scotland,Hydro
+Mynydd Brombil,51.583,-3.7457,8.0,Wind,Wales,Wind
+Buckwell,51.6638,-2.8365,8.0,Solar,Wales,Solar
+Striven,56.0093,-5.1199,8.0,Hydro,Scotland,Hydro
+Llwyn Du Solar Farm,52.1084,-4.5236,8.0,Solar,Wales,Solar
+Chapel Hill,51.6423,-4.9484,8.0,Solar,Wales,Solar
+Wear Point,51.7021,-4.9965,8.2,Wind,Wales,Wind
+Barlockhart Moor,54.8657,-4.7879,8.2,Wind,Scotland,Wind
+Lower House,51.7342,-2.9459,8.22,Solar,Wales,Solar
+Rothes Bio-Plant,57.5264,-3.2078,8.3,Biomass,Scotland,Biomass and other
+Muirhall South,55.7584,-3.6055,8.3,Wind,Scotland,Wind
+Baldovie,56.4867,-2.9028,8.3,Biomass,Scotland,Biomass and other
+Beinn Ghlas,56.3823,-5.2977,8.4,Wind,Scotland,Wind
+Parc Cynog Extension,51.7592,-4.5337,8.4,Wind,Wales,Wind
+Penrhiwarwydd Farm,51.6327,-3.1582,8.5,Solar,Wales,Solar
+Drumduff,55.9043,-3.779,8.5,Wind,Scotland,Wind
+Court Farm (Resubmission),51.6011,-2.8787,8.5,Solar,Wales,Solar
+Laurelhill,54.4025,-6.2622,8.5,Solar,Northern Ireland,Solar
+Cefn Betingau Farm,51.7942,-3.9437,9.0,Solar,Wales,Solar
+Point Wind / Beinn Ghrideag Farm,58.2079,-6.4807,9.0,Wind,Scotland,Wind
+Taff Ely,51.5694,-3.4648,9.0,Wind,Wales,Wind
+Tappaghan Extension,54.5471,-7.6956,9.0,Wind,Northern Ireland,Wind
+Liberty Steel Power Station,51.5611,-2.9625,9.0,Biomass,Wales,Biomass and other
+Bessy Bell 2,54.705,-7.4265,9.0,Wind,Northern Ireland,Wind
+Bin Mountain Wind Farm,54.6414,-7.6054,9.0,Wind,Northern Ireland,Wind
+Torrance Farm,55.8718,-3.7461,9.0,Wind,Scotland,Wind
+Bendealt Wind Farm  Highland,57.7055,-4.4267,9.0,Wind,Scotland,Wind
+Loch Carnan  South Uist,57.25,-7.35,9.0,Oil,Scotland,Fossil fuels
+Balmurrie Fell Wind Farm,54.8725,-4.5165,9.1,Wind,Scotland,Wind
+NEILSTON WIND FARM,55.7541,-4.4667,9.2,Wind,Scotland,Wind
+Glenbuck,55.0101,-6.4124,9.2,Wind,Northern Ireland,Wind
+Wern Ddu Wind Farm,53.0255,-3.4059,9.2,Wind,Wales,Wind
+Thornog Windfarm,54.6064,-7.5596,9.2,Wind,Northern Ireland,Wind
+Thornog Windfarm Extension,54.6064,-7.5596,9.2,Wind,Northern Ireland,Wind
+Land at Overside and Greenwellheads Farms,57.5822,-1.8993,9.2,Wind,Scotland,Wind
+Welton Of Creuchies,56.637,-3.2794,9.2,Wind,Scotland,Wind
+Lochend  Wind Farm,58.5951,-3.2629,9.2,Wind,Scotland,Wind
+Teyrdan,53.268,-3.686,9.3,Solar,Wales,Solar
+Llangwyryfon,52.3069,-4.0292,9.35,Wind,Wales,Wind
+Mynydd Portref,51.5564,-3.4597,9.35,Wind,Wales,Wind
+Hill of Tillymorgan (Kirkton Farm) Wind turbines (resubmission),57.3441,-2.6104,9.6,Wind,Scotland,Wind
+Lochelbank,56.3054,-3.4329,9.6,Wind,Scotland,Wind
+Westfield,56.1431,-3.2569,9.8,Wind,Scotland,Wind
+Wolf Bog,54.8043,-6.0806,10.0,Wind,Northern Ireland,Wind
+Tullo Wind Farm South (Ext.),56.8274,-2.4049,10.0,Wind,Scotland,Wind
+Cwmcaesingrug Farm,51.6351,-3.1698,10.0,Solar,Wales,Solar
+Cairnborrow - resubmission,57.4639,-2.8992,10.0,Wind,Scotland,Wind
+Charlesfield Biomass CHP Plant,55.5605,-2.6533,10.0,Biomass,Scotland,Biomass and other
+Millennium Extension,57.1502,-4.8912,10.0,Wind,Scotland,Wind
+Glenurquhart and Strathglass Wind Farm project,57.2791,-4.7511,10.0,Wind,Scotland,Wind
+Beatrice Demonstrator,58.2528,-2.8884,10.0,Wind,Scotland,Wind
+Bryn Titli,52.3672,-3.5656,10.0,Wind,Wales,Wind
+Craig Wind Farm,55.1641,-3.069,10.0,Wind,Scotland,Wind
+Cassley,57.9768,-4.5832,10.0,Hydro,Scotland,Hydro
+Fforch Nest Wind Farm pt1,51.611,-3.4947,10.0,Wind,Wales,Wind
+Brockaghboy Wind Farm - extension,54.8991,-6.8692,10.0,Wind,Northern Ireland,Wind
+Achlachan Wind Farm,58.4489,-3.4546,10.0,Wind,Scotland,Wind
+Wathegar wind farm,58.4393,-3.2257,10.0,Wind,Scotland,Wind
+Spurness Extension,59.1893,-2.6925,10.0,Wind,Scotland,Wind
+Hoplass Farm,51.6698,-5.0127,10.0,Solar,Wales,Solar
+Lands West of Belfast Road,54.6356,-6.1148,10.0,Solar,Northern Ireland,Solar
+Mynydd Gorddu,52.4663,-3.971,10.2,Wind,Wales,Wind
+Meikle Carewe,57.0188,-2.2783,10.2,Wind,Scotland,Wind
+Manor Farm (Monmouthshire),51.8346,-2.9253,10.5,Solar,Wales,Solar
+Allt Dearg Wind Farmers LLP,55.9334,-5.4774,10.8,Wind,Scotland,Wind
+Rudbaxton Solar Park,51.8501,-4.9524,10.8,Solar,Wales,Solar
+Teiges,54.3031,-7.3985,11.0,Wind,Northern Ireland,Wind
+Cashlie,56.5431,-4.4651,11.0,Hydro,Scotland,Hydro
+Hendre Fawr Farm,51.7409,-3.5913,11.6,Solar,Wales,Solar
+Moel Maelogen A Phase 2,53.1363,-3.725,11.7,Wind,Wales,Wind
+Altahullion Extension,54.9626,-7.0341,11.7,Wind,Northern Ireland,Wind
+Middleton,55.7751,-4.3426,12.0,Wind,Scotland,Wind
+Methlick Farmers Wind Energy Project,57.4276,-2.2431,12.0,Wind,Scotland,Wind
+Mynydd Portref Wind Farm extension,51.5604,-3.4496,12.0,Wind,Wales,Wind
+Tod Hill Farm Wind Turbines,56.0325,-3.8621,12.0,Wind,Scotland,Wind
+Cloonty Wind Farm,55.1185,-6.3958,12.0,Wind,Northern Ireland,Wind
+Carsfad,54.941,-3.9278,12.0,Hydro,Scotland,Hydro
+Monnaboy Wind Farm,54.9791,-7.1341,12.0,Wind,Northern Ireland,Wind
+Shoals Hook Farm,51.8135,-4.9417,12.1,Solar,Wales,Solar
+Muirhall,55.7669,-3.5858,12.3,Wind,Scotland,Wind
+Rhodders,56.2042,-3.7824,12.3,Wind,Scotland,Wind
+Dummuie,57.4511,-2.6915,12.3,Wind,Scotland,Wind
+Gordonstown,57.4619,-2.4828,12.5,Wind,Scotland,Wind
+Crockdun,54.5689,-7.0494,12.5,Wind,Northern Ireland,Wind
+Speyside Biomass CHP Plant,57.4947,-3.2089,12.5,Biomass,Scotland,Biomass and other
+Westfield Biomass Power Station,56.1417,-3.3051,12.5,Biomass,Scotland,Biomass and other
+Levenseat EfW,55.779,-3.678,12.5,Biomass,Scotland,Biomass and other
+Bodorgan Solar Farm,53.1787,-4.4148,12.6,Solar,Wales,Solar
+Ballygarvey Road,54.8839,-6.2536,13.0,Solar,Northern Ireland,Solar
+Boulfruich,58.2999,-3.4434,13.0,Wind,Scotland,Wind
+Hunterston Test Centre,55.736,-4.888,13.0,Wind,Scotland,Wind
+Errol Estate,56.3677,-3.2771,13.0,Solar,Scotland,Solar
+Hare Hill,55.3628,-4.1263,13.2,Wind,Scotland,Wind
+Hendai Farm,51.6745,-3.2765,13.4,Solar,Wales,Solar
+Ballinderry Road Solar Phase 1 (Lisburn),54.5181,-6.0994,13.5,Solar,Northern Ireland,Solar
+Clawdd Ddu,51.7708,-4.038,13.52,Solar,Wales,Solar
+Crystal Rig 3,55.9264,-2.5345,13.8,Wind,Scotland,Wind
+Pentland Road,58.2572,-6.5108,13.8,Wind,Scotland,Wind
+Ewe Hill I,55.1071,-3.3339,13.8,Wind,Scotland,Wind
+Eglish Mountain,54.8838,-7.2136,13.8,Wind,Northern Ireland,Wind
+Cregganconroe,54.6226,-6.9791,13.8,Wind,Northern Ireland,Wind
+Carn Hill,54.7313,-5.9118,13.8,Wind,Northern Ireland,Wind
+Seegronan,54.6333,-6.3,13.8,Wind,Northern Ireland,Wind
+Inishative,54.5669,-7.0096,13.8,Wind,Northern Ireland,Wind
+Parciau Farm Solar Park,53.1653,-4.2414,13.9,Solar,Wales,Solar
+Pates Hill,55.8164,-3.6113,14.0,Wind,Scotland,Wind
+Earlstoun,54.941,-3.9278,14.0,Hydro,Scotland,Hydro
+Western Wood Energy Plant,51.5675,-3.7626,14.0,Biomass,Wales,Biomass and other
+Hafod-Y-Dafal Farm,51.7258,-3.1582,14.0,Solar,Wales,Solar
+Dunbar Power Plant,55.9747,-2.4604,14.0,Biomass,Scotland,Biomass and other
+Bankend Rig,55.5783,-4.1342,14.3,Wind,Scotland,Wind
+Tullymurdoch Wind Farm,56.6549,-3.3134,14.4,Wind,Scotland,Wind
+Mynydd Clogau,52.5784,-3.4285,14.5,Wind,Wales,Wind
+Brynteg,51.7128,-4.1781,14.79,Solar,Wales,Solar
+Cnoc Donn Arnicle,55.58,-5.5681,15.0,Wind,Scotland,Wind
+Curryfree Wind Farm,54.9293,-7.3167,15.0,Wind,Northern Ireland,Wind
+Black Law Extension - 1b,55.7622,-3.7626,15.0,Wind,Scotland,Wind
+Nant,55.9846,-4.821,15.0,Hydro,Scotland,Hydro
+Nutberry,55.5995,-3.9216,15.0,Wind,Scotland,Wind
+Court Colman solar park,51.5227,-3.6187,15.0,Solar,Wales,Solar
+Torr Achilty,57.554,-4.5984,15.0,Hydro,Scotland,Hydro
+Crockandun,54.7395,-6.7719,15.0,Wind,Northern Ireland,Wind
+Crockagarran,54.5502,-7.0168,15.0,Wind,Northern Ireland,Wind
+Ora More,54.3385,-7.8959,15.0,Wind,Northern Ireland,Wind
+Garves Mountain Farm,55.0018,-6.5649,15.0,Wind,Northern Ireland,Wind
+Cowie Biomass Facility,56.0769,-3.8639,15.0,Biomass,Scotland,Biomass and other
+Molly Mountain,54.1979,-7.6365,15.0,Wind,Northern Ireland,Wind
+Kingsburn,56.089,-4.1231,15.0,Wind,Scotland,Wind
+Gortfinbar,54.544,-7.0197,15.0,Wind,Northern Ireland,Wind
+Bryn yr Odyn Solar Farm,53.2333,-4.4047,15.0,Solar,Wales,Solar
+Pitlochry,56.6991,-3.7406,15.0,Hydro,Scotland,Hydro
+Evermore Renewable Energy (CHP) / Lisahally Power Station,55.0346,-7.2512,15.0,Biomass,Northern Ireland,Biomass and other
+Clachan Flats,56.2881,-4.9429,15.03,Wind,Scotland,Wind
+Cemmaes,52.6579,-3.6721,15.3,Wind,Wales,Wind
+Cemmaes 'C' Wind Farm,52.6399,-3.6743,15.3,Wind,Wales,Wind
+Carscreugh Renewable Energy Park,54.8591,-4.728,15.3,Wind,Scotland,Wind
+Carno 'A'and 'B' Wind Farm  (Extension),52.5423,-3.5792,15.6,Wind,Wales,Wind
+Bowbeat (Roughside),55.7117,-3.1336,15.6,Wind,Scotland,Wind
+Hagshaw Hill 1,55.5553,-3.9201,15.6,Wind,Scotland,Wind
+Bowbeat (Emly Bank),55.7117,-3.1336,15.6,Wind,Scotland,Wind
+Deucheran Hill,55.6293,-5.544,15.75,Wind,Scotland,Wind
+Parc Adfer EfW,53.2368,-3.0343,16.0,Biomass,Wales,Biomass and other
+Kirkwall,58.9848,-2.9587,16.0,Oil,Scotland,Fossil fuels
+Church Hill,54.654,-7.7128,16.0,Wind,Northern Ireland,Wind
+Earlseat,56.1737,-3.0813,16.0,Wind,Scotland,Wind
+Langhope Rig,55.4707,-2.9399,16.0,Wind,Scotland,Wind
+Shantavny Scotch,54.4766,-7.09,16.1,Wind,Northern Ireland,Wind
+Hare Hill 2,55.3628,-4.1263,16.15,Wind,Scotland,Wind
+Boyndie,57.6607,-2.6518,16.3,Wind,Scotland,Wind
+Bryn Du,52.4147,-3.707,16.4,Wind,Wales,Wind
+Finlarig,56.2441,-4.2164,16.5,Hydro,Scotland,Hydro
+Boyndie Airfield,57.6653,-2.639,16.7,Wind,Scotland,Wind
+Carno 'A' Wind Farm,52.5423,-3.5792,16.8,Wind,Wales,Wind
+Callagheen,54.4178,-8.093,16.9,Wind,Northern Ireland,Wind
+Liberty Steel Dalzell,55.7884,-3.9822,17.0,Biomass,Scotland,Biomass and other
+Livishie,57.2202,-4.6474,17.0,Hydro,Scotland,Hydro
+Culligran,57.346,-4.7627,17.0,Hydro,Scotland,Hydro
+Meall an Tuirc Wind Farm,57.71,-4.427,17.0,Wind,Scotland,Wind
+Dun Law 1,55.8065,-2.846,17.16,Wind,Scotland,Wind
+Tullo,56.9639,-2.2108,17.5,Wind,Scotland,Wind
+Fforch Nest Wind Farm pt2,51.6065,-3.496,17.5,Wind,Wales,Wind
+Altaveedan Wind Farm,55.0847,-6.2578,17.9,Wind,Northern Ireland,Wind
+Millour Hill Community Windfarm (Re-submission),55.7307,-4.775,18.0,Wind,Scotland,Wind
+Lochluichart (Extension),57.6801,-4.8414,18.0,Wind,Scotland,Wind
+Uskmouth Power Station,51.5485,-2.9492,18.0,Biomass,Wales,Biomass and other
+Bann Road (Rasharkin),54.9592,-6.5147,18.0,Solar,Northern Ireland,Solar
+Llynfi Renewable Energy Park  Land at Mynydd Caerau,51.6449,-3.6211,18.0,Wind,Wales,Wind
+Caeremlyn Solar Farm,51.8279,-4.6334,18.0,Solar,Wales,Solar
+Wardlaw Wood,55.7225,-4.7895,18.0,Wind,Scotland,Wind
+Orrin,57.5294,-4.5585,18.0,Hydro,Scotland,Hydro
+Edintore Wind Farm,57.5057,-2.9625,18.0,Wind,Scotland,Wind
+Wether Hill,55.2231,-4.0452,18.2,Wind,Scotland,Wind
+Glenconway,54.976,-7.0296,18.4,Wind,Northern Ireland,Wind
+Kildrummy,57.2253,-2.7029,18.4,Wind,Scotland,Wind
+KELLAS WIND FARM,57.5677,-3.396,18.4,Wind,Scotland,Wind
+Wathegar 2 Wind Farm,58.4352,-3.2159,18.5,Wind,Scotland,Wind
+Shin,57.9333,-4.4,18.6,Hydro,Scotland,Hydro
+Tangy,55.4953,-5.6666,18.7,Wind,Scotland,Wind
+Slieve Divena Phase 2 Wind Farm,54.5086,-7.1064,18.8,Wind,Northern Ireland,Wind
+Pearie Law,55.8205,-3.5624,19.2,Wind,Scotland,Wind
+An Suidhe,56.2187,-5.2194,19.3,Wind,Scotland,Wind
+Kinlochleven Hydro Power Station,56.7146,-4.9634,19.5,Hydro,Scotland,Hydro
+Artfield Fell,54.9704,-4.7746,19.5,Wind,Scotland,Wind
+Ceannacroc,57.1582,-4.9317,20.0,Hydro,Scotland,Hydro
+Kilmorack,57.4632,-4.5121,20.0,Hydro,Scotland,Hydro
+Invergarry,57.0721,-4.774,20.0,Hydro,Scotland,Hydro
+Aigas,57.4574,-4.5453,20.0,Hydro,Scotland,Hydro
+Broxburn,55.9192,-3.4554,20.0,Storage,Scotland,Biomass and other
+Pant y wal extension,51.5872,-3.522,20.0,Wind,Wales,Wind
+Craigengelt,56.0543,-4.0497,20.0,Wind,Scotland,Wind
+Hunter's Hill,54.439,-7.3415,20.0,Wind,Northern Ireland,Wind
+Screggagh,54.4624,-7.3329,20.0,Wind,Northern Ireland,Wind
+Land approx 75m South of 141,54.6863,-7.0886,20.0,Wind,Northern Ireland,Wind
+Llyn Alaw,53.3534,-4.4379,20.4,Wind,Wales,Wind
+Llanbabo Wind Farm,53.3544,-4.4656,20.4,Wind,Wales,Wind
+Cour Wind Farm,55.6807,-5.4849,20.5,Wind,Scotland,Wind
+Ewe Hill II,55.1071,-3.3339,20.7,Wind,Scotland,Wind
+Crystal Rig Extension II,55.9129,-2.5455,20.7,Wind,Scotland,Wind
+Townlands of Carrickatane,54.8949,-7.1997,20.7,Wind,Northern Ireland,Wind
+Dunmore,55.0687,-6.889,21.0,Wind,Northern Ireland,Wind
+Rathsherry (Revised Application),54.9515,-6.1757,21.0,Wind,Northern Ireland,Wind
+Tir Mostyn & Foel Goch,53.117,-3.4911,21.25,Wind,Wales,Wind
+Windy Standard,55.2971,-4.1829,21.6,Wind,Scotland,Wind
+Glenkerie,55.5385,-3.4205,22.0,Wind,Scotland,Wind
+Elginny Hill Resubmission,54.9326,-6.1929,22.0,Wind,Northern Ireland,Wind
+North Rhins,54.8771,-5.0881,22.0,Wind,Scotland,Wind
+Glen App,55.0007,-4.9897,22.0,Wind,Scotland,Wind
+Burn of Whilk,58.3568,-3.2039,22.5,Wind,Scotland,Wind
+Freasdail Wind Farm,55.777,-5.4706,22.5,Wind,Scotland,Wind
+Mynydd Bwllfa Wind Farm - Resubmission,51.7147,-3.5098,22.5,Wind,Wales,Wind
+Alltwalis,51.8555,-4.3053,23.0,Wind,Wales,Wind
+Blaengwen (Re-Submission),51.9778,-4.238,23.0,Wind,Wales,Wind
+Beinneun Windfarm Extension,57.0956,-4.9655,23.8,Wind,Scotland,Wind
+Kendoon,55.0736,-4.1408,24.0,Hydro,Scotland,Hydro
+Maerdy,51.6978,-3.5179,24.0,Wind,Wales,Wind
+Glenlee,54.941,-3.9278,24.0,Hydro,Scotland,Hydro
+Ardrossan,55.6439,-4.8061,24.0,Wind,Scotland,Wind
+Inverclyde Wind Farm (Corlic Hill),55.9185,-4.7289,24.0,Wind,Scotland,Wind
+Stornoway,58.2092,-6.3865,24.0,Oil,Scotland,Fossil fuels
+Tiers Cross Solar Farm,51.7491,-5.0407,24.0,Solar,Wales,Solar
+Tirgwynt,52.6105,-3.4791,24.6,Wind,Wales,Wind
+Rosehall,57.9956,-4.547,24.7,Wind,Scotland,Wind
+Easter Tulloch Wind Farm (Tullo Extension),56.8364,-2.3957,25.0,Wind,Scotland,Wind
+Bann Road (Tullaghans Road),54.9985,-6.4404,25.0,Solar,Northern Ireland,Solar
+Minnygap (Resubmission),55.2488,-3.5148,25.0,Wind,Scotland,Wind
+Inverawe,57.0363,-5.6812,25.0,Hydro,Scotland,Hydro
+Pant y wal,51.6129,-3.505,25.0,Wind,Wales,Wind
+Little Raith Farm,56.1194,-3.2522,25.0,Wind,Scotland,Wind
+Castlecraig,54.6309,-7.5872,25.0,Wind,Northern Ireland,Wind
+St. Johns Hill,56.8886,-2.2724,25.0,Wind,Scotland,Wind
+Gruig,55.0188,-6.2857,25.0,Wind,Northern Ireland,Wind
+Hillside Solar Farm,54.5601,-6.1807,25.2,Solar,Northern Ireland,Solar
+Whiteside Hill,55.3574,-4.0294,25.3,Wind,Scotland,Wind
+Former Maghaberry Airfield,54.5058,-6.1863,25.7,Solar,Northern Ireland,Solar
+Glens of Foudland,57.4253,-2.6361,26.0,Wind,Scotland,Wind
+Burnhead Moss,55.9121,-3.7748,26.0,Wind,Scotland,Wind
+Altahullion,54.9702,-6.9996,26.0,Wind,Northern Ireland,Wind
+Hagshaw Hill 2,55.5666,-3.9203,26.0,Wind,Scotland,Wind
+Maesgwyn,51.7365,-3.6596,26.0,Wind,Wales,Wind
+Caledonian Papermill,55.5796,-4.6395,26.0,Biomass,Scotland,Biomass and other
+Dungavel,55.6086,-4.0977,26.0,Wind,Scotland,Wind
+Bad a Cheo Wind Farm,58.4205,-3.4292,26.7,Wind,Scotland,Wind
+Green Knowes,56.2492,-3.6663,27.0,Wind,Scotland,Wind
+Glenchamber,54.9634,-4.7543,27.5,Wind,Scotland,Wind
+Ben Aketil,57.4298,-6.4583,27.6,Wind,Scotland,Wind
+Long Mountain,54.9841,-6.442,27.6,Wind,Northern Ireland,Wind
+Assel Valley,55.2265,-4.7787,27.6,Wind,Scotland,Wind
+Glenconway 2 (formerly Altahullion Phase III),54.9705,-7.0348,27.6,Wind,Northern Ireland,Wind
+Hill of Glaschyle Wind Farm,57.5105,-3.6156,27.6,Wind,Scotland,Wind
+Toddleburn,55.7686,-2.8774,27.6,Wind,Scotland,Wind
+Crighshane,54.6399,-7.7526,28.0,Wind,Northern Ireland,Wind
+Calder Water Community Wind Farm,55.6374,-4.2119,28.0,Wind,Scotland,Wind
+Kelburn,55.7563,-4.8062,28.0,Wind,Scotland,Wind
+Tappaghan Wind Farm,54.5471,-7.6956,28.5,Wind,Northern Ireland,Wind
+Drone Hill,55.8979,-2.2619,28.6,Wind,Scotland,Wind
+Black Hill,55.7992,-2.4322,28.6,Wind,Scotland,Wind
+Penmanshiel Wind Farm,55.8969,-2.3213,28.7,Wind,Scotland,Wind
+Beinn an Tuirc 1,55.5732,-5.5874,29.7,Wind,Scotland,Wind
+Cruach Mhor,56.039,-5.1559,29.75,Wind,Scotland,Wind
+Beinn Tharsuinn,57.7882,-4.2482,29.75,Wind,Scotland,Wind
+Dun Law 2,55.7868,-2.8423,29.75,Wind,Scotland,Wind
+Beinn Tharsuinn Windfarm Project,57.8053,-4.329,29.8,Wind,Scotland,Wind
+Quixwood Moor,55.8674,-2.3527,29.9,Wind,Scotland,Wind
+Coire Na Cloiche Wind Farm,57.7696,-4.3732,29.9,Wind,Scotland,Wind
+Stroupster,58.5719,-3.137,29.9,Wind,Scotland,Wind
+Hill of Stroupster Windfarm,58.5793,-3.1324,29.9,Wind,Scotland,Wind
+Slieve Divena,54.5086,-7.1064,30.0,Wind,Northern Ireland,Wind
+Hywind Scotland Pilot Park (Hywind 2) Demonstrator,57.5075,-1.4426,30.0,Wind,Scotland,Wind
+West Browncastle,55.659,-4.2091,30.0,Wind,Scotland,Wind
+Trident Park,51.4726,-3.1506,30.0,Biomass,Wales,Biomass and other
+Curraghamulkin (Dooish Wind Farm),54.5778,-7.5141,30.0,Wind,Northern Ireland,Wind
+Roughside Hill,55.7046,-3.0677,30.0,Wind,Scotland,Wind
+Burnfoot Hill,56.2091,-3.7728,30.1,Wind,Scotland,Wind
+Tormywheel,55.8048,-3.6721,30.8,Wind,Scotland,Wind
+Dalswinton,55.1841,-3.6506,30.8,Wind,Scotland,Wind
+Llandinam Windfarm,52.4421,-3.4308,31.0,Wind,Wales,Wind
+Fenton Home Farm,51.8195,-4.9189,31.3,Solar,Wales,Solar
+Dolgarrog,53.1912,-3.8426,32.0,Hydro,Wales,Hydro
+Ffynnon Oer,51.683,-3.6287,32.0,Wind,Wales,Wind
+Calliachar,56.6277,-3.8761,32.2,Wind,Scotland,Wind
+Baglan Bay OCGT,51.5924,-3.7802,32.3,Gas,Wales,Fossil fuels
+Sanquhar Community Windfarm,55.3442,-4.0466,32.4,Wind,Scotland,Wind
+Mynydd Y Gwair Wind Farm (resubmission),51.7492,-3.9381,32.8,Wind,Wales,Wind
+Tongland,55.0736,-4.1408,33.0,Hydro,Scotland,Hydro
+Carno,52.5494,-3.6082,33.6,Wind,Wales,Wind
+Garreg Lwyd,52.4131,-3.2841,34.0,Wind,Wales,Wind
+Tummel,56.7075,-4.021,34.0,Hydro,Scotland,Hydro
+Halsary Wind Farm,58.4309,-3.4444,34.0,Wind,Scotland,Wind
+Mynydd y Betws,51.7728,-3.929,34.5,Wind,Wales,Wind
+Tievenameenta,54.705,-7.591,34.5,Wind,Northern Ireland,Wind
+Airies Farm,54.8021,-4.6577,35.0,Wind,Scotland,Wind
+Aberthaw Power Station Biomass,51.3875,-3.4066,35.0,Biomass,Wales,Biomass and other
+Maentwrog,52.946,-3.9879,35.3,Hydro,Wales,Hydro
+Auchrobert Wind Farm,55.624,-3.9842,36.0,Wind,Scotland,Wind
+Great Glen Scheme,57.2016,-4.7213,36.0,Hydro,Scotland,Hydro
+Andershaw,55.5093,-3.8463,36.3,Wind,Scotland,Wind
+Drumderg,56.6222,-3.232,36.8,Wind,Scotland,Wind
+Novar 2,57.71,-4.427,36.8,Wind,Scotland,Wind
+Minsca,55.1221,-3.3529,36.8,Wind,Scotland,Wind
+Clashindarroch,57.3665,-2.8661,36.9,Wind,Scotland,Wind
+Glenmoriston,57.1971,-4.8694,37.0,Hydro,Scotland,Hydro
+Earlsburn,56.0708,-4.0955,37.5,Wind,Scotland,Wind
+Brockaghboy Wind Farm,54.9806,-6.765,37.5,Wind,Northern Ireland,Wind
+Brenig Wind Farm (Resubmission),53.109,-3.5031,37.6,Wind,Wales,Wind
+Longpark,55.6692,-2.8275,38.0,Wind,Scotland,Wind
+Deanie,57.5167,-4.9333,38.0,Hydro,Scotland,Hydro
+Achany,58.0019,-4.5,38.0,Wind,Scotland,Wind
+Pollnalaght (Cornavarrow),54.5683,-7.441,38.4,Wind,Northern Ireland,Wind
+Tom Nan Clach (redesign),57.3929,-3.8917,39.0,Wind,Scotland,Wind
+Clachan,56.3,-5.5833,40.0,Hydro,Scotland,Hydro
+Margam Green Energy Plant,51.5633,-3.7479,40.0,Biomass,Wales,Biomass and other
+Millennium Windfarm,57.1552,-4.8836,40.0,Wind,Scotland,Wind
+Fairburn,57.5329,-4.6315,40.0,Wind,Scotland,Wind
+Edinbane,57.4691,-6.4322,41.0,Wind,Scotland,Wind
+Rothes 2,57.5373,-3.363,41.4,Wind,Scotland,Wind
+Windyhill Road (Dunbeg) Wind Farm,55.0804,-6.8886,42.0,Wind,Northern Ireland,Wind
+A'Chruach,56.1528,-5.3102,42.6,Wind,Scotland,Wind
+Beinn an Tuirc 2,55.5732,-5.5874,43.7,Wind,Scotland,Wind
+Rannoch,56.6333,-4.3667,45.0,Hydro,Scotland,Hydro
+Carraig Gheal,56.339,-5.2945,46.0,Wind,Scotland,Wind
+Lochay,54.9667,-3.4667,46.0,Hydro,Scotland,Hydro
+Corriemoillie,57.6687,-4.773,47.5,Wind,Scotland,Wind
+Kilbraur Windfarm,58.0404,-4.0588,47.5,Wind,Scotland,Wind
+Aikengall,55.9172,-2.4901,48.0,Wind,Scotland,Wind
+Hill of Towie,57.6228,-3.341,48.3,Wind,Scotland,Wind
+Causeymire,58.4435,-3.0854,48.3,Wind,Scotland,Wind
+Camster,58.4087,-3.2715,50.0,Wind,Scotland,Wind
+Afton Wind Farm,55.3116,-4.1743,50.0,Wind,Scotland,Wind
+Steven's Croft,55.1524,-3.3809,50.0,Gas,Scotland,Fossil fuels
+Aberthaw GT,51.3875,-3.4068,51.0,Gas,Wales,Fossil fuels
+Rothes,57.5373,-3.363,51.0,Wind,Scotland,Wind
+Middle Muir Wind Farm,55.5129,-3.804,51.0,Wind,Scotland,Wind
+Harburnhead Wind Farm,55.8087,-3.5322,51.7,Wind,Scotland,Wind
+Baillie,58.5679,-3.677,52.5,Wind,Scotland,Wind
+Blackcraig,55.1199,-4.0321,53.0,Wind,Scotland,Wind
+Coolkeeragh OCGT,55.0437,-7.2487,53.0,Gas,Northern Ireland,Fossil fuels
+Slieve Rushen Extension,54.1903,-7.6284,54.0,Wind,Northern Ireland,Wind
+Black Law 2,55.7622,-3.7626,55.42,Wind,Scotland,Wind
+Rheidol,52.4076,-3.8772,55.98,Hydro,Wales,Hydro
+Mark Hill,55.1284,-4.7463,56.0,Wind,Scotland,Wind
+Brechfa Forest West,51.9606,-4.1234,57.4,Wind,Wales,Wind
+Mid Hill I,56.9688,-2.4862,57.5,Wind,Scotland,Wind
+Cefn Croes,52.405,-3.7507,59.0,Wind,Wales,Wind
+North Hoyle,53.4172,-3.4486,60.0,Wind,Wales,Wind
+Moy,57.3888,-4.0488,60.0,Wind,Scotland,Wind
+Aikengall II  Wester Dod Community Wind Farm,55.9172,-2.4901,60.8,Wind,Scotland,Wind
+Clunie,57.55,-2.6167,61.2,Hydro,Scotland,Hydro
+Windy Standard II Wind Farm (Brockloch Rig Phase 1),55.2922,-4.2031,61.5,Wind,Scotland,Wind
+Crystal Rig,55.883,-2.5075,63.0,Wind,Scotland,Wind
+Paul's Hill,57.4462,-3.4762,64.0,Wind,Scotland,Wind
+Millennium,57.1552,-4.8836,65.0,Wind,Scotland,Wind
+Markinch CHP,56.2012,-3.1623,65.0,Gas,Scotland,Fossil fuels
+Galawhistle,55.5396,-3.9754,66.0,Wind,Scotland,Wind
+Berry Burn,57.4466,-3.4754,66.7,Wind,Scotland,Wind
+Lerwick,60.1545,-1.1494,67.0,Oil,Scotland,Fossil fuels
+Kilbraur,57.9924,-3.9787,67.5,Wind,Scotland,Wind
+Strathy North,58.49,-4.0336,67.65,Wind,Scotland,Wind
+Dersalloch,55.3043,-4.4882,69.0,Wind,Scotland,Wind
+Lochluichart,57.6546,-4.8167,69.0,Wind,Scotland,Wind
+Corriegarth,57.1901,-4.3596,69.0,Wind,Scotland,Wind
+Gordonbush,58.0595,-3.9591,70.0,Wind,Scotland,Wind
+Braes of Doune Wind Farm,56.2698,-4.0589,72.0,Wind,Scotland,Wind
+Shotwick,53.2409,-3.0227,72.21,Solar,Wales,Solar
+Slieve Kirk,54.9203,-7.2889,73.6,Wind,Northern Ireland,Wind
+Mid Hill,56.9688,-2.4862,75.9,Wind,Scotland,Wind
+Beinneun,57.0956,-4.9655,85.0,Wind,Scotland,Wind
+Kype Muir Wind Farm,55.6327,-4.0361,88.4,Wind,Scotland,Wind
+Rhyl Flats,53.3776,-3.6402,90.0,Wind,Wales,Wind
+Robin Rigg East,54.7642,-3.6955,90.0,Wind,Scotland,Wind
+Robin Rigg West,54.7473,-3.7293,90.0,Wind,Scotland,Wind
+Farr,57.3339,-4.103,92.0,Wind,Scotland,Wind
+European Offshore Wind Deployment Centre (EOWDC) (Aberdeen Bay - Demonstration site),57.1462,-2.0728,93.2,Wind,Scotland,Wind
+Dunmaglass,57.2515,-4.2558,94.1,Wind,Scotland,Wind
+Glendoe,57.1437,-4.6592,100.0,Hydro,Scotland,Hydro
+Whitelee Windfarm Extension phase 2,55.6394,-4.3176,109.0,Wind,Scotland,Wind
+Bhlaraidh (previously Balmacaan),57.2191,-4.5819,110.0,Wind,Scotland,Wind
+Ballylumford B OCGT,54.845,-5.787,116.0,Gas,Northern Ireland,Fossil fuels
+Hadyard Hill,55.2568,-4.7319,119.6,Wind,Scotland,Wind
+Arecleoch,55.0688,-4.7971,120.0,Wind,Scotland,Wind
+Black Law,55.7622,-3.7626,124.2,Wind,Scotland,Wind
+Harestanes,55.239,-3.5742,136.0,Wind,Scotland,Wind
+Crystal Rig 2,55.8995,-2.5293,138.0,Wind,Scotland,Wind
+Kilroot OCGT,54.7251,-5.7643,142.0,Gas,Northern Ireland,Fossil fuels
+Fallago Rig,55.8313,-2.688,144.0,Wind,Scotland,Wind
+Sloy,56.2512,-4.7117,152.5,Hydro,Scotland,Hydro
+Clyde Wind Farm Extension (Clyde 2),55.5041,-3.5479,172.8,Wind,Scotland,Wind
+Dorenell Wind Farm (Previously Site A and B Scaut Hill),57.3509,-3.1317,177.0,Wind,Scotland,Wind
+Griffin,56.5812,-3.7338,188.6,Wind,Scotland,Wind
+Whitelee 2,55.6772,-4.2868,217.02,Wind,Scotland,Wind
+Pen y Cymoedd,51.6555,-3.6957,228.0,Wind,Wales,Wind
+Stronelairg Wind Farm,57.1269,-4.5264,228.0,Wind,Scotland,Wind
+Uskmouth Power,51.5491,-2.9705,230.0,Coal,Wales,Fossil fuels
+Barry,51.4089,-3.2301,235.0,Gas,Wales,Fossil fuels
+Kilgallioch wind farm,54.9885,-4.8017,239.0,Wind,Scotland,Wind
+Foyers,57.2618,-4.4835,300.0,Hydro,Scotland,Hydro
+Whitelee,55.6812,-4.2791,322.0,Wind,Scotland,Wind
+Clyde Wind Farm,55.4416,-3.5427,350.0,Wind,Scotland,Wind
+Ffestiniog,52.9807,-3.9686,360.0,Hydro,Wales,Hydro
+Coolkeeragh,55.0437,-7.2487,408.0,Gas,Northern Ireland,Fossil fuels
+Cruachan,56.4112,-5.1135,440.0,Hydro,Scotland,Hydro
+Cruachan,56.394,-5.115,440.0,Hydro,Scotland,Hydro
+Deeside,53.2332,-3.0547,515.0,Gas,Wales,Fossil fuels
+Baglan Bay CCGT,51.6145,-3.8352,520.0,Gas,Wales,Fossil fuels
+Kilroot,54.7255,-5.7653,520.0,Coal,Northern Ireland,Fossil fuels
+Ballylumford B,54.845,-5.787,540.0,Gas,Northern Ireland,Fossil fuels
+Gwynt y Mor,53.454,-3.6266,576.0,Wind,Wales,Wind
+Beatrice,58.0882,-2.9502,588.0,Wind,Scotland,Wind
+Ballylumford C,54.8428,-5.7853,616.0,Gas,Northern Ireland,Fossil fuels
+Severn Power,51.5475,-2.975,850.0,Gas,Wales,Fossil fuels
+Hunterston B,55.7204,-4.8964,965.0,Nuclear,Scotland,Nuclear
+Peterhead,57.4772,-1.7889,1180.0,Gas,Scotland,Fossil fuels
+Torness,55.9679,-2.4086,1185.0,Nuclear,Scotland,Nuclear
+Connahs Quay,53.2317,-3.0815,1380.0,Gas,Wales,Fossil fuels
+Aberthaw B,51.3873,-3.4049,1586.0,Coal,Wales,Fossil fuels
+Dinorwig,53.1186,-4.1139,1728.0,Hydro,Wales,Hydro
+Dinorwig,53.1181,-4.1032,1800.0,Hydro,Wales,Hydro
+Pembroke,51.685,-4.99,2180.0,Gas,Wales,Fossil fuels

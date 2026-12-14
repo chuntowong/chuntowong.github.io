@@ -1,0 +1,97 @@
+rank,nation,market,median_multiple,rating
+96,Hong Kong,Hong Kong,14.1,Impossibly unaffordable
+95,Australia,"Sydney, NSW",14.0,Impossibly unaffordable
+94,United States,"San Jose, CA",11.3,Impossibly unaffordable
+93,Australia,"Adelaide, SA",11.2,Impossibly unaffordable
+92,Canada,"Vancouver, BC",10.8,Impossibly unaffordable
+91,United States,"Los Angeles, CA",10.7,Impossibly unaffordable
+90,United States,"Honolulu, HI",10.4,Impossibly unaffordable
+89,Australia,"Brisbane, QLD",9.9,Impossibly unaffordable
+88,Australia,"Melbourne, VIC",9.5,Impossibly unaffordable
+87,United States,"San Francisco, CA",9.4,Impossibly unaffordable
+86,United States,"San Diego, CA",9.0,Impossibly unaffordable
+85,United Kingdom,Greater London,8.5,Severely unaffordable
+84,Australia,"Perth, WA",8.0,Severely unaffordable
+82,United States,"Miami, FL",7.7,Severely unaffordable
+82,New Zealand,Auckland,7.7,Severely unaffordable
+81,Canada,"Toronto, ON",7.6,Severely unaffordable
+80,United States,"New York, NY-NJ-PA",7.5,Severely unaffordable
+79,United Kingdom,Warrington & Cheshire,7.3,Severely unaffordable
+77,United Kingdom,Bristol-Bath,7.2,Severely unaffordable
+77,United Kingdom,Bournemouth & Dorset,7.2,Severely unaffordable
+75,United Kingdom,London Exurbs,6.9,Severely unaffordable
+75,United States,"Seattle, WA",6.9,Severely unaffordable
+74,United States,"Boston, MA-NH",6.6,Severely unaffordable
+73,United States,"Providence, RI-MA",6.5,Severely unaffordable
+72,United States,"Riverside-San Bernardino, CA",6.3,Severely unaffordable
+71,United Kingdom,Swindon,6.2,Severely unaffordable
+70,United Kingdom,Greater Manchester,6.1,Severely unaffordable
+68,United States,"Portland, OR-WA",5.9,Severely unaffordable
+68,United States,"Denver, CO",5.9,Severely unaffordable
+64,United Kingdom,Plymouth & Devon,5.8,Severely unaffordable
+64,United States,"Las Vegas, NV",5.8,Severely unaffordable
+64,Canada,"Montreal, QC",5.8,Severely unaffordable
+64,United States,"Salt Lake City, UT",5.8,Severely unaffordable
+62,United States,"Fresno, CA",5.7,Severely unaffordable
+62,United Kingdom,Northampton,5.7,Severely unaffordable
+59,United States,"Milwaukee, WI",5.5,Severely unaffordable
+59,United Kingdom,Leicester & Leicestershire,5.5,Severely unaffordable
+59,United Kingdom,Leeds,5.5,Severely unaffordable
+58,United States,"Sacramento, CA",5.4,Severely unaffordable
+57,United States,"Orlando, FL",5.3,Severely unaffordable
+56,United Kingdom,Liverpool,5.2,Severely unaffordable
+51,United States,"Phoenix, AZ",5.1,Severely unaffordable
+51,United States,"Washington, DC-VA-MD-WV",5.1,Severely unaffordable
+51,United Kingdom,Hull & Humber,5.1,Severely unaffordable
+51,United States,"Richmond, VA",5.1,Severely unaffordable
+51,United States,"Tucson, AZ",5.1,Severely unaffordable
+49,United States,"Tampa-St. Petersburg, FL",5.0,Seriously unaffordable
+49,Canada,"Ottawa-Gatineau, ON-QC",5.0,Seriously unaffordable
+46,United Kingdom,Blackpool & Lancashire,4.9,Seriously unaffordable
+46,United States,"Charlotte, NC-SC",4.9,Seriously unaffordable
+46,Ireland,Dublin,4.9,Seriously unaffordable
+43,United States,"Nashville, TN",4.7,Seriously unaffordable
+43,United States,"Jacksonville, FL",4.7,Seriously unaffordable
+43,United Kingdom,West Midlands,4.7,Seriously unaffordable
+42,United States,"Austin, TX",4.6,Seriously unaffordable
+37,United States,"New Orleans, LA",4.5,Seriously unaffordable
+37,United Kingdom,Newcastle,4.5,Seriously unaffordable
+37,United Kingdom,Stoke on Trent & Staffordshire,4.5,Seriously unaffordable
+37,United Kingdom,Derby & Derbyshire,4.5,Seriously unaffordable
+37,United States,"Greenville, SC",4.5,Seriously unaffordable
+28,United States,"Birmingham, AL",4.4,Seriously unaffordable
+28,United States,"Chicago, IL-IN-WI",4.4,Seriously unaffordable
+28,United Kingdom,Edinburgh,4.4,Seriously unaffordable
+28,United States,"Baltimore, MD",4.4,Seriously unaffordable
+28,United States,"Philadelphia, PA-NJ-DE-MD",4.4,Seriously unaffordable
+28,United States,"Raleigh, NC",4.4,Seriously unaffordable
+28,United States,"Hartford, CT",4.4,Seriously unaffordable
+28,United Kingdom,Nottingham,4.4,Seriously unaffordable
+28,United States,"Virginia Beach-Norfolk, VA-NC",4.4,Seriously unaffordable
+25,Canada,"Calgary, AB",4.3,Seriously unaffordable
+25,United States,"Memphis, TN-MS-AR",4.3,Seriously unaffordable
+25,Singapore,Singapore,4.3,Seriously unaffordable
+24,United States,"Grand Rapids, MI",4.2,Seriously unaffordable
+20,United States,"Indianapolis, IN",4.1,Seriously unaffordable
+20,United States,"Kansas City, MO-KS",4.1,Seriously unaffordable
+20,United States,"Houston, TX",4.1,Seriously unaffordable
+20,United States,"Columbus, OH",4.1,Seriously unaffordable
+16,United States,"Atlanta, GA",4.0,Moderately unaffordable
+16,United States,"Buffalo, NY",4.0,Moderately unaffordable
+16,United States,"Minneapolis-St. Paul, MN-WI",4.0,Moderately unaffordable
+16,United States,"San Antonio, TX",4.0,Moderately unaffordable
+11,United States,"Detroit, MI",3.9,Moderately unaffordable
+11,United Kingdom,Glasgow,3.9,Moderately unaffordable
+11,United States,"Cincinnati, OH-KY-IN",3.9,Moderately unaffordable
+11,United States,"Tulsa, OK",3.9,Moderately unaffordable
+11,United States,"Dallas-Fort Worth, TX",3.9,Moderately unaffordable
+9,United Kingdom,Middlesbrough & Durham,3.8,Moderately unaffordable
+9,United States,"Louisville, KY-IN",3.8,Moderately unaffordable
+7,United Kingdom,Sheffield,3.7,Moderately unaffordable
+7,United States,"Omaha, NE-IA",3.7,Moderately unaffordable
+3,United States,"Oklahoma City, OK",3.6,Moderately unaffordable
+3,Canada,"Edmonton, AB",3.6,Moderately unaffordable
+3,United States,"St. Louis, MO-IL",3.6,Moderately unaffordable
+3,United States,"Rochester, NY",3.6,Moderately unaffordable
+2,United States,"Pittsburgh, PA",3.2,Moderately unaffordable
+1,United States,"Cleveland, OH",3.1,Moderately unaffordable

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC10 chart 1 (machine learning: k-means clustering). Every council in Scotland and Wales, coloured by the group k-means put it in (CC10 notebook), joined to the council shapes with a lookup. Grey: no data (the three island councils have no unemployment figures). Tooltip: the three most similar councils (nearest neighbours).",
+  "title": {
+    "text": "Four kinds of council in Scotland and Wales",
+    "subtitle": [
+      "Groups found by k-means clustering on six indicators. Grey: no data. Hover for the most similar councils",
+      "Source: ONS and devolved governments, via PP434 course data"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "width": 340,
+  "height": 480,
+  "projection": {
+    "type": "mercator"
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/CTRY_UK.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#f2f2f2",
+        "stroke": "white"
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_SCT_2026_05.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
+      },
+      "transform": [
+        {
+          "lookup": "properties.id",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/cc10_council_clusters.csv"
+            },
+            "key": "geo_id",
+            "fields": [
+              "group",
+              "most_alike"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "!isValid(datum.group)",
+            "value": "#c9c9c9"
+          },
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Group 1",
+              "Group 2",
+              "Group 3",
+              "Group 4"
+            ],
+            "range": [
+              "#363E86",
+              "#159382",
+              "#E0112b",
+              "#F2B705"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "properties.name",
+            "title": "Council"
+          },
+          {
+            "field": "group",
+            "title": "Group"
+          },
+          {
+            "field": "most_alike",
+            "title": "Most alike"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_WLS_2026_05.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
+      },
+      "transform": [
+        {
+          "lookup": "properties.id",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/cc10_council_clusters.csv"
+            },
+            "key": "geo_id",
+            "fields": [
+              "group",
+              "most_alike"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "!isValid(datum.group)",
+            "value": "#c9c9c9"
+          },
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Group 1",
+              "Group 2",
+              "Group 3",
+              "Group 4"
+            ],
+            "range": [
+              "#363E86",
+              "#159382",
+              "#E0112b",
+              "#F2B705"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "properties.name",
+            "title": "Council"
+          },
+          {
+            "field": "group",
+            "title": "Group"
+          },
+          {
+            "field": "most_alike",
+            "title": "Most alike"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "legend": {
+      "orient": "right"
+    }
+  }
+}

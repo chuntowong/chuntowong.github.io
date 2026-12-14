@@ -1,0 +1,132 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC8 chart 1. The spread of latte prices in each UK nation and English region, 2025, following the Week 8 DS8_04 pattern: a rule from the 10th to the 90th percentile, a bar from the 25th to the 75th, and a dot at the median. Percentiles calculated in pandas (CC8 notebook). Devolved nations in red.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/cc8_latte_range_by_region_2025.csv"
+  },
+  "width": 380,
+  "height": {
+    "step": 24
+  },
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "The price of a latte across the UK, 2025",
+    "subtitle": [
+      "Line: 10th to 90th percentile. Bar: middle half of prices. Dot: median. Red: devolved nations",
+      "Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "y": {
+      "field": "region",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "median",
+        "order": "descending"
+      },
+      "axis": {
+        "labelLimit": 220
+      }
+    },
+    "color": {
+      "condition": {
+        "test": "datum.devolved === 'yes'",
+        "value": "#E0112b"
+      },
+      "value": "#363E86"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "x": {
+          "field": "p10",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2.5,
+              5.5
+            ]
+          },
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ],
+            "labelExpr": "'£' + format(datum.value, '.2f')"
+          }
+        },
+        "x2": {
+          "field": "p90"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "height": 10,
+        "opacity": 0.35
+      },
+      "encoding": {
+        "x": {
+          "field": "p25",
+          "type": "quantitative"
+        },
+        "x2": {
+          "field": "p75"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 60,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "median",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "region",
+            "title": "Area"
+          },
+          {
+            "field": "median",
+            "title": "Median (£)",
+            "format": ".2f"
+          },
+          {
+            "field": "p10",
+            "title": "10th percentile (£)",
+            "format": ".2f"
+          },
+          {
+            "field": "p90",
+            "title": "90th percentile (£)",
+            "format": ".2f"
+          },
+          {
+            "field": "count",
+            "title": "Prices",
+            "format": ","
+          }
+        ]
+      }
+    }
+  ]
+}

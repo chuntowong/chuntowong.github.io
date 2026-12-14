@@ -1,0 +1,186 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC10 advanced analytics chart: a heat map. Each economy's average total fertility rate in each five-year period, 1965 to 2025. The CSV is folded into long form, years are grouped into five-year periods with a calculate transform, and an aggregate transform takes the mean. The diverging colour scale is centred on replacement level (2.1): red below, blue above. Grey: no data (Taiwan's official figures are five-yearly, with gaps).",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/Asian_Tigers_Fertility_1960-2025.csv",
+    "format": {
+      "parse": {
+        "Year": "number",
+        "Singapore": "number",
+        "Hong Kong": "number",
+        "South Korea": "number",
+        "Taiwan": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "fold": [
+        "Singapore",
+        "Hong Kong",
+        "South Korea",
+        "Taiwan"
+      ],
+      "as": [
+        "Economy",
+        "TFR"
+      ]
+    },
+    {
+      "filter": "datum.Year >= 1965 && isValid(datum.TFR)"
+    },
+    {
+      "calculate": "floor(datum.Year / 5) * 5",
+      "as": "start"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "mean",
+          "field": "TFR",
+          "as": "TFR"
+        },
+        {
+          "op": "count",
+          "as": "years"
+        }
+      ],
+      "groupby": [
+        "Economy",
+        "start"
+      ]
+    },
+    {
+      "impute": "TFR",
+      "key": "start",
+      "groupby": [
+        "Economy"
+      ],
+      "value": 0
+    },
+    {
+      "calculate": "datum.start == 2025 ? '2025' : datum.start + '–' + substring(toString(datum.start + 4), 2)",
+      "as": "period"
+    },
+    {
+      "calculate": "datum.TFR > 0 ? format(datum.TFR, '.2f') : 'no data'",
+      "as": "TFR_text"
+    }
+  ],
+  "width": 560,
+  "height": {
+    "step": 40
+  },
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Fertility in the Asian Tigers, by five-year period",
+    "subtitle": [
+      "Average total fertility rate (births per woman). Red: below replacement level (2.1). Blue: above. Grey: no data",
+      "Sources: SingStat, World Bank, Ministry of the Interior, Taiwan"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "start",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelExpr": "datum.value == 2025 ? '2025' : datum.value + '–' + substring(toString(datum.value + 4), 2)",
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false,
+        "labelFontSize": 9
+      }
+    },
+    "y": {
+      "field": "Economy",
+      "type": "nominal",
+      "title": null,
+      "sort": [
+        "Singapore",
+        "Hong Kong",
+        "South Korea",
+        "Taiwan"
+      ],
+      "axis": {
+        "domain": false,
+        "ticks": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "white",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "datum.TFR <= 0",
+            "value": "#e3e3e3"
+          },
+          "field": "TFR",
+          "type": "quantitative",
+          "title": "TFR",
+          "scale": {
+            "scheme": "redblue",
+            "domainMid": 2.1,
+            "domain": [
+              0.7,
+              5
+            ]
+          },
+          "legend": {
+            "orient": "right",
+            "gradientLength": 120
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Economy"
+          },
+          {
+            "field": "period",
+            "title": "Period"
+          },
+          {
+            "field": "TFR_text",
+            "title": "Average TFR"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.TFR > 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 10
+      },
+      "encoding": {
+        "text": {
+          "field": "TFR",
+          "type": "quantitative",
+          "format": ".1f"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.TFR < 1.2 || datum.TFR > 3.6",
+            "value": "white"
+          },
+          "value": "#222"
+        }
+      }
+    }
+  ]
+}

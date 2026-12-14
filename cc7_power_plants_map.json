@@ -1,0 +1,132 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC7 map 1 (coordinates map). Layer 1: the UK nations base map (TopoJSON), England in light grey. Layer 2: power plants in Scotland, Wales and Northern Ireland as circles placed by latitude and longitude, sized by capacity (sqrt scale) and coloured by fuel. The nation of each plant was found with a spatial join in Colab (CC7 notebook).",
+  "title": {
+    "text": "Power plants in Scotland, Wales and Northern Ireland",
+    "subtitle": [
+      "Circle size: capacity (MW). Colour: fuel. England in light grey",
+      "Source: PP434 course data (uk_power_plants.csv)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "width": 340,
+  "height": 480,
+  "projection": {
+    "type": "mercator"
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/CTRY_UK.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "datum.properties.name === 'England'",
+            "value": "#f2f2f2"
+          },
+          "value": "#d9dfdf"
+        }
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/power_plants_devolved.csv"
+      },
+      "mark": {
+        "type": "circle",
+        "opacity": 0.75,
+        "stroke": "white",
+        "strokeWidth": 0.3
+      },
+      "encoding": {
+        "longitude": {
+          "field": "longitude",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "latitude",
+          "type": "quantitative"
+        },
+        "size": {
+          "field": "capacity_mw",
+          "type": "quantitative",
+          "title": "Capacity (MW)",
+          "scale": {
+            "type": "sqrt",
+            "range": [
+              4,
+              500
+            ]
+          },
+          "legend": {
+            "values": [
+              10,
+              100,
+              500,
+              1500
+            ]
+          }
+        },
+        "color": {
+          "field": "fuel",
+          "type": "nominal",
+          "title": "Fuel",
+          "scale": {
+            "domain": [
+              "Wind",
+              "Hydro",
+              "Solar",
+              "Nuclear",
+              "Fossil fuels",
+              "Biomass and other"
+            ],
+            "range": [
+              "#159382",
+              "#009BC0",
+              "#FFCD00",
+              "#8431a6",
+              "#3C3C3B",
+              "#A7B4BB"
+            ]
+          }
+        },
+        "order": {
+          "field": "capacity_mw",
+          "sort": "descending"
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "title": "Plant"
+          },
+          {
+            "field": "nation",
+            "title": "Nation"
+          },
+          {
+            "field": "fuel_category",
+            "title": "Fuel"
+          },
+          {
+            "field": "capacity_mw",
+            "type": "quantitative",
+            "title": "Capacity (MW)",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ]
+}

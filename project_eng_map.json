@@ -1,0 +1,100 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Chart 3. Affordability ratio for every council in England. Following the Week 7 many-years pattern: start from the CSV, filter to the year the slider picks (Week 9), then look up each council's shape by its code.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_ratio_long.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "ratio": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "pickYear",
+      "value": 2025,
+      "bind": {
+        "input": "range",
+        "min": 1997,
+        "max": 2025,
+        "step": 1,
+        "name": "Year "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.year == pickYear"
+    },
+    {
+      "lookup": "code",
+      "from": {
+        "data": {
+          "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_ENG_2023_05.json",
+          "format": {
+            "type": "topojson",
+            "feature": "geog"
+          }
+        },
+        "key": "properties.id"
+      },
+      "as": "geo"
+    }
+  ],
+  "width": 420,
+  "height": 480,
+  "projection": {
+    "type": "mercator"
+  },
+  "title": {
+    "text": {
+      "expr": "'House prices to earnings by council, ' + pickYear"
+    },
+    "subtitle": [
+      "Median price of existing homes divided by median full-time earnings. Move the slider to change the year",
+      "Source: ONS; map: jhellingsdata/map-data"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "mark": {
+    "type": "geoshape",
+    "stroke": "white",
+    "strokeWidth": 0.2
+  },
+  "encoding": {
+    "shape": {
+      "field": "geo",
+      "type": "geojson"
+    },
+    "color": {
+      "field": "ratio",
+      "type": "quantitative",
+      "title": "Price ÷ earnings",
+      "scale": {
+        "scheme": "orangered",
+        "domain": [
+          2,
+          20
+        ],
+        "clamp": true
+      },
+      "legend": {
+        "labelExpr": "datum.value >= 20 ? '20+' : datum.label"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "name",
+        "title": "Council"
+      },
+      {
+        "field": "ratio",
+        "title": "Price ÷ earnings",
+        "format": ".1f"
+      }
+    ]
+  }
+}

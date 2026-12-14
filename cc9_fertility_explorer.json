@@ -1,0 +1,167 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC9 chart 2. Live World Bank API data for eight economies. Two interactions (Week 9): a range slider param ('startYear') used in a filter and in the title; and a point selection on the economy bound to the legend, on the first layer, used in an opacity condition. A rule layer marks replacement level (2.1).",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/hkg;kor;sgp;jpn;chn;gbr;fra;usa/indicator/SP.DYN.TFRT.IN?format=json&per_page=1000",
+    "format": {
+      "property": "[1]"
+    }
+  },
+  "params": [
+    {
+      "name": "startYear",
+      "value": 1960,
+      "bind": {
+        "input": "range",
+        "min": 1960,
+        "max": 2015,
+        "step": 5,
+        "name": "From "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.value != null"
+    },
+    {
+      "calculate": "replace(replace(datum.country.value, ' SAR, China', ''), 'Korea, Rep.', 'South Korea')",
+      "as": "name"
+    },
+    {
+      "filter": "year(datum.date) >= startYear"
+    }
+  ],
+  "width": 420,
+  "height": 280,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": {
+      "expr": "'Total fertility rate since ' + startYear"
+    },
+    "subtitle": [
+      "Births per woman. Dashed line: replacement level (2.1). Move the slider to change the start year;",
+      "click an economy in the legend to highlight it. Source: World Bank API"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "params": [
+        {
+          "name": "pick",
+          "select": {
+            "type": "point",
+            "fields": [
+              "name"
+            ]
+          },
+          "bind": "legend"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ]
+          }
+        },
+        "color": {
+          "field": "name",
+          "type": "nominal",
+          "legend": {
+            "title": null
+          },
+          "scale": {
+            "domain": [
+              "Hong Kong",
+              "South Korea",
+              "Singapore",
+              "Japan",
+              "China",
+              "United Kingdom",
+              "France",
+              "United States"
+            ],
+            "range": [
+              "#E0112b",
+              "#363E86",
+              "#009BC0",
+              "#159382",
+              "#8431a6",
+              "#FFCD00",
+              "#A7B4BB",
+              "#3C3C3B"
+            ]
+          }
+        },
+        "opacity": {
+          "condition": {
+            "param": "pick",
+            "value": 1
+          },
+          "value": 0.12
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "title": "Economy"
+          },
+          {
+            "field": "date",
+            "title": "Year"
+          },
+          {
+            "field": "value",
+            "title": "TFR",
+            "format": ".2f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "y": 2.1
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          2
+        ],
+        "color": "grey"
+      },
+      "encoding": {
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

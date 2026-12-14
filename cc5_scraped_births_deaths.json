@@ -1,0 +1,107 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC5 scraper chart. Data scraped from the Wikipedia 'Demographics of Hong Kong' vital statistics table with pd.read_html (see the Colab notebook), cleaned and saved in tidy (long) form: one row per year and series.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/hk_births_deaths_long.csv",
+    "format": {
+      "parse": {
+        "year": "date:'%Y'",
+        "value": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "filter": "year(datum.year) >= 1950"
+    }
+  ],
+  "width": 400,
+  "height": 280,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Hong Kong: live births and deaths each year",
+    "subtitle": [
+      "Number per year, 1950 onwards",
+      "Source: Wikipedia, Demographics of Hong Kong (scraped)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ],
+        "format": "~s"
+      }
+    },
+    "color": {
+      "field": "series",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Live births",
+          "Deaths"
+        ],
+        "range": [
+          "#363E86",
+          "#E0112b"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "fontSize": 11
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "temporal",
+          "aggregate": "max"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "aggregate": {
+            "argmax": "year"
+          }
+        },
+        "text": {
+          "field": "series",
+          "type": "nominal",
+          "aggregate": {
+            "argmax": "year"
+          }
+        }
+      }
+    }
+  ]
+}

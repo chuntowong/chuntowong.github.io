@@ -1,0 +1,115 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Chart 7. Homes added in England each year: the change in England's total dwelling stock (sum of every council in GOV.UK Live Table 125). A basic bar chart (Week 2) with a rule for the government's target of 300,000 homes a year.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_homes_added.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "homes_added": "number"
+      }
+    }
+  },
+  "width": 480,
+  "height": 260,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "How many homes does England add each year?",
+    "subtitle": [
+      "Change in England's total dwelling stock, by year. Red line: government target of 300,000 homes a year",
+      "Source: GOV.UK (MHCLG) Live Table 125"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#363E86"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "ordinal",
+          "title": null,
+          "axis": {
+            "labelAngle": 0,
+            "labelExpr": "datum.value % 4 == 0 ? datum.value : ''"
+          }
+        },
+        "y": {
+          "field": "homes_added",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ],
+            "format": "~s"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "homes_added",
+            "title": "Homes added",
+            "format": ","
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "y": 300000,
+            "label": "Target: 300,000 a year"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#E0112b",
+            "strokeWidth": 2
+          },
+          "encoding": {
+            "y": {
+              "field": "y",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dy": -8,
+            "x": 4,
+            "fontSize": 11,
+            "fontWeight": "bold",
+            "color": "#E0112b"
+          },
+          "encoding": {
+            "y": {
+              "field": "y",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC9 chart 1. Two interactions (Week 9): a dropdown param ('dish', bound to a select input) used in a filter and in the title; and a point selection on nation bound to the legend, used in an opacity condition. Data: median menu prices by dish, nation and year (CC9 notebook).",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/cc9_menu_median_by_nation_dish.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "median": "number",
+        "count": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "dish",
+      "value": "latte",
+      "bind": {
+        "input": "select",
+        "options": [
+          "latte",
+          "flat white",
+          "cappuccino",
+          "fish & chips",
+          "margherita",
+          "cheeseburger",
+          "chicken tikka masala"
+        ],
+        "name": "Dish "
+      }
+    },
+    {
+      "name": "pick",
+      "select": {
+        "type": "point",
+        "fields": [
+          "nation"
+        ]
+      },
+      "bind": "legend"
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.dish == dish"
+    },
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    }
+  ],
+  "width": 420,
+  "height": 260,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": {
+      "expr": "'Median price on UK menus: ' + dish"
+    },
+    "subtitle": [
+      "£, 2017 to 2025. Pick a dish below. Click a nation in the legend to highlight it",
+      "Years with fewer than 30 prices left out. Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey",
+    "frame": "group"
+  },
+  "mark": {
+    "type": "line",
+    "strokeWidth": 2,
+    "point": true
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false,
+        "format": "%Y",
+        "tickCount": "year"
+      }
+    },
+    "y": {
+      "field": "median",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ],
+        "labelExpr": "'£' + format(datum.value, '.2f')"
+      }
+    },
+    "color": {
+      "field": "nation",
+      "type": "nominal",
+      "legend": {
+        "title": null,
+        "orient": "top",
+        "direction": "horizontal"
+      },
+      "scale": {
+        "domain": [
+          "England",
+          "Scotland",
+          "Wales",
+          "Northern Ireland"
+        ],
+        "range": [
+          "#A7B4BB",
+          "#363E86",
+          "#E0112b",
+          "#159382"
+        ]
+      }
+    },
+    "opacity": {
+      "condition": {
+        "param": "pick",
+        "value": 1
+      },
+      "value": 0.15
+    },
+    "tooltip": [
+      {
+        "field": "nation",
+        "title": "Nation"
+      },
+      {
+        "field": "year",
+        "title": "Year"
+      },
+      {
+        "field": "median",
+        "title": "Median (£)",
+        "format": ".2f"
+      },
+      {
+        "field": "count",
+        "title": "Prices",
+        "format": ","
+      }
+    ]
+  },
+  "padding": {
+    "left": 8,
+    "top": 5,
+    "right": 5,
+    "bottom": 5
+  }
+}

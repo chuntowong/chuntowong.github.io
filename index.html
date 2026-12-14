@@ -1,176 +1,164 @@
 <!DOCTYPE html>
-<!-- This HTML file provides a simple example of a portfolio page. It contains a header, a few sections, and a few charts. -->
-<!-- It works with the three css files in this folder: example1.css, example2.css and example3.css. -->
-<!-- The HTML file defines the structure of the page, and the CSS files define how it looks. -->
-<!-- The CSS examples are all designed to work with this page. Try swapping them out on line 29 and see what happens. -->
+<html lang="en">
 
-<!-- Take a look around and make your own copy to adapt for your own use. -->
-
-<!-- This is a comment -->
-<!-- Comments are not displayed in the browser -->
-<!-- They can be used to leave notes in the code -->
-
-<html> 
-    <!-- HTML is heirarchial: tags like this define elements on the page. 
-    Each tag does something different. For example:
-        - The <html> tag defines the whole document.
-        - The <h1> tag defines a large heading
-        - The <p> tag defines a paragraph
-        - Tags appear as an opening <div> and closing </div> pair
-    -->
-
-<head>    
-    <!-- The head tag links to resources our page needs and defines information about it. Tags in the <head> aren't displayed on the page. -->
-
-    <!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
-    <!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
+<head>
     <link rel="stylesheet" type="text/css" href="Example3.css">
-    <title>My Portfolio</title> <!-- The title displayed in the browser tab, not on the page itself -->
-
-    <!-- This is a link to the vega-lite packages which we're using to make graphs -->
-    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chun To Wong</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 
     <style>
-        /* CSS styles can be defined here, or in a separate CSS file */
-        #chartGrid {
-            display: flex;
+        /* Colours from my charts: navy lines, LSE red for the replacement level */
+        :root {
+            --navy: #363E86;
+            --navy-dark: #262c62;
+            --red: #E0112B;
+            --ink: #1d2330;
+            --muted: #5d6675;
+            --rule: #dfe3ea;
         }
-        
+
+        body {
+            color: var(--ink);
+            padding: 72px 20px 40px;
+        }
+
+        h1, h2 {
+            font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        /* Header: name, one line about me, profile links */
+        .name {
+            font-size: 3.2em;
+            line-height: 1.05;
+            margin: 0 0 12px;
+        }
+        .role {
+            font-size: 1.15em;
+            color: var(--muted);
+            margin: 0 0 20px;
+            max-width: 36em;
+        }
+        .profiles {
+            display: flex;
+            gap: 24px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .profiles a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+        .profiles svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        /* The two ways in: project (main piece of work) and portfolio */
+        .ways-in {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 56px;
+        }
+        .way {
+            display: block;
+            padding: 24px 26px;
+            border: 2px solid var(--navy);
+            border-radius: 4px;
+            color: var(--navy);
+        }
+        .way h2 {
+            margin: 0 0 6px;
+            font-size: 1.6em;
+            color: inherit;
+        }
+        .way p {
+            margin: 0;
+            color: var(--muted);
+        }
+        .way:hover {
+            text-decoration: none;
+            background-color: #eef0f8;
+        }
+        .way-main {
+            background-color: var(--navy);
+            color: white;
+        }
+        .way-main p {
+            color: #d9dcef;
+        }
+        .way-main:hover {
+            background-color: var(--navy-dark);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--red);
+            outline-offset: 3px;
+        }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 16px;
+            border-top: 1px solid var(--rule);
+            font-size: 0.85em;
+            color: var(--muted);
+        }
+
+        @media (max-width: 600px) {
+            body { padding-top: 40px; }
+            .name { font-size: 2.4em; }
+            .ways-in { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 
-<body> 
-<!-- The body tag contains the elements that visitors to our page will see. -->
-    <h1 class="big" style="margin-bottom: 0px;"> <!-- We have added a class to the header called "big" which we can use to style it in the CSS -->
-        <!-- This is a header, it is the largest text on the page -->
-        PP434
-    </h1>
-    <p style="margin-top: 0px; color: darkblue">
-        <!-- we're setting the margin to 0px so the header and authour name are close together -->
-        Chun To's Week 1 Trial for PP434 | <a href="https://www.linkedin.com/in/chun-to-wong/">LinkedIn</a> | <a
-            href="https://www.github.com/chuntowong">GitHub</a>
-    </p>
-    <h3 class="small"> <!-- We have added a class to the header called "small" which we can use to style it in the CSS -->
-        This page acts as your portfolio of charts. You can use it as a good starting point to display your work but make sure to customise it to make it your own, or even start from scratch.  
-    </h3>
+<body>
+    <header>
+        <h1 class="name">Chun To Wong</h1>
+        <p class="role">Master of Public Policy, 2026 Cohort</p>
+        <ul class="profiles">
+            <li>
+                <a href="https://www.github.com/chuntowong">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                    GitHub
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/chun-to-wong/">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.18 0h13.64C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.18 1.15H1.18C.52 16 0 15.48 0 14.85V1.15zM4.94 13.4V6.17H2.54v7.23h2.4zM3.74 5.18c.84 0 1.36-.55 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .7.52 1.25 1.33 1.25h.01zm4.91 8.22V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.88h2.4V9.25c0-2.22-1.18-3.25-2.77-3.25-1.28 0-1.84.7-2.16 1.2v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.23 0 7.23h2.4z"/></svg>
+                    LinkedIn
+                </a>
+            </li>
+        </ul>
+    </header>
 
-    <!-- We're organising the page into sections, with each section containing a chart, title and a description -->
-    <section>
-        <div class="chart-description">
-            <h2>Section 1: A basic chart</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                This is the example given.
-            </p>
-        </div>
+    <main>
 
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location1"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+        <nav class="ways-in" aria-label="My work">
+            <a class="way" href="portfolio.html">
+                <h2>Portfolio</h2>
+                <p>The weekly tasks</p>
+            </a>
+            <a class="way way-main" href="project.html">
+                <h2>Project</h2>
+                <p>A project on housing cost in England and its impact</p>
+            </a>
+        </nav>
+    </main>
 
-    </section>
-
-    <section>
-        <div class="chart-description">
-            <h2>Section 2: My trial</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                I am trying to put a new graph here.
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location2"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-
-    </section>
-
-        <section>
-        <div class="chart-description">
-            <h2>Section 3: Another chart</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                I will put one more chart here.
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location3"></figure> 
-
-        <section>
-        <div class="chart-description">
-            <h2>Section 4: One more chart from the Chart Library</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                I have added another chart from the Chart Library here.  This is the chart on UK productivity and will be used as an sample for the two other charts I am going to add.
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location4"></figure> 
-
-        <section>
-        <div class="chart-description">
-            <h2>Section 5: First chart that I made</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Based on what we leart from the lecture on Week 2.  This is the chart on the decling birth date of Hong Kong.
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location5"></figure> 
-
-        <section>
-        <div class="chart-description">
-            <h2>Section 6: The second chart I made</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                At the Seminar at Week 2, I made another chart on the TFR of UK.  This is rather stable.
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location6"></figure> 
-
-    </section>
-
-    <!-- Do you want to add more sections? -->
-        <!-- Try copying pasting the section above -->
-        <!-- You'll need to change the id of the figure "<figure id="Location2"... -->
-        <!-- ... and add a new variable for the graph spec in the script at the bottom of the page -->
-
-    <!-- This is a script, it's a way to run JavaScript code on the page -->
-    <script>
-        // This is a comment in JavaScript - it's a different language to HTML and CSS
-
-        let figure_1_spec = "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/2/s2_chart2.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
-        vegaEmbed('#Location1', figure_1_spec) // We're using the vegaEmbed function to put a graph in the element with id figure_1
-        
-        // Do you want to add more graphs?
-        // try defining a new variable for figure_2_spec, adding VegaEmbed for Location2, and adding a new section in the HTML
-        // e.g. 
-        // let figure_2_spec = ...
-        // vegaEmbed('#Location2', figure_2_spec)
-
-        let figure_2_spec = "https://raw.githubusercontent.com/EconomicsObservatory/datavis/refs/heads/main/newsletters/2025-04-05-liberation-day/visualisation/fig1_reciprocal-tariffs.json"; //
-
-        vegaEmbed('#Location2', figure_2_spec) //
-
-        let figure_3_spec = "https://raw.githubusercontent.com/EconomicsObservatory/ECOvisualisations/refs/heads/main/articles/2021-04-14-a-year-in-the-uk-labour-market-whats-happened-over-the-coronavirus-pandemic/visualisation/fig1a_unemployment.json"; //
-
-        vegaEmbed('#Location3', figure_3_spec) //
-
-        let figure_4_spec = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine0.json"; //
-
-        vegaEmbed('#Location4', figure_4_spec) //
-
-        let figure_5_spec = "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/brithrate.json"; //
-
-        vegaEmbed('#Location5', figure_5_spec) //
-
-        let figure_6_spec = "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/uktfr.json"; //
-
-        vegaEmbed('#Location6', figure_6_spec) //
-
-    </script>
-
+    <footer>
+        Chun To Wong, 2026. PP434 Automated Data Visualisation for Policymaking
+    </footer>
 </body>
-    
+
 </html>

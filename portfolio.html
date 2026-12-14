@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" type="text/css" href="Example3.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+    <style>
+        /* Charts fit small screens: wide charts scroll inside their box instead of spilling off the page (Week 5) */
+        figure { margin-left: 0; margin-right: 0; max-width: 100%; overflow-x: auto; }
+    </style>
+</head>
+
+<body>
+    <p><a href="index.html">Home</a></p>
+
+    <h1 class="big" style="margin-bottom: 0px;">
+        PP434 Portfolio
+    </h1>
+    <p style="margin-top: 0px; color: darkblue">
+        Chun To Wong | <a href="https://www.linkedin.com/in/chun-to-wong/">LinkedIn</a> | <a
+            href="https://www.github.com/chuntowong">GitHub</a>
+    </p>
+
+    <!-- CC1 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC1. Hosting</h2>
+            <p>
+                I have added another chart from the Chart Library here.  This is the chart on UK productivity and will be used as an sample for the two other charts I am going to add.
+            </p>
+        </div>
+        <figure id="Location1"></figure>
+
+        <div class="chart-description">
+            <p>
+                I will put one more chart here.
+            </p>
+        </div>
+        <figure id="Location2"></figure>
+    </section>
+
+    <!-- CC2 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC2. Building</h2>
+            <p>
+                Based on what we leart from the lecture on Week 2.  This is the chart on the decling birth date of Hong Kong.
+            </p>
+        </div>
+        <figure id="Location3"></figure>
+
+        <div class="chart-description">
+            <p>
+                At the Seminar at Week 2, I made another chart on the TFR of UK.  This is rather stable.
+            </p>
+        </div>
+        <figure id="Location4"></figure>
+    </section>
+
+    <!-- CC3 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC3. Policy debate</h2>
+            <p>
+                [Write your policy topic here: max 25 words]
+            </p>
+        </div>
+        <figure id="Location5"></figure>
+        <figure id="Location6"></figure>
+        <div class="chart-description">
+            <p>
+                [Write your comment here: max 25 words]
+            </p>
+        </div>
+    </section>
+
+    <!-- CC4 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC4. Replication</h2>
+        </div>
+        <img src="cc4_tufte_original.jpg" alt="Tufte's example of a graphic with a very low data-ink ratio: age structure of college enrollment, 1972 to 1976" style="max-width: 400px;">
+        <figure id="Location7"></figure>
+        <figure id="Location8"></figure>
+        <div class="chart-description">
+            <p>
+                [Write what you improved here: max 25 words]
+            </p>
+        </div>
+    </section>
+
+    <!-- CC5 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC5. Accessing data</h2>
+            <h3>API</h3>
+        </div>
+        <figure id="Location9"></figure>
+        <div class="chart-description">
+            <p>Base URL: [Write your text here]</p>
+            <p>Elements needed to call the data: [Write your text here]</p>
+            <p>Data returned: [Write your text here]</p>
+            <p>Full URL: <code>https://api.worldbank.org/v2/country/hkg;gbr/indicator/SP.POP.65UP.TO.ZS?format=json&amp;per_page=200</code></p>
+            <h3>Scraper</h3>
+            <p><a href="[Paste your public Colab link here]">Colab notebook: scraping, cleaning and tidying the data</a></p>
+        </div>
+        <figure id="Location10"></figure>
+        <div class="chart-description">
+            <p>
+                [Write your comment here: max 25 words]
+            </p>
+        </div>
+    </section>
+
+    <!-- CC6 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC6. Loops</h2>
+            <p><a href="DevolutionDashboard.html">Devolution Dashboard</a></p>
+        </div>
+    </section>
+
+    <!-- CC7 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC7. Maps</h2>
+            <p>
+                [Write your text here]
+            </p>
+        </div>
+        <figure id="Location11"></figure>
+        <figure id="Location12"></figure>
+    </section>
+
+    <!-- CC8 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC8. Menu prices</h2>
+        </div>
+        <figure id="Location13"></figure>
+        <figure id="Location14"></figure>
+        <div class="chart-description">
+            <p>
+                [Write what you have done here: max 50 words]
+            </p>
+        </div>
+    </section>
+
+    <!-- CC9 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC9. Interactivity</h2>
+            <p>
+                [Write your text here]
+            </p>
+        </div>
+        <figure id="Location15"></figure>
+        <figure id="Location16"></figure>
+    </section>
+
+    <!-- CC10 -->
+    <section>
+        <div class="chart-description">
+            <h2>CC10. Advanced analysis and machine learning</h2>
+            <h3>Advanced analytics</h3>
+            <p>
+                [Write your text here]
+            </p>
+        </div>
+        <figure id="Location19"></figure>
+
+        <div class="chart-description">
+            <h3>Machine learning</h3>
+            <p>
+                Hypothesis: [Write your hypothesis here: max 25 words]
+            </p>
+            <p><a href="[Paste your public Colab link here]">Colab notebook: k-means clustering of councils in Scotland and Wales</a></p>
+        </div>
+        <figure id="Location17"></figure>
+        <figure id="Location18"></figure>
+        <div class="chart-description">
+            <p>
+                [Write your comment here: max 25 words]
+            </p>
+        </div>
+    </section>
+
+    <script>
+        let figure_1_spec = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine0.json";
+        vegaEmbed('#Location1', figure_1_spec)
+
+        let figure_2_spec = "https://raw.githubusercontent.com/EconomicsObservatory/ECOvisualisations/refs/heads/main/articles/2021-04-14-a-year-in-the-uk-labour-market-whats-happened-over-the-coronavirus-pandemic/visualisation/fig1a_unemployment.json";
+        vegaEmbed('#Location2', figure_2_spec)
+
+        let figure_3_spec = "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/brithrate.json";
+        vegaEmbed('#Location3', figure_3_spec)
+
+        let figure_4_spec = "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/uktfr.json";
+        vegaEmbed('#Location4', figure_4_spec)
+
+        let figure_5_spec = "cc3_fertility_hk.json";
+        vegaEmbed('#Location5', figure_5_spec)
+
+        let figure_6_spec = "cc3_fertility_compare.json";
+        vegaEmbed('#Location6', figure_6_spec)
+
+        let figure_7_spec = "cc4_replica.json";
+        vegaEmbed('#Location7', figure_7_spec)
+
+        let figure_8_spec = "cc4_improved.json";
+        vegaEmbed('#Location8', figure_8_spec)
+
+        let figure_9_spec = "cc5_api_ageing.json";
+        vegaEmbed('#Location9', figure_9_spec)
+
+        let figure_10_spec = "cc5_scraped_births_deaths.json";
+        vegaEmbed('#Location10', figure_10_spec)
+
+        let figure_11_spec = "cc7_power_plants_map.json";
+        vegaEmbed('#Location11', figure_11_spec)
+
+        let figure_12_spec = "cc7_north_east_deprivation_map.json";
+        vegaEmbed('#Location12', figure_12_spec)
+
+        let figure_13_spec = "cc8_latte_range_by_region.json";
+        vegaEmbed('#Location13', figure_13_spec)
+
+        let figure_14_spec = "cc8_latte_median_by_nation.json";
+        vegaEmbed('#Location14', figure_14_spec)
+
+        let figure_15_spec = "cc9_menu_explorer.json";
+        vegaEmbed('#Location15', figure_15_spec)
+
+        let figure_16_spec = "cc9_fertility_explorer.json";
+        vegaEmbed('#Location16', figure_16_spec)
+
+        let figure_17_spec = "cc10_cluster_map.json";
+        vegaEmbed('#Location17', figure_17_spec)
+
+        let figure_18_spec = "cc10_cluster_profiles.json";
+        vegaEmbed('#Location18', figure_18_spec)
+
+        let figure_19_spec = "cc10_heatmap_tigers.json";
+        vegaEmbed('#Location19', figure_19_spec)
+    </script>
+
+</body>
+
+</html>

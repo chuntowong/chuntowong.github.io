@@ -1,0 +1,155 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC10 chart 2. What each k-means group has in common: the group's average on each indicator, in standard deviations from the average council (the standardised values k-means used). yOffset puts the four groups side by side in each row.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/cc10_cluster_profiles.csv",
+    "format": {
+      "parse": {
+        "z": "number",
+        "councils": "number"
+      }
+    }
+  },
+  "width": 360,
+  "height": 330,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "What the four groups have in common",
+    "subtitle": [
+      "Group average, in standard deviations from the average council (0)",
+      "Source: ONS and devolved governments, via PP434 course data"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "x": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "grey"
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 90,
+        "opacity": 1,
+        "stroke": "white",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "y": {
+          "field": "indicator",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "GDP per head (£)",
+            "Productivity (index)",
+            "Median pay (£ a year)",
+            "Unemployment (%)",
+            "Aged 65+ (%)",
+            "High anxiety (%)"
+          ],
+          "axis": {
+            "labelLimit": 200,
+            "grid": false
+          }
+        },
+        "yOffset": {
+          "field": "group",
+          "type": "nominal",
+          "sort": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4"
+          ]
+        },
+        "x": {
+          "field": "z",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              -2,
+              2
+            ],
+            "clamp": true
+          },
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ],
+            "values": [
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        "color": {
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Group 1",
+              "Group 2",
+              "Group 3",
+              "Group 4"
+            ],
+            "range": [
+              "#363E86",
+              "#159382",
+              "#E0112b",
+              "#F2B705"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "group",
+            "title": "Group"
+          },
+          {
+            "field": "councils",
+            "title": "Councils"
+          },
+          {
+            "field": "indicator",
+            "title": "Indicator"
+          },
+          {
+            "field": "z",
+            "title": "Standard deviations",
+            "format": "+.2f"
+          }
+        ]
+      }
+    }
+  ]
+}

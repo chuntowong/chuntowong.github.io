@@ -1,0 +1,108 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC5 API chart. Live chart from the World Bank API: population aged 65 and over (% of total), Hong Kong and the UK in one request. Direct labels at the latest point use argmax (as in the Week 4 examples).",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/hkg;gbr/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=200",
+    "format": {
+      "property": "[1]"
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.value != null"
+    },
+    {
+      "calculate": "replace(datum.country.value, ' SAR, China', '')",
+      "as": "name"
+    }
+  ],
+  "width": 400,
+  "height": 280,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Share of the population aged 65 and over",
+    "subtitle": [
+      "% of total population, Hong Kong and the UK",
+      "Source: World Bank API"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ],
+        "labelExpr": "datum.value + '%'"
+      }
+    },
+    "color": {
+      "field": "name",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Hong Kong",
+          "United Kingdom"
+        ],
+        "range": [
+          "#E0112b",
+          "#363E86"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "fontSize": 11
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "aggregate": "max"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "aggregate": {
+            "argmax": "date"
+          }
+        },
+        "text": {
+          "field": "name",
+          "type": "nominal",
+          "aggregate": {
+            "argmax": "date"
+          }
+        }
+      }
+    }
+  ]
+}

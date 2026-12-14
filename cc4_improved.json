@@ -1,0 +1,108 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC4 chart 2: an improved version of the same data. One series (the under-25 share is just 100 minus it), one colour, direct labels, no 3D or filled areas.",
+  "data": {
+    "values": [
+      {
+        "year": 1972,
+        "under25": 72.0,
+        "over25": 28.0
+      },
+      {
+        "year": 1973,
+        "under25": 70.8,
+        "over25": 29.2
+      },
+      {
+        "year": 1974,
+        "under25": 67.2,
+        "over25": 32.8
+      },
+      {
+        "year": 1975,
+        "under25": 66.4,
+        "over25": 33.6
+      },
+      {
+        "year": 1976,
+        "under25": 67.0,
+        "over25": 33.0
+      }
+    ]
+  },
+  "width": 380,
+  "height": 250,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "College enrollment: share of students aged 25 and over",
+    "subtitle": [
+      "% of total enrollment, 1972 to 1976",
+      "Source: Tufte (1983), The Visual Display of Quantitative Information"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false
+      }
+    },
+    "y": {
+      "field": "over25",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          25,
+          35
+        ]
+      },
+      "axis": {
+        "gridDash": [
+          2,
+          4
+        ],
+        "labelExpr": "datum.value + '%'",
+        "domain": false,
+        "ticks": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#363E86",
+        "strokeWidth": 2.5,
+        "point": {
+          "color": "#363E86",
+          "size": 50
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -12,
+        "fontSize": 11,
+        "color": "#363E86"
+      },
+      "encoding": {
+        "text": {
+          "field": "over25",
+          "type": "quantitative",
+          "format": ".1f"
+        }
+      }
+    }
+  ]
+}

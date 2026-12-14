@@ -1,0 +1,102 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Small multiples (Week 9, A2_trellis): the middle council's house price to earnings ratio in each English region, 1997 to 2025. Unlike A2, all panels share one y-axis so regions can be compared directly.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_regions.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "ratio": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    }
+  ],
+  "title": {
+    "text": "England's regions: house prices compared with earnings",
+    "subtitle": [
+      "Middle council in each region: median price of existing homes divided by median full-time earnings, 1997 to 2025. All panels on the same scale",
+      "Source: ONS"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "facet": {
+    "field": "region",
+    "type": "nominal",
+    "title": null,
+    "sort": [
+      "London",
+      "South East",
+      "East",
+      "South West",
+      "West Midlands",
+      "East Midlands",
+      "North West",
+      "Yorkshire and The Humber",
+      "North East"
+    ],
+    "header": {
+      "labelFontSize": 11,
+      "labelAnchor": "start"
+    }
+  },
+  "columns": 3,
+  "spec": {
+    "width": 150,
+    "height": 90,
+    "view": {
+      "stroke": "transparent"
+    },
+    "mark": {
+      "type": "line",
+      "color": "#363E86",
+      "strokeWidth": 2
+    },
+    "encoding": {
+      "x": {
+        "field": "date",
+        "type": "temporal",
+        "title": null,
+        "axis": {
+          "grid": false,
+          "format": "%Y",
+          "tickCount": 3
+        }
+      },
+      "y": {
+        "field": "ratio",
+        "type": "quantitative",
+        "title": null,
+        "axis": {
+          "gridDash": [
+            2,
+            4
+          ],
+          "labelExpr": "datum.value + '×'",
+          "tickCount": 4
+        }
+      },
+      "tooltip": [
+        {
+          "field": "region",
+          "title": "Region"
+        },
+        {
+          "field": "year",
+          "title": "Year"
+        },
+        {
+          "field": "ratio",
+          "title": "Price ÷ earnings",
+          "format": ".1f"
+        }
+      ]
+    }
+  }
+}

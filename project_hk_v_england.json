@@ -1,0 +1,111 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Chart 1. Median house price divided by median household income, Q3 2025: Hong Kong and the UK's 23 major housing markets (Demographia 2026, Table 4). Sorted bars; a conditional colours Hong Kong red and Greater London navy (Week 5). Dashed line: Demographia's 'affordable' threshold (3.0).",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_hk_v_england.csv",
+    "format": {
+      "parse": {
+        "median_multiple": "number"
+      }
+    }
+  },
+  "width": 420,
+  "height": {
+    "step": 17
+  },
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Years of income to buy a home: Hong Kong and the UK",
+    "subtitle": [
+      "Median house price divided by median household income, Q3 2025. Dashed line: 'affordable' (3.0)",
+      "Source: Demographia International Housing Affordability, 2026 edition"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "height": 12
+      },
+      "encoding": {
+        "y": {
+          "field": "market",
+          "type": "nominal",
+          "title": null,
+          "sort": "-x",
+          "axis": {
+            "labelLimit": 260
+          }
+        },
+        "x": {
+          "field": "median_multiple",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ],
+            "labelExpr": "datum.value + '×'"
+          }
+        },
+        "color": {
+          "condition": [
+            {
+              "test": "datum.market == 'Hong Kong'",
+              "value": "#E0112b"
+            },
+            {
+              "test": "datum.market == 'Greater London'",
+              "value": "#363E86"
+            }
+          ],
+          "value": "#A7B4BB"
+        },
+        "tooltip": [
+          {
+            "field": "market",
+            "title": "Market"
+          },
+          {
+            "field": "median_multiple",
+            "title": "Price ÷ income",
+            "format": ".1f"
+          },
+          {
+            "field": "rating",
+            "title": "Rating"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 3
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          3
+        ],
+        "color": "#3C3C3B"
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

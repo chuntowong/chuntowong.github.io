@@ -1,0 +1,113 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC7 map 2 (choropleth), following the Week 7 DS7_12 template. Layer 1: the North East strategic authority's 1,257 neighbourhoods (LSOAs; map simplified to 10% in mapshaper, 1.6 MB to 0.46 MB), coloured by deprivation decile with a lookup on the area code (toNumber, because looked-up values stay as text). Layer 2: council borders as outlines.",
+  "title": {
+    "text": "North East: deprivation by neighbourhood",
+    "subtitle": [
+      "English Indices of Deprivation 2025, decile within England (1 = most deprived 10%). Lines: council borders",
+      "Source: MHCLG, via PP434 course data; map: jhellingsdata/map-data"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "width": 380,
+  "height": 440,
+  "projection": {
+    "type": "mercator"
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/ne_lsoa_simplified.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
+      },
+      "transform": [
+        {
+          "lookup": "properties.id",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/jhellingsdata/LSE-PP434/main/weeks/week07/data/msa/imd_decile_LSOA_ENG.csv"
+            },
+            "key": "geo_id",
+            "fields": [
+              "value"
+            ]
+          }
+        },
+        {
+          "calculate": "toNumber(datum.value)",
+          "as": "decile"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.1,
+        "invalid": "show"
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "!isValid(datum.decile)",
+            "value": "#e3e3e3"
+          },
+          "field": "decile",
+          "type": "ordinal",
+          "title": "Decile",
+          "scale": {
+            "domain": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "scheme": "redyellowblue"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "properties.name",
+            "title": "Neighbourhood"
+          },
+          {
+            "field": "decile",
+            "title": "Decile"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/sa/msa007_north_east/LAD.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "filled": false,
+        "stroke": "#3C3C3B",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "tooltip": [
+          {
+            "field": "properties.name",
+            "title": "Council"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC3 chart 2. Live chart from the World Bank API for eight economies in one request (codes separated by ;). An aggregate transform with argmax keeps each economy's latest non-empty year. A conditional colours Hong Kong red and the rest grey.",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/hkg;kor;sgp;jpn;chn;gbr;fra;usa/indicator/SP.DYN.TFRT.IN?format=json&per_page=200&date=2015:2026",
+    "format": {
+      "property": "[1]"
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.value != null"
+    },
+    {
+      "calculate": "replace(replace(datum.country.value, ' SAR, China', ''), 'Korea, Rep.', 'South Korea')",
+      "as": "name"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "argmax",
+          "field": "date",
+          "as": "latest"
+        }
+      ],
+      "groupby": [
+        "name"
+      ]
+    },
+    {
+      "calculate": "datum.latest.value",
+      "as": "tfr"
+    },
+    {
+      "calculate": "datum.latest.date",
+      "as": "year"
+    }
+  ],
+  "width": 380,
+  "height": {
+    "step": 26
+  },
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": "Total fertility rate in selected economies",
+    "subtitle": [
+      "Births per woman, latest available year. Dashed line: replacement level (2.1)",
+      "Source: World Bank API"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "encoding": {
+        "y": {
+          "field": "name",
+          "type": "nominal",
+          "sort": {
+            "field": "tfr",
+            "op": "max",
+            "order": "descending"
+          },
+          "title": null
+        },
+        "x": {
+          "field": "tfr",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              0,
+              2.5
+            ]
+          },
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ]
+          }
+        }
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "bar"
+          },
+          "encoding": {
+            "color": {
+              "condition": {
+                "test": "datum.name === 'Hong Kong'",
+                "value": "#E0112b"
+              },
+              "value": "#A7B4BB"
+            },
+            "tooltip": [
+              {
+                "field": "name",
+                "title": "Economy"
+              },
+              {
+                "field": "year",
+                "title": "Year"
+              },
+              {
+                "field": "tfr",
+                "title": "TFR",
+                "format": ".2f"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 4,
+            "fontSize": 11
+          },
+          "encoding": {
+            "text": {
+              "field": "tfr",
+              "type": "quantitative",
+              "format": ".2f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 2.1
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          2
+        ],
+        "color": "grey"
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}
