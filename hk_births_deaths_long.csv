@@ -1,0 +1,253 @@
+year,series,value
+1900,Deaths,3575
+1901,Deaths,7924
+1902,Deaths,8133
+1903,Deaths,8344
+1904,Deaths,8555
+1905,Deaths,8767
+1906,Deaths,8922
+1907,Deaths,9083
+1908,Deaths,9255
+1909,Deaths,9448
+1910,Deaths,9662
+1911,Deaths,10032
+1912,Deaths,9995
+1913,Deaths,10196
+1914,Deaths,10407
+1915,Deaths,10628
+1916,Deaths,10858
+1917,Deaths,11098
+1918,Deaths,11348
+1919,Deaths,11608
+1920,Deaths,11878
+1921,Deaths,13125
+1922,Deaths,13768
+1923,Deaths,14239
+1924,Deaths,14507
+1925,Deaths,14803
+1926,Deaths,15149
+1927,Deaths,15455
+1928,Deaths,15741
+1929,Deaths,16134
+1930,Deaths,17230
+1931,Deaths,15282
+1932,Deaths,15152
+1933,Deaths,14995
+1934,Deaths,14859
+1935,Deaths,14648
+1936,Deaths,14448
+1937,Deaths,14272
+1938,Deaths,16000
+1939,Deaths,16829
+1940,Deaths,17653
+1941,Deaths,22960
+1942,Deaths,25581
+1943,Deaths,23332
+1944,Deaths,27280
+1945,Deaths,19800
+1946,Deaths,22262
+1947,Deaths,24232
+1948,Deaths,25130
+1949,Deaths,24050
+1950,Deaths,18465
+1951,Deaths,20580
+1952,Deaths,19459
+1953,Deaths,18300
+1954,Deaths,19283
+1955,Deaths,19080
+1956,Deaths,19295
+1957,Deaths,19365
+1958,Deaths,20554
+1959,Deaths,20250
+1960,Deaths,19146
+1961,Deaths,18738
+1962,Deaths,20933
+1963,Deaths,20340
+1964,Deaths,18657
+1965,Deaths,18160
+1966,Deaths,19261
+1967,Deaths,20234
+1968,Deaths,19444
+1969,Deaths,19256
+1970,Deaths,19996
+1971,Deaths,20374
+1972,Deaths,21397
+1973,Deaths,21251
+1974,Deaths,21879
+1975,Deaths,21591
+1976,Deaths,22628
+1977,Deaths,23331
+1978,Deaths,23816
+1979,Deaths,25110
+1980,Deaths,24995
+1981,Deaths,24822
+1982,Deaths,25384
+1983,Deaths,26512
+1984,Deaths,25510
+1985,Deaths,25248
+1986,Deaths,25902
+1987,Deaths,26916
+1988,Deaths,27659
+1989,Deaths,28745
+1990,Deaths,29136
+1991,Deaths,28429
+1992,Deaths,30550
+1993,Deaths,30571
+1994,Deaths,29905
+1995,Deaths,31468
+1996,Deaths,32176
+1997,Deaths,31738
+1998,Deaths,32847
+1999,Deaths,33255
+2000,Deaths,33758
+2001,Deaths,33378
+2002,Deaths,34267
+2003,Deaths,36971
+2004,Deaths,36918
+2005,Deaths,38830
+2006,Deaths,37457
+2007,Deaths,39476
+2008,Deaths,41796
+2009,Deaths,41175
+2010,Deaths,42194
+2011,Deaths,42346
+2012,Deaths,43917
+2013,Deaths,43397
+2014,Deaths,45087
+2015,Deaths,46108
+2016,Deaths,46905
+2017,Deaths,46829
+2018,Deaths,47400
+2019,Deaths,48957
+2020,Deaths,50666
+2021,Deaths,51354
+2022,Deaths,62100
+2023,Deaths,56776
+2024,Deaths,52366
+2025,Deaths,51452
+1900,Live births,8250
+1901,Live births,11886
+1902,Live births,12318
+1903,Live births,12765
+1904,Live births,13225
+1905,Live births,13696
+1906,Live births,14318
+1907,Live births,15070
+1908,Live births,15903
+1909,Live births,16803
+1910,Live births,17771
+1911,Live births,16872
+1912,Live births,17687
+1913,Live births,18558
+1914,Live births,19475
+1915,Live births,20443
+1916,Live births,21461
+1917,Live births,22533
+1918,Live births,23661
+1919,Live births,24850
+1920,Live births,26103
+1921,Live births,23063
+1922,Live births,24276
+1923,Live births,25460
+1924,Live births,26678
+1925,Live births,27930
+1926,Live births,29156
+1927,Live births,30567
+1928,Live births,32069
+1929,Live births,33612
+1930,Live births,35295
+1931,Live births,28017
+1932,Live births,28929
+1933,Live births,29802
+1934,Live births,30771
+1935,Live births,31749
+1936,Live births,32780
+1937,Live births,33881
+1938,Live births,33000
+1939,Live births,36804
+1940,Live births,40986
+1941,Live births,49200
+1942,Live births,35676
+1943,Live births,31940
+1944,Live births,21915
+1945,Live births,15000
+1946,Live births,20871
+1947,Live births,28973
+1948,Live births,40138
+1949,Live births,55500
+1950,Live births,60600
+1951,Live births,68500
+1952,Live births,71976
+1953,Live births,75544
+1954,Live births,83317
+1955,Live births,90511
+1956,Live births,96746
+1957,Live births,97834
+1958,Live births,106624
+1959,Live births,104579
+1960,Live births,110667
+1961,Live births,108726
+1962,Live births,119166
+1963,Live births,118413
+1964,Live births,111436
+1965,Live births,106362
+1966,Live births,96436
+1967,Live births,94368
+1968,Live births,83641
+1969,Live births,82482
+1970,Live births,79132
+1971,Live births,79789
+1972,Live births,80344
+1973,Live births,82252
+1974,Live births,83589
+1975,Live births,79790
+1976,Live births,78511
+1977,Live births,80022
+1978,Live births,80957
+1979,Live births,81975
+1980,Live births,85290
+1981,Live births,86751
+1982,Live births,86120
+1983,Live births,83293
+1984,Live births,77297
+1985,Live births,76126
+1986,Live births,71620
+1987,Live births,69958
+1988,Live births,75412
+1989,Live births,69621
+1990,Live births,67731
+1991,Live births,68281
+1992,Live births,70949
+1993,Live births,70451
+1994,Live births,71646
+1995,Live births,68637
+1996,Live births,63291
+1997,Live births,59250
+1998,Live births,52977
+1999,Live births,51281
+2000,Live births,54134
+2001,Live births,48219
+2002,Live births,48209
+2003,Live births,46965
+2004,Live births,49796
+2005,Live births,57098
+2006,Live births,65626
+2007,Live births,70875
+2008,Live births,78822
+2009,Live births,82095
+2010,Live births,88584
+2011,Live births,95451
+2012,Live births,91558
+2013,Live births,57084
+2014,Live births,62305
+2015,Live births,59878
+2016,Live births,60856
+2017,Live births,56548
+2018,Live births,53716
+2019,Live births,52856
+2020,Live births,43031
+2021,Live births,36953
+2022,Live births,32512
+2023,Live births,33288
+2024,Live births,36767
+2025,Live births,31053
