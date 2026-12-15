@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since. A dashed counterfactual line shows the share if the mortgage rate had stayed at its 2021 level (Lecture 9: the counterfactual problem); dotted lines label two events (Tufte's principle 2).",
+  "description": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since. A dashed counterfactual line shows the share if the mortgage rate had stayed at its 2021 level (Lecture 9: the counterfactual problem); dotted lines label two events (Tufte's principle 2). A text line, worked out from the data, sets the fall in the price-to-earnings ratio against the rise in repayments since 2021.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_mortgage_cost.csv",
     "format": {
@@ -501,6 +501,87 @@
               }
             }
           ]
+        },
+        {
+          "transform": [
+            {
+              "joinaggregate": [
+                {
+                  "op": "max",
+                  "field": "year",
+                  "as": "last"
+                }
+              ]
+            },
+            {
+              "calculate": "datum.year == 2021 ? datum.ratio : null",
+              "as": "r_start"
+            },
+            {
+              "calculate": "datum.year == datum.last ? datum.ratio : null",
+              "as": "r_end"
+            },
+            {
+              "calculate": "datum.year == 2021 ? datum.mortgage_share : null",
+              "as": "m_start"
+            },
+            {
+              "calculate": "datum.year == datum.last ? datum.mortgage_share : null",
+              "as": "m_end"
+            },
+            {
+              "aggregate": [
+                {
+                  "op": "max",
+                  "field": "r_start",
+                  "as": "r0"
+                },
+                {
+                  "op": "max",
+                  "field": "r_end",
+                  "as": "r1"
+                },
+                {
+                  "op": "max",
+                  "field": "m_start",
+                  "as": "m0"
+                },
+                {
+                  "op": "max",
+                  "field": "m_end",
+                  "as": "m1"
+                },
+                {
+                  "op": "max",
+                  "field": "last",
+                  "as": "last"
+                }
+              ]
+            },
+            {
+              "calculate": "'2021 to ' + datum.last + ': price ÷ earnings ' + format(datum.r0, '.1f') + ' → ' + format(datum.r1, '.1f') + ', repayments ' + format(datum.m0, '.0f') + '% → ' + format(datum.m1, '.0f') + '% of earnings'",
+              "as": "label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "bottom",
+            "fontSize": 11,
+            "fontWeight": "bold",
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "x": {
+              "value": 6
+            },
+            "y": {
+              "value": 212
+            },
+            "text": {
+              "field": "label"
+            }
+          }
         }
       ]
     },
