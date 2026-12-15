@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey. Colours run from pale to International Klein Blue: a neutral sequential scale, since red would label places as 'bad' (Lecture 7, honest maps).",
+  "description": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey. Colours run from pale to International Klein Blue: a neutral sequential scale, since red would label places as 'bad' (Lecture 7, honest maps). Buttons switch the colour between the price-to-earnings ratio and mortgage repayments as a share of earnings, worked out for each council from its ratio and that year's average mortgage rate (looked up from project_eng_mortgage_cost.csv), the same calculation as chart 3.",
   "params": [
     {
       "name": "pickYear",
@@ -12,6 +12,18 @@
         "step": 1,
         "name": "Year "
       }
+    },
+    {
+      "name": "measure",
+      "value": "Price ÷ earnings",
+      "bind": {
+        "input": "radio",
+        "options": [
+          "Price ÷ earnings",
+          "Mortgage repayments"
+        ],
+        "name": "Show "
+      }
     }
   ],
   "width": 420,
@@ -21,13 +33,11 @@
   },
   "title": {
     "text": {
-      "expr": "'House prices to earnings by council, ' + pickYear"
+      "expr": "(measure == 'Price ÷ earnings' ? 'House prices to earnings' : 'Mortgage repayments as a share of earnings') + ' by council, ' + pickYear"
     },
-    "subtitle": [
-      "Median price of existing homes ÷ median full-time earnings",
-      "Slider: change the year. Grey: no figure that year (e.g. Isles of Scilly)",
-      "Source: ONS; map: jhellingsdata/map-data (2026 boundaries)"
-    ],
+    "subtitle": {
+      "expr": "[measure == 'Price ÷ earnings' ? 'Median price of existing homes ÷ median full-time earnings' : 'Repayments on a 25-year mortgage for 75% of the median home, at that year\\'s rate', 'Slider: year. Buttons: measure. Grey: no figure that year (e.g. Isles of Scilly)', 'Sources: ONS; Bank of England; map: jhellingsdata/map-data (2026 boundaries)']"
+    },
     "anchor": "start",
     "subtitleFontSize": 10,
     "subtitleColor": "grey"
@@ -81,6 +91,30 @@
           "filter": "datum.year == pickYear"
         },
         {
+          "lookup": "year",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_mortgage_cost.csv"
+            },
+            "key": "year",
+            "fields": [
+              "mortgage_rate"
+            ]
+          }
+        },
+        {
+          "calculate": "toNumber(datum.mortgage_rate) / 1200",
+          "as": "r"
+        },
+        {
+          "calculate": "datum.ratio * 0.75 * datum.r / (1 - pow(1 + datum.r, -300)) * 12 * 100",
+          "as": "share"
+        },
+        {
+          "calculate": "measure == 'Price ÷ earnings' ? datum.ratio : datum.share",
+          "as": "shown"
+        },
+        {
           "lookup": "code",
           "from": {
             "data": {
@@ -106,14 +140,13 @@
           "type": "geojson"
         },
         "color": {
-          "field": "ratio",
+          "field": "shown",
           "type": "quantitative",
-          "title": "Price ÷ earnings",
+          "title": null,
           "scale": {
-            "domain": [
-              2,
-              20
-            ],
+            "domain": {
+              "expr": "measure == 'Price ÷ earnings' ? [2, 20] : [10, 100]"
+            },
             "clamp": true,
             "range": [
               "#e9edf7",
@@ -121,7 +154,7 @@
             ]
           },
           "legend": {
-            "labelExpr": "datum.value >= 20 ? '20+' : datum.label"
+            "labelExpr": "measure == 'Price ÷ earnings' ? (datum.value >= 20 ? '20+' : datum.label) : (datum.value >= 100 ? '100%+' : datum.label + '%')"
           }
         },
         "tooltip": [
@@ -133,6 +166,11 @@
             "field": "ratio",
             "title": "Price ÷ earnings",
             "format": ".1f"
+          },
+          {
+            "field": "share",
+            "title": "Mortgage repayments, % of earnings",
+            "format": ".0f"
           }
         ]
       }
