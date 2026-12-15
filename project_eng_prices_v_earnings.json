@@ -205,5 +205,9 @@
         }
       }
     }
-  ]
+  ],
+  "autosize": {
+    "type": "pad",
+    "resize": true
+  }
 }

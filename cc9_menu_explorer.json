@@ -156,5 +156,9 @@
     "top": 5,
     "right": 5,
     "bottom": 5
+  },
+  "autosize": {
+    "type": "pad",
+    "resize": true
   }
 }

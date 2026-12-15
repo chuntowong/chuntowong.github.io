@@ -1,15 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 3. Affordability ratio for every council in England. Following the Week 7 many-years pattern: start from the CSV, filter to the year the slider picks (Week 9), then look up each council's shape by its code.",
-  "data": {
-    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_ratio_long.csv",
-    "format": {
-      "parse": {
-        "year": "number",
-        "ratio": "number"
-      }
-    }
-  },
+  "description": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey.",
   "params": [
     {
       "name": "pickYear",
@@ -23,25 +14,6 @@
       }
     }
   ],
-  "transform": [
-    {
-      "filter": "datum.year == pickYear"
-    },
-    {
-      "lookup": "code",
-      "from": {
-        "data": {
-          "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_ENG_2023_05.json",
-          "format": {
-            "type": "topojson",
-            "feature": "geog"
-          }
-        },
-        "key": "properties.id"
-      },
-      "as": "geo"
-    }
-  ],
   "width": 420,
   "height": 480,
   "projection": {
@@ -52,50 +24,119 @@
       "expr": "'House prices to earnings by council, ' + pickYear"
     },
     "subtitle": [
-      "Median price of existing homes divided by median full-time earnings. Move the",
-      "slider to change the year",
-      "Source: ONS; map: jhellingsdata/map-data"
+      "Median price of existing homes ÷ median full-time earnings",
+      "Slider: change the year. Grey: no figure that year (e.g. Isles of Scilly)",
+      "Source: ONS; map: jhellingsdata/map-data (2026 boundaries)"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
     "subtitleColor": "grey"
   },
-  "mark": {
-    "type": "geoshape",
-    "stroke": "white",
-    "strokeWidth": 0.2
-  },
-  "encoding": {
-    "shape": {
-      "field": "geo",
-      "type": "geojson"
-    },
-    "color": {
-      "field": "ratio",
-      "type": "quantitative",
-      "title": "Price ÷ earnings",
-      "scale": {
-        "scheme": "orangered",
-        "domain": [
-          2,
-          20
-        ],
-        "clamp": true
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_ENG_2026_05.json",
+        "format": {
+          "type": "topojson",
+          "feature": "geog"
+        }
       },
-      "legend": {
-        "labelExpr": "datum.value >= 20 ? '20+' : datum.label"
-      }
-    },
-    "tooltip": [
-      {
-        "field": "name",
-        "title": "Council"
+      "mark": {
+        "type": "geoshape",
+        "fill": "#d9d9d9",
+        "stroke": "white",
+        "strokeWidth": 0.2
       },
-      {
-        "field": "ratio",
-        "title": "Price ÷ earnings",
-        "format": ".1f"
+      "encoding": {
+        "tooltip": [
+          {
+            "field": "properties.name",
+            "title": "Council"
+          },
+          {
+            "field": "note",
+            "title": "Price ÷ earnings"
+          }
+        ]
+      },
+      "transform": [
+        {
+          "calculate": "'No figure for this year'",
+          "as": "note"
+        }
+      ]
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_ratio_long.csv",
+        "format": {
+          "parse": {
+            "year": "number",
+            "ratio": "number"
+          }
+        }
+      },
+      "transform": [
+        {
+          "filter": "datum.year == pickYear"
+        },
+        {
+          "lookup": "code",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_ENG_2026_05.json",
+              "format": {
+                "type": "topojson",
+                "feature": "geog"
+              }
+            },
+            "key": "properties.id"
+          },
+          "as": "geo"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.2
+      },
+      "encoding": {
+        "shape": {
+          "field": "geo",
+          "type": "geojson"
+        },
+        "color": {
+          "field": "ratio",
+          "type": "quantitative",
+          "title": "Price ÷ earnings",
+          "scale": {
+            "scheme": "orangered",
+            "domain": [
+              2,
+              20
+            ],
+            "clamp": true
+          },
+          "legend": {
+            "labelExpr": "datum.value >= 20 ? '20+' : datum.label"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "title": "Council"
+          },
+          {
+            "field": "ratio",
+            "title": "Price ÷ earnings",
+            "format": ".1f"
+          }
+        ]
       }
-    ]
+    }
+  ],
+  "autosize": {
+    "type": "pad",
+    "resize": true
   }
 }

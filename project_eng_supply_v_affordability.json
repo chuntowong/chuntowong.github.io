@@ -179,5 +179,9 @@
         "strokeWidth": 1.8
       }
     }
-  ]
+  ],
+  "autosize": {
+    "type": "pad",
+    "resize": true
+  }
 }
