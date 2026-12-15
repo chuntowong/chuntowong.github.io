@@ -3,6 +3,7 @@
 
 <head>
     <link rel="stylesheet" type="text/css" href="Example3.css">
+    <link rel="stylesheet" type="text/css" href="site.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Devolution Dashboard</title>
 
@@ -31,7 +32,10 @@
 </head>
 
 <body>
-    <p><a href="index.html">Home</a> | <a href="portfolio.html">Portfolio</a></p>
+    <nav class="site-nav" aria-label="Site">
+        <a class="site-name" href="index.html">Chun To Wong</a>
+        <span class="site-links"><a href="portfolio.html" aria-current="page">Portfolio</a><a href="project.html">Project</a></span>
+    </nav>
 
     <h1 class="big" style="margin-bottom: 0px;">
         Devolution Dashboard
@@ -61,7 +65,9 @@
         <figure id="c5"></figure>
         <figure id="c6"></figure>
     </div>
-
+    <footer class="site-footer">
+        Chun To Wong, 2026. PP434 Automated Data Visualisation for Policymaking
+    </footer>
     <script>
         // 1. A template chart: the same for every chart, except the data link and the title
         let templateSpec = {
@@ -77,7 +83,7 @@
             "data": {"url": ""},
             "width": 300,
             "height": 160,
-            "mark": {"type": "line", "color": "#363E86", "strokeWidth": 1.5},
+            "mark": {"type": "line", "color": "#002FA7", "strokeWidth": 1.5},
             "encoding": {
                 "x": {"field": "date", "type": "temporal", "title": null, "axis": {"grid": false}},
                 "y": {"field": "value", "type": "quantitative", "title": null,

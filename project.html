@@ -3,6 +3,7 @@
 
 <head>
     <link rel="stylesheet" type="text/css" href="Example3.css">
+    <link rel="stylesheet" type="text/css" href="site.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Project | Chun To Wong</title>
 
@@ -18,3 +19,203 @@
         figure { margin: 10px 0 30px; overflow-x: auto; }
     </style>
 </head>
+
+<!--
+    PROJECT TEMPLATE
+    The brief: 5 to 8 charts; no more than 800 words in total; four topics: aims, data, tools, conclusions.
+    Suggested word budget (all your own words): Aims 130 | chart notes 120 in total (8 charts) | Data 180 | Tools 180 | Conclusions 190 = 800.
+    Every [ ... ] is a placeholder for you. Delete these comments when you're done, if you like.
+-->
+
+<body>
+    <nav class="site-nav" aria-label="Site">
+        <a class="site-name" href="index.html">Chun To Wong</a>
+        <span class="site-links"><a href="portfolio.html">Portfolio</a><a href="project.html" aria-current="page">Project</a></span>
+    </nav>
+
+    <!-- Your title should be your question. Example from last year: "Does crime affect house prices?" -->
+    <h1 class="big" style="margin-bottom: 0px;">
+        [Your project question]
+    </h1>
+    <p style="margin-top: 0px; color: darkblue">
+        Chun To Wong | <a href="https://www.linkedin.com/in/chun-to-wong/">LinkedIn</a> | <a
+            href="https://www.github.com/chuntowong">GitHub</a>
+    </p>
+    <p class="page-contents">
+        <a href="#aims">Aims</a><a href="#charts">Charts</a><a href="#data">Data</a><a href="#tools">Tools and challenges</a><a href="#conclusions">Conclusions</a><a href="#references">References</a>
+    </p>
+
+    <!-- ===================== 1. AIMS (about 150 words) ===================== -->
+    <section>
+        <h2 id="aims">Aims</h2>
+        <p>
+            [The question, why it matters for policy, and what you expect to find. About 150 words.]
+        </p>
+    </section>
+
+    <!-- ===================== CHARTS (8, the maximum) =====================
+         Each chart gets a short heading and one or two sentences (about 10-15 words each, to stay within 800 words).
+         The order tells a story: the headline, why it fell after 2021, what it misses (mortgage costs), how England compares, where, then supply: how much is built, and does building more help?
+    -->
+
+    <a id="charts"></a>
+    <!-- Chart 1, intro: how many years of earnings a home costs in England (ONS) -->
+    <section>
+        <h3>[Short heading for chart 1]</h3>
+        <figure id="Location1"></figure>
+        <p>[One or two sentences: the headline fact the rest of the page unpacks.]</p>
+    </section>
+
+    <!-- Chart 2, why: house prices v earnings, rebased, with a base-year slider (ONS) -->
+    <section>
+        <h3>[Short heading for chart 2]</h3>
+        <figure id="Location2"></figure>
+        <p>[One or two sentences.]</p>
+    </section>
+
+    <!-- Chart 3, what the ratio misses: monthly mortgage repayments as a share of earnings, and the mortgage rate (ONS, Bank of England) -->
+    <section>
+        <h3>[Short heading for chart 3]</h3>
+        <figure id="Location3"></figure>
+        <p>[One or two sentences.]</p>
+    </section>
+
+    <!-- Chart 4, how England's markets compare internationally: all 96 markets in Demographia's survey -->
+    <section>
+        <h3>[Short heading for chart 4]</h3>
+        <figure id="Location4"></figure>
+        <p>[One or two sentences.]</p>
+    </section>
+
+    <!-- Chart 5, regions: small multiples (ONS) -->
+    <section>
+        <h3>[Short heading for chart 5]</h3>
+        <figure id="Location5"></figure>
+        <p>[One or two sentences.]</p>
+    </section>
+
+    <!-- Chart 6, where: every council in England, with a year slider (ONS) -->
+    <section>
+        <h3>[Short heading for chart 6]</h3>
+        <figure id="Location6"></figure>
+        <p>[One or two sentences.]</p>
+    </section>
+
+    <!-- Chart 7, supply: homes added in England each year, against the 300,000 target (GOV.UK Live Table 125) -->
+    <section>
+        <h3>[Short heading for chart 7]</h3>
+        <figure id="Location7"></figure>
+        <p>[One or two sentences.]</p>
+    </section>
+
+    <!-- Chart 8, the supply question: homes built v change in affordability, with a switch to compare councils within their region (GOV.UK, ONS) -->
+    <section>
+        <h3>[Short heading for chart 8]</h3>
+        <figure id="Location8"></figure>
+        <p>[One or two sentences. Association, not cause: what else could explain it?]</p>
+    </section>
+
+    <!-- ===================== 2. DATA (about 200 words) ===================== -->
+    <section>
+        <h2 id="data">Data</h2>
+        <p>
+            [Where the data comes from, how you accessed it (API, scraper, download), and how someone could
+            update or replicate it. About 200 words.]
+        </p>
+        <!-- A table like this helps the "open data" criterion. Check every link and fill in the last column. -->
+        <table>
+            <tr><th>Data</th><th>Source</th><th>How it is accessed</th></tr>
+            <tr><td>House price to earnings ratio, every council in England, 1997 to 2025</td><td><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/housepriceexistingdwellingstoworkplacebasedearningsratio">ONS</a></td><td>Downloaded by the notebook (Excel, read with pandas)</td></tr>
+            <tr><td>Mortgage rates: average quoted 2-year fixed rate, 75% loan-to-value, monthly (series IUMBV34)</td><td><a href="https://www.bankofengland.co.uk/boeapps/database/">Bank of England Database</a></td><td>Downloaded by the notebook (CSV)</td></tr>
+            <tr><td>Dwelling stock by council, 2001 to 2024 (Live Table 125); England's total, by year</td><td><a href="https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants">GOV.UK (MHCLG)</a></td><td>Downloaded once, hosted on GitHub</td></tr>
+            <tr><td>Price-to-income ratios, all 96 markets in the survey (8 countries), Q3 2025</td><td><a href="https://blogs.chapman.edu/wp-content/uploads/sites/56/2026/05/Demographia-International-Housing-Affordability-2026-Edition-1.pdf">Demographia International Housing Affordability, 2026</a></td><td>Table copied from the PDF into a CSV</td></tr>
+                        <tr><td>Council boundaries</td><td><a href="https://github.com/jhellingsdata/map-data">jhellingsdata/map-data</a> (LAD_ENG_2026_05)</td><td>TopoJSON, linked directly</td></tr>
+        </table>
+    </section>
+
+    <!-- ===================== 3. TOOLS (about 200 words) ===================== -->
+    <section>
+        <h2 id="tools">Tools and challenges</h2>
+        <p>
+            [How you cleaned and analysed the data, the tools you used (Python, pandas, Vega-Lite...),
+            what went wrong and how you fixed it. About 200 words.]
+        </p>
+    </section>
+
+    <!-- ===================== 4. CONCLUSIONS (about 150 words) ===================== -->
+    <section>
+        <h2 id="conclusions">Conclusions</h2>
+        <p>
+            [What you found, how confident you can be (association or cause?), and what policymakers
+            or further work should take from it. About 150 words.]
+        </p>
+    </section>
+
+    <!-- ===================== REFERENCES (usually not counted in the 800 words: check with your TA) ===================== -->
+    <section>
+        <h2 id="references">References</h2>
+        <!-- One consistent author-date style, with links. Check every reference against the original. -->
+        <ul>
+            <!-- Data: charts 1, 2, 3, 5, 6 and 8 -->
+            <li>Office for National Statistics (2026) <em>House price (existing dwellings) to workplace-based earnings ratio</em>. Released 26 March 2026. <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/housepriceexistingdwellingstoworkplacebasedearningsratio">ons.gov.uk</a></li>
+            <!-- Data: chart 3. Add the date the notebook downloaded it -->
+            <li>Bank of England (n.d.) <em>Quoted household interest rates: 2 year fixed-rate mortgages, 75% LTV (IUMBV34)</em>. Bank of England Database. Accessed [date]. <a href="https://www.bankofengland.co.uk/boeapps/database/">bankofengland.co.uk</a></li>
+            <!-- Data: charts 7 and 8. Add the date you downloaded it -->
+            <li>Ministry of Housing, Communities and Local Government (n.d.) <em>Live Table 125: dwelling stock estimates by local authority district</em>. Accessed [date]. <a href="https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants">gov.uk</a></li>
+            <!-- Data: chart 4 -->
+            <li>Cox, W. (2026) <em>Demographia International Housing Affordability, 2026 Edition</em>. Center for Demographics and Policy, Chapman University, and Frontier Centre for Public Policy. <a href="https://blogs.chapman.edu/wp-content/uploads/sites/56/2026/05/Demographia-International-Housing-Affordability-2026-Edition-1.pdf">PDF</a></li>
+            <!-- Map boundaries: chart 6. Add the date you used it -->
+            <li>Hellings, J. (n.d.) <em>map-data</em> [GitHub repository]. Accessed [date]. <a href="https://github.com/jhellingsdata/map-data">github.com/jhellingsdata/map-data</a></li>
+            <!-- Research: supply and prices in England (conclusions) -->
+            <li>Hilber, C.A.L. and Vermeulen, W. (2016) 'The impact of supply constraints on house prices in England', <em>The Economic Journal</em>, 126(591), pp. 358–405. <a href="https://doi.org/10.1111/ecoj.12213">doi:10.1111/ecoj.12213</a></li>
+            <!-- Research: building more after zoning reform (conclusions, further work) -->
+            <li>Greenaway-McGrevy, R. and Phillips, P.C.B. (2023) 'The impact of upzoning on housing construction in Auckland', <em>Journal of Urban Economics</em>, 136, 103555. <a href="https://doi.org/10.1016/j.jue.2023.103555">doi:10.1016/j.jue.2023.103555</a></li>
+            <!-- Research: why affordability matters for daily life, house prices and births (aims) -->
+            <li>Dettling, L.J. and Kearney, M.S. (2014) 'House prices and birth rates: the impact of the real estate market on the decision to have a baby', <em>Journal of Public Economics</em>, 110, pp. 82–100. <a href="https://doi.org/10.1016/j.jpubeco.2013.09.009">doi:10.1016/j.jpubeco.2013.09.009</a></li>
+            <!-- Research: house prices and births in England and Wales, renters v owners (aims) -->
+            <li>Washbrook, E. (n.d.) <em>Do high prices deter fertility? Evidence from England and Wales</em>. Centre for Multilevel Modelling, University of Bristol. <a href="https://www.bristol.ac.uk/cmm/research/housing/publications/do-high-prices-deter-fertility.html">bristol.ac.uk</a></li>
+            <!-- Tools: the charting language (tools section). A PP434 Week 3 reading -->
+            <li>Satyanarayan, A., Moritz, D., Wongsuphasawat, K. and Heer, J. (2017) 'Vega-Lite: a grammar of interactive graphics', <em>IEEE Transactions on Visualization and Computer Graphics</em>, 23(1), pp. 341–350. <a href="https://doi.org/10.1109/TVCG.2016.2599030">doi:10.1109/TVCG.2016.2599030</a></li>
+        </ul>
+    </section>
+
+    <!-- ===================== RELATED FILES ===================== -->
+    <section>
+        <h2 id="files">Related files</h2>
+        <p>
+            Notebook: <a href="[Paste your public Colab link]">Project_England_HK: downloading and cleaning all the data</a><br>
+            Data and chart files: <a href="https://github.com/chuntowong/chuntowong.github.io">GitHub repository</a>
+        </p>
+    </section>
+    <footer class="site-footer">
+        Chun To Wong, 2026. PP434 Automated Data Visualisation for Policymaking
+    </footer>
+    <script>
+        let figure_1_spec = "project_eng_intro.json";
+        vegaEmbed('#Location1', figure_1_spec)
+
+        let figure_2_spec = "project_eng_prices_v_earnings.json";
+        vegaEmbed('#Location2', figure_2_spec)
+
+        let figure_3_spec = "project_eng_mortgage_cost.json";
+        vegaEmbed('#Location3', figure_3_spec)
+
+        let figure_4_spec = "project_world_markets.json";
+        vegaEmbed('#Location4', figure_4_spec)
+
+        let figure_5_spec = "project_eng_regions.json";
+        vegaEmbed('#Location5', figure_5_spec)
+
+        let figure_6_spec = "project_eng_map.json";
+        vegaEmbed('#Location6', figure_6_spec)
+
+        let figure_7_spec = "project_eng_homes_added.json";
+        vegaEmbed('#Location7', figure_7_spec)
+
+        let figure_8_spec = "project_eng_supply_v_affordability.json";
+        vegaEmbed('#Location8', figure_8_spec)
+    </script>
+
+</body>
+
+</html>

@@ -192,7 +192,7 @@
               "Elsewhere"
             ],
             "range": [
-              "#363E86",
+              "#002FA7",
               "#A7B4BB"
             ]
           },
@@ -244,7 +244,7 @@
         "dy": -13,
         "fontSize": 10,
         "fontWeight": "bold",
-        "color": "#363E86"
+        "color": "#002FA7"
       },
       "encoding": {
         "y": {

@@ -13,7 +13,7 @@
   "params": [
     {
       "name": "baseYear",
-      "value": 1997,
+      "value": 2021,
       "bind": {
         "input": "range",
         "min": 1997,
@@ -125,7 +125,7 @@
         ],
         "range": [
           "#E0112b",
-          "#363E86"
+          "#002FA7"
         ]
       }
     }

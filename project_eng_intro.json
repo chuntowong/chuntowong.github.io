@@ -29,6 +29,7 @@
     "text": "How many years of earnings does a home cost in England?",
     "subtitle": [
       "Median price of existing homes divided by median full-time earnings, 1997 to 2025",
+      "Shaded: since the 2021 peak",
       "Source: ONS"
     ],
     "anchor": "start",
@@ -89,9 +90,49 @@
   },
   "layer": [
     {
+      "data": {
+        "values": [
+          {
+            "start": 2021,
+            "end": 2025
+          }
+        ]
+      },
+      "transform": [
+        {
+          "calculate": "datetime(datum.start, 0, 1)",
+          "as": "s"
+        },
+        {
+          "calculate": "datetime(datum.end, 0, 1)",
+          "as": "e"
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#E0112b",
+        "opacity": 0.13
+      },
+      "encoding": {
+        "x": {
+          "field": "s",
+          "type": "temporal"
+        },
+        "x2": {
+          "field": "e"
+        },
+        "y": {
+          "value": 0
+        },
+        "y2": {
+          "value": "height"
+        }
+      }
+    },
+    {
       "mark": {
         "type": "line",
-        "color": "#363E86",
+        "color": "#002FA7",
         "strokeWidth": 3
       },
       "encoding": {
@@ -115,7 +156,7 @@
         "dx": 6,
         "fontSize": 12,
         "fontWeight": "bold",
-        "color": "#363E86"
+        "color": "#002FA7"
       },
       "encoding": {
         "x": {
@@ -138,6 +179,38 @@
           }
         }
       }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year == 2021"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 60,
+            "color": "#E0112b"
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "center",
+            "dy": -14,
+            "fontSize": 11,
+            "fontWeight": "bold",
+            "color": "#E0112b"
+          },
+          "encoding": {
+            "text": {
+              "value": "Peak: 8.9× in 2021"
+            }
+          }
+        }
+      ]
     }
   ]
 }

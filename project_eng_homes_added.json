@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 7. Homes added in England each year: the change in England's total dwelling stock (sum of every council in GOV.UK Live Table 125). A basic bar chart (Week 2) with a rule for the government's target of 300,000 homes a year.",
+  "description": "Chart 7. Homes added in England each year: the change in England's total dwelling stock (sum of every council in GOV.UK Live Table 125). A basic bar chart (Week 2) with a rule for the government's target of 300,000 homes a year. A text layer adds up the shortfall against 300,000 a year since 2018, the first full year after the target was set (aggregate, sum).",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_homes_added.csv",
     "format": {
@@ -18,9 +18,8 @@
   "title": {
     "text": "How many homes does England add each year?",
     "subtitle": [
-      "Change in England's total dwelling stock, by year. Red line: government target of",
-      "300,000 homes a year",
-      "Source: GOV.UK (MHCLG) Live Table 125"
+      "Change in England's total dwelling stock, by year. Red: since the 2021 affordability peak",
+      "Line: government target of 300,000 homes a year. Source: GOV.UK (MHCLG) Live Table 125"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -29,8 +28,7 @@
   "layer": [
     {
       "mark": {
-        "type": "bar",
-        "color": "#363E86"
+        "type": "bar"
       },
       "encoding": {
         "x": {
@@ -64,7 +62,14 @@
             "title": "Homes added",
             "format": ","
           }
-        ]
+        ],
+        "color": {
+          "condition": {
+            "test": "datum.year > 2021",
+            "value": "#E0112b"
+          },
+          "value": "#002FA7"
+        }
       }
     },
     {
@@ -111,6 +116,44 @@
           }
         }
       ]
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year >= 2018"
+        },
+        {
+          "calculate": "300000 - datum.homes_added",
+          "as": "gap"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "sum",
+              "field": "gap",
+              "as": "total"
+            }
+          ]
+        },
+        {
+          "calculate": "'Shortfall against the target, 2018 to 2025: ' + format(datum.total, ',.0f') + ' homes'",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "x": 4,
+        "y": 22,
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#E0112b"
+      },
+      "encoding": {
+        "text": {
+          "field": "label"
+        }
+      }
     }
   ]
 }

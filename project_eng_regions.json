@@ -21,6 +21,7 @@
     "subtitle": [
       "Middle council in each region: median price of existing homes divided by median full-time",
       "earnings, 1997 to 2025. All panels on the same scale",
+      "Red: since 2021, when most regions peaked",
       "Source: ONS"
     ],
     "anchor": "start",
@@ -53,11 +54,6 @@
     "height": 90,
     "view": {
       "stroke": "transparent"
-    },
-    "mark": {
-      "type": "line",
-      "color": "#363E86",
-      "strokeWidth": 2
     },
     "encoding": {
       "x": {
@@ -108,6 +104,27 @@
           "format": ".1f"
         }
       ]
-    }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "color": "#002FA7",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "transform": [
+          {
+            "filter": "datum.year >= 2021"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "color": "#E0112b",
+          "strokeWidth": 2.5
+        }
+      }
+    ]
   }
 }

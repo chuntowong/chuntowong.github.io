@@ -1,0 +1,417 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_mortgage_cost.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "mortgage_share": "number",
+        "mortgage_rate": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    }
+  ],
+  "title": {
+    "text": "What the headline measure misses: the monthly cost of a mortgage",
+    "subtitle": [
+      "Top: repayments on a 25-year mortgage for 75% of the median home, as a % of",
+      "median full-time earnings. Bottom: average 2-year fixed mortgage rate (75% LTV)",
+      "Shaded: since the 2021 peak in the price-to-earnings ratio",
+      "Sources: ONS; Bank of England (series IUMBV34)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "spacing": 14,
+  "vconcat": [
+    {
+      "width": 480,
+      "height": 220,
+      "view": {
+        "stroke": "transparent"
+      },
+      "layer": [
+        {
+          "data": {
+            "values": [
+              {
+                "s": 2021,
+                "e": 2025
+              }
+            ]
+          },
+          "transform": [
+            {
+              "calculate": "datetime(datum.s, 0, 1)",
+              "as": "start"
+            },
+            {
+              "calculate": "datetime(datum.e, 0, 1)",
+              "as": "end"
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "color": "#E0112b",
+            "opacity": 0.13
+          },
+          "encoding": {
+            "x": {
+              "field": "start",
+              "type": "temporal"
+            },
+            "x2": {
+              "field": "end"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#002FA7",
+            "strokeWidth": 3
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  {
+                    "year": 1997
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              },
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 1997
+                  },
+                  {
+                    "year": 2001
+                  },
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "mortgage_share",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "zero": true
+              },
+              "axis": {
+                "gridDash": [
+                  2,
+                  4
+                ],
+                "labelExpr": "datum.value + '%'"
+              }
+            },
+            "tooltip": [
+              {
+                "field": "year",
+                "title": "Year"
+              },
+              {
+                "field": "mortgage_share",
+                "title": "Repayments, % of earnings",
+                "format": ".0f"
+              },
+              {
+                "field": "monthly_payment",
+                "title": "Monthly repayment (£)",
+                "format": ",.0f"
+              },
+              {
+                "field": "ratio",
+                "title": "Price ÷ earnings",
+                "format": ".1f"
+              }
+            ]
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.year >= 2021"
+            },
+            {
+              "joinaggregate": [
+                {
+                  "op": "max",
+                  "field": "mortgage_share",
+                  "as": "top"
+                }
+              ]
+            },
+            {
+              "calculate": "format(datum.mortgage_share, '.0f') + '% in ' + datum.year",
+              "as": "label"
+            }
+          ],
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  {
+                    "year": 1997
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              },
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 1997
+                  },
+                  {
+                    "year": 2001
+                  },
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "mortgage_share",
+              "type": "quantitative"
+            }
+          },
+          "layer": [
+            {
+              "transform": [
+                {
+                  "filter": "datum.year == 2021 || datum.mortgage_share == datum.top"
+                }
+              ],
+              "mark": {
+                "type": "point",
+                "filled": true,
+                "size": 55,
+                "color": "#E0112b"
+              }
+            },
+            {
+              "transform": [
+                {
+                  "filter": "datum.year == 2021"
+                }
+              ],
+              "mark": {
+                "type": "text",
+                "align": "right",
+                "dx": -8,
+                "fontSize": 11,
+                "fontWeight": "bold",
+                "color": "#E0112b"
+              },
+              "encoding": {
+                "text": {
+                  "field": "label"
+                }
+              }
+            },
+            {
+              "transform": [
+                {
+                  "filter": "datum.mortgage_share == datum.top && datum.year != 2021"
+                }
+              ],
+              "mark": {
+                "type": "text",
+                "dy": -13,
+                "fontSize": 11,
+                "fontWeight": "bold",
+                "color": "#E0112b"
+              },
+              "encoding": {
+                "text": {
+                  "field": "label"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 480,
+      "height": 80,
+      "view": {
+        "stroke": "transparent"
+      },
+      "layer": [
+        {
+          "data": {
+            "values": [
+              {
+                "s": 2021,
+                "e": 2025
+              }
+            ]
+          },
+          "transform": [
+            {
+              "calculate": "datetime(datum.s, 0, 1)",
+              "as": "start"
+            },
+            {
+              "calculate": "datetime(datum.e, 0, 1)",
+              "as": "end"
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "color": "#E0112b",
+            "opacity": 0.13
+          },
+          "encoding": {
+            "x": {
+              "field": "start",
+              "type": "temporal"
+            },
+            "x2": {
+              "field": "end"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#3C3C3B",
+            "strokeWidth": 2
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  {
+                    "year": 1997
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              },
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 1997
+                  },
+                  {
+                    "year": 2001
+                  },
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "mortgage_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "zero": true
+              },
+              "axis": {
+                "gridDash": [
+                  2,
+                  4
+                ],
+                "tickCount": 3,
+                "labelExpr": "datum.value + '%'"
+              }
+            },
+            "tooltip": [
+              {
+                "field": "year",
+                "title": "Year"
+              },
+              {
+                "field": "mortgage_rate",
+                "title": "2-year fixed rate (%)",
+                "format": ".2f"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

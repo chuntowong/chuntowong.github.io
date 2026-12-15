@@ -84,10 +84,10 @@
     {
       "mark": {
         "type": "line",
-        "color": "#363E86",
+        "color": "#002FA7",
         "strokeWidth": 2.5,
         "point": {
-          "color": "#363E86",
+          "color": "#002FA7",
           "size": 50
         }
       }
@@ -97,7 +97,7 @@
         "type": "text",
         "dy": -12,
         "fontSize": 11,
-        "color": "#363E86"
+        "color": "#002FA7"
       },
       "encoding": {
         "text": {

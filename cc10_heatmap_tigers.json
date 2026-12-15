@@ -132,12 +132,17 @@
           "type": "quantitative",
           "title": "TFR",
           "scale": {
-            "scheme": "redblue",
             "domainMid": 2.1,
             "domain": [
               0.7,
               5
-            ]
+            ],
+            "range": [
+              "#E0112b",
+              "#f2f2f2",
+              "#002FA7"
+            ],
+            "interpolate": "rgb"
           },
           "legend": {
             "orient": "bottom",
