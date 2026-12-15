@@ -23,7 +23,8 @@
   "title": {
     "text": "England: house prices compared with earnings, by council",
     "subtitle": [
-      "Median price of existing homes divided by median full-time earnings. Line: middle council. Bands: middle half and middle 80% of councils",
+      "Median price of existing homes divided by median full-time earnings. Line: middle",
+      "council. Bands: middle half and middle 80% of councils",
       "Source: ONS, house price (existing dwellings) to workplace-based earnings ratio"
     ],
     "anchor": "start",

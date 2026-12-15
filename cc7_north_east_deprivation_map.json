@@ -4,7 +4,8 @@
   "title": {
     "text": "North East: deprivation by neighbourhood",
     "subtitle": [
-      "English Indices of Deprivation 2025, decile within England (1 = most deprived 10%). Lines: council borders",
+      "English Indices of Deprivation 2025, decile within England (1 = most",
+      "deprived 10%). Lines: council borders",
       "Source: MHCLG, via PP434 course data; map: jhellingsdata/map-data"
     ],
     "anchor": "start",

@@ -59,7 +59,8 @@
       "expr": "'House prices and earnings in England, ' + baseYear + ' = 100'"
     },
     "subtitle": [
-      "Median price of existing homes and median full-time earnings, as an index. Move the slider to change the base year",
+      "Median price of existing homes and median full-time earnings, as an index. Move the",
+      "slider to change the base year",
       "Source: ONS"
     ],
     "anchor": "start",

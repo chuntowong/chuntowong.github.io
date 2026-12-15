@@ -18,7 +18,8 @@
   "title": {
     "text": "How many homes does England add each year?",
     "subtitle": [
-      "Change in England's total dwelling stock, by year. Red line: government target of 300,000 homes a year",
+      "Change in England's total dwelling stock, by year. Red line: government target of",
+      "300,000 homes a year",
       "Source: GOV.UK (MHCLG) Live Table 125"
     ],
     "anchor": "start",

@@ -36,7 +36,10 @@
     "stroke": "transparent"
   },
   "title": {
-    "text": "College enrollment: share of students aged 25 and over",
+    "text": [
+      "College enrollment: share of students aged 25 and",
+      "over"
+    ],
     "subtitle": [
       "% of total enrollment, 1972 to 1976",
       "Source: Tufte (1983), The Visual Display of Quantitative Information"

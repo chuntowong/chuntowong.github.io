@@ -2,9 +2,13 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
   "description": "CC7 map 1 (coordinates map). Layer 1: the UK nations base map (TopoJSON), England in light grey. Layer 2: power plants in Scotland, Wales and Northern Ireland as circles placed by latitude and longitude, sized by capacity (sqrt scale) and coloured by fuel. The nation of each plant was found with a spatial join in Colab (CC7 notebook).",
   "title": {
-    "text": "Power plants in Scotland, Wales and Northern Ireland",
+    "text": [
+      "Power plants in Scotland, Wales and Northern",
+      "Ireland"
+    ],
     "subtitle": [
-      "Circle size: capacity (MW). Colour: fuel. England in light grey",
+      "Circle size: capacity (MW). Colour: fuel. England in light",
+      "grey",
       "Source: PP434 course data (uk_power_plants.csv)"
     ],
     "anchor": "start",

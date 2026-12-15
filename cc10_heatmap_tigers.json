@@ -67,7 +67,7 @@
       "as": "TFR_text"
     }
   ],
-  "width": 560,
+  "width": 500,
   "height": {
     "step": 40
   },
@@ -77,7 +77,8 @@
   "title": {
     "text": "Fertility in the Asian Tigers, by five-year period",
     "subtitle": [
-      "Average total fertility rate (births per woman). Red: below replacement level (2.1). Blue: above. Grey: no data",
+      "Average total fertility rate in each five-year period (births per woman)",
+      "Red: below replacement level (2.1). Blue: above. Grey: no data",
       "Sources: SingStat, World Bank, Ministry of the Interior, Taiwan"
     ],
     "anchor": "start",
@@ -91,10 +92,11 @@
       "title": null,
       "axis": {
         "labelExpr": "datum.value == 2025 ? '2025' : datum.value + '–' + substring(toString(datum.value + 4), 2)",
-        "labelAngle": 0,
+        "labelAngle": -40,
         "domain": false,
         "ticks": false,
-        "labelFontSize": 9
+        "labelFontSize": 9,
+        "labelAlign": "right"
       }
     },
     "y": {
@@ -138,8 +140,10 @@
             ]
           },
           "legend": {
-            "orient": "right",
-            "gradientLength": 120
+            "orient": "bottom",
+            "direction": "horizontal",
+            "gradientLength": 220,
+            "title": "Births per woman"
           }
         },
         "tooltip": [

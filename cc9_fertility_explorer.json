@@ -42,8 +42,9 @@
       "expr": "'Total fertility rate since ' + startYear"
     },
     "subtitle": [
-      "Births per woman. Dashed line: replacement level (2.1). Move the slider to change the start year;",
-      "click an economy in the legend to highlight it. Source: World Bank API"
+      "Births per woman. Dashed line: replacement level (2.1)",
+      "Slider: change the start year. Click a name in the legend to highlight it",
+      "Source: World Bank API"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -91,7 +92,11 @@
           "field": "name",
           "type": "nominal",
           "legend": {
-            "title": null
+            "title": null,
+            "orient": "top",
+            "direction": "horizontal",
+            "columns": 4,
+            "labelLimit": 150
           },
           "scale": {
             "domain": [

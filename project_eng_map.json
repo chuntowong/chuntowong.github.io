@@ -52,7 +52,8 @@
       "expr": "'House prices to earnings by council, ' + pickYear"
     },
     "subtitle": [
-      "Median price of existing homes divided by median full-time earnings. Move the slider to change the year",
+      "Median price of existing homes divided by median full-time earnings. Move the",
+      "slider to change the year",
       "Source: ONS; map: jhellingsdata/map-data"
     ],
     "anchor": "start",

@@ -59,7 +59,7 @@
   "title": {
     "text": "Did councils that built more see prices rise less?",
     "subtitle": {
-      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region average), 2014 to 2024, % changes. Line: least-squares fit', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit. Red: London boroughs', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
+      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
     },
     "anchor": "start",
     "subtitleFontSize": 10,

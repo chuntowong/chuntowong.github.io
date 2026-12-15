@@ -59,8 +59,10 @@
       "expr": "'Median price on UK menus: ' + dish"
     },
     "subtitle": [
-      "£, 2017 to 2025. Pick a dish below. Click a nation in the legend to highlight it",
-      "Years with fewer than 30 prices left out. Source: LSE Growth Lab, AutoCPI (menu photos)"
+      "£, 2017 to 2025. Pick a dish below. Click a nation in the legend to highlight",
+      "it",
+      "Years with fewer than 30 prices left out. Source: LSE Growth Lab, AutoCPI",
+      "(menu photos)"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,

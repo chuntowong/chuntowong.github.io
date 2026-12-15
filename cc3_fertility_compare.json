@@ -46,7 +46,8 @@
   "title": {
     "text": "Total fertility rate in selected economies",
     "subtitle": [
-      "Births per woman, latest available year. Dashed line: replacement level (2.1)",
+      "Births per woman, latest available year. Dashed line: replacement",
+      "level (2.1)",
       "Source: World Bank API"
     ],
     "anchor": "start",

@@ -4,7 +4,8 @@
   "title": {
     "text": "Four kinds of council in Scotland and Wales",
     "subtitle": [
-      "Groups found by k-means clustering on six indicators. Grey: no data. Hover for the most similar councils",
+      "Groups found by k-means clustering on six indicators. Grey: no",
+      "data. Hover for the most similar councils",
       "Source: ONS and devolved governments, via PP434 course data"
     ],
     "anchor": "start",

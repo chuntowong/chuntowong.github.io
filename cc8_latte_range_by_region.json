@@ -14,7 +14,8 @@
   "title": {
     "text": "The price of a latte across the UK, 2025",
     "subtitle": [
-      "Line: 10th to 90th percentile. Bar: middle half of prices. Dot: median. Red: devolved nations",
+      "Line: 10th to 90th percentile. Bar: middle half of prices. Dot:",
+      "median. Red: devolved nations",
       "Source: LSE Growth Lab, AutoCPI (menu photos)"
     ],
     "anchor": "start",
