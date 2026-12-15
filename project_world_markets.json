@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 3. Every housing market in Demographia's 2026 survey (96 markets of over a million people, Q3 2025): median house price divided by median household income. One row per country, ordered by its median market (order taken from the medians printed in notebook step 2); ticks mark each country's median (Week 8). England's 21 markets in navy, Greater London labelled. Dashed line: Demographia's 'affordable' threshold (3.0). Singapore's figure is for resale public (HDB) flats, so it is labelled on the chart.",
+  "description": "Chart 3. Every housing market in Demographia's 2026 survey (every major market of over a million people in eight countries, Q3 2025): median house price divided by median household income. One row per country, ordered by its median market (order taken from the medians printed in notebook step 2); ticks mark each country's median (Week 8). England's 21 markets in navy, Greater London labelled. Dashed line: Demographia's 'affordable' threshold (3.0). Singapore's figure is for resale public (HDB) flats, so it is labelled on the chart.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_world_markets.csv",
     "format": {
@@ -17,9 +17,9 @@
     "stroke": "transparent"
   },
   "title": {
-    "text": "Years of income to buy a home: England among 96 markets worldwide",
+    "text": "Years of income to buy a home: England among the world's major markets",
     "subtitle": [
-      "Each dot is a housing market: median house price ÷ median household income, Q3 2025",
+      "Each dot is a major housing market: median house price ÷ median household income, Q3 2025",
       "Navy: England's markets. Tick: each country's median. Dashed line: 'affordable' (3.0)",
       "Source: Demographia International Housing Affordability, 2026"
     ],
