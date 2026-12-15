@@ -66,7 +66,17 @@
         "axis": {
           "grid": false,
           "format": "%Y",
-          "tickCount": 3
+          "values": [
+            {
+              "year": 1997
+            },
+            {
+              "year": 2011
+            },
+            {
+              "year": 2025
+            }
+          ]
         }
       },
       "y": {

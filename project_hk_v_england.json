@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 1. Median house price divided by median household income, Q3 2025: Hong Kong and the UK's 23 major housing markets (Demographia 2026, Table 4). Sorted bars; a conditional colours Hong Kong red and Greater London navy (Week 5). Dashed line: Demographia's 'affordable' threshold (3.0).",
+  "description": "Chart 3. Median house price divided by median household income, Q3 2025: England's 21 housing markets and 17 major cities elsewhere (Demographia 2026, Table 4). Sorted bars, coloured by group: England, Hong Kong, rest of the world. Dashed line: Demographia's 'affordable' threshold (3.0).",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_hk_v_england.csv",
     "format": {
@@ -11,13 +11,13 @@
   },
   "width": 420,
   "height": {
-    "step": 17
+    "step": 15
   },
   "view": {
     "stroke": "transparent"
   },
   "title": {
-    "text": "Years of income to buy a home: Hong Kong and the UK",
+    "text": "Years of income to buy a home: England and major cities worldwide",
     "subtitle": [
       "Median house price divided by median household income, Q3 2025. Dashed line: 'affordable' (3.0)",
       "Source: Demographia International Housing Affordability, 2026 edition"
@@ -30,7 +30,7 @@
     {
       "mark": {
         "type": "bar",
-        "height": 12
+        "height": 11
       },
       "encoding": {
         "y": {
@@ -55,22 +55,34 @@
           }
         },
         "color": {
-          "condition": [
-            {
-              "test": "datum.market == 'Hong Kong'",
-              "value": "#E0112b"
-            },
-            {
-              "test": "datum.market == 'Greater London'",
-              "value": "#363E86"
-            }
-          ],
-          "value": "#A7B4BB"
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "England",
+              "Hong Kong",
+              "Rest of the world"
+            ],
+            "range": [
+              "#363E86",
+              "#E0112b",
+              "#A7B4BB"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal"
+          }
         },
         "tooltip": [
           {
             "field": "market",
             "title": "Market"
+          },
+          {
+            "field": "group",
+            "title": "Group"
           },
           {
             "field": "median_multiple",

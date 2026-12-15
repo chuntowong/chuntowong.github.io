@@ -36,7 +36,34 @@
       "type": "temporal",
       "title": null,
       "axis": {
-        "grid": false
+        "grid": false,
+        "values": [
+          {
+            "year": 1997
+          },
+          {
+            "year": 2001
+          },
+          {
+            "year": 2005
+          },
+          {
+            "year": 2009
+          },
+          {
+            "year": 2013
+          },
+          {
+            "year": 2017
+          },
+          {
+            "year": 2021
+          },
+          {
+            "year": 2025
+          }
+        ],
+        "format": "%Y"
       }
     }
   },

@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year.",
+  "description": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year; the whole period stays on the chart, with both lines crossing 100 at the base year.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_prices_earnings.csv",
     "format": {
@@ -17,7 +17,7 @@
       "bind": {
         "input": "range",
         "min": 1997,
-        "max": 2020,
+        "max": 2025,
         "step": 1,
         "name": "Base year "
       }
@@ -43,9 +43,6 @@
     {
       "calculate": "datum.value / datum.base * 100",
       "as": "index"
-    },
-    {
-      "filter": "datum.year >= baseYear"
     },
     {
       "calculate": "datetime(datum.year, 0, 1)",
@@ -75,7 +72,34 @@
       "type": "temporal",
       "title": null,
       "axis": {
-        "grid": false
+        "grid": false,
+        "values": [
+          {
+            "year": 1997
+          },
+          {
+            "year": 2001
+          },
+          {
+            "year": 2005
+          },
+          {
+            "year": 2009
+          },
+          {
+            "year": 2013
+          },
+          {
+            "year": 2017
+          },
+          {
+            "year": 2021
+          },
+          {
+            "year": 2025
+          }
+        ],
+        "format": "%Y"
       }
     },
     "y": {

@@ -38,7 +38,7 @@
           "title": null,
           "axis": {
             "labelAngle": 0,
-            "labelExpr": "datum.value % 4 == 0 ? datum.value : ''"
+            "labelExpr": "(datum.value - 2025) % 4 == 0 ? datum.value : ''"
           }
         },
         "y": {
