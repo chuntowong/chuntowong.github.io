@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Small multiples (Week 9, A2_trellis): the middle council's house price to earnings ratio in each English region, 1997 to 2025. Unlike A2, all panels share one y-axis so regions can be compared directly. Each panel labels its 2025 value (Tufte's principle 2: clear labelling).",
+  "description": "Nine small line charts, one per English region, showing the middle council's price-to-earnings ratio from 1997 to 2025 on the same scale. London is highest (12.2 in 2025) and the North East lowest (4.7). All regions fell after 2021.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_regions.csv",
     "format": {
@@ -21,7 +21,7 @@
     "subtitle": [
       "Middle council in each region: median price of existing homes divided by median full-time",
       "earnings, 1997 to 2025. All panels on the same scale",
-      "Red: since 2021, when most regions peaked",
+      "Blue: London and the North East, the highest and lowest. Red: since 2021",
       "Source: ONS"
     ],
     "anchor": "start",
@@ -109,8 +109,16 @@
       {
         "mark": {
           "type": "line",
-          "color": "#002FA7",
           "strokeWidth": 2
+        },
+        "encoding": {
+          "color": {
+            "condition": {
+              "test": "datum.region == 'London' || datum.region == 'North East'",
+              "value": "#002FA7"
+            },
+            "value": "#A7B4BB"
+          }
         }
       },
       {
@@ -154,5 +162,8 @@
   "spacing": {
     "column": 34,
     "row": 16
+  },
+  "usermeta": {
+    "notes": "Small multiples (Week 9, A2_trellis): the middle council's house price to earnings ratio in each English region, 1997 to 2025. Unlike A2, all panels share one y-axis so regions can be compared directly. Each panel labels its 2025 value (Tufte's principle 2: clear labelling)."
   }
 }

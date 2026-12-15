@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year; the whole period stays on the chart, with both lines crossing 100 at the base year. Buttons switch between pounds of the day and inflation-adjusted 2025 pounds (ONS CPI, notebook step 4c), following Tufte's principle that money over time should be deflated.",
+  "description": "Line chart of England's median house price and median earnings as an index (2021 = 100 by default), adjusted for inflation by default. A slider changes the base year; buttons switch to pounds of the day.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_prices_earnings.csv",
     "format": {
@@ -226,5 +226,8 @@
   "autosize": {
     "type": "pad",
     "resize": true
+  },
+  "usermeta": {
+    "notes": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year; the whole period stays on the chart, with both lines crossing 100 at the base year. Buttons switch between pounds of the day and inflation-adjusted 2025 pounds (ONS CPI, notebook step 4c), following Tufte's principle that money over time should be deflated."
   }
 }

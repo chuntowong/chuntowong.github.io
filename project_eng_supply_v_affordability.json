@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 8. Each dot is a council in England: growth in its dwelling stock 2014 to 2024 (GOV.UK Live Table 125) against the percentage change in its house price to earnings ratio (ONS). A radio button (Week 9, W2_radio) switches between all councils and a within-region comparison: a joinaggregate (Week 9 rebasing) finds each region's average council, and a calculate subtracts it, so regional gaps (London v the North) no longer drive the fit line. Line: least-squares fit (Week 9). Association, not cause. A text layer shows the fit line's slope and R-squared for the view chosen (regression transform with params: true; Lecture 3: read coefficients and charts together).",
+  "description": "Scatter plot of 284 councils: growth in homes, 2014 to 2024, against the change in the price-to-earnings ratio, with a fit line. The slope is slightly negative and R-squared is close to zero. Buttons compare each council with its region's average.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_supply_v_affordability.csv",
     "format": {
@@ -266,5 +266,8 @@
   "autosize": {
     "type": "pad",
     "resize": true
+  },
+  "usermeta": {
+    "notes": "Chart 8. Each dot is a council in England: growth in its dwelling stock 2014 to 2024 (GOV.UK Live Table 125) against the percentage change in its house price to earnings ratio (ONS). A radio button (Week 9, W2_radio) switches between all councils and a within-region comparison: a joinaggregate (Week 9 rebasing) finds each region's average council, and a calculate subtracts it, so regional gaps (London v the North) no longer drive the fit line. Line: least-squares fit (Week 9). Association, not cause. A text layer shows the fit line's slope and R-squared for the view chosen (regression transform with params: true; Lecture 3: read coefficients and charts together)."
   }
 }

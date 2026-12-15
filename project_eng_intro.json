@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Intro chart. England's median house price divided by median earnings, 1997 to 2025 (ONS Table 1c). A basic line chart (Weeks 1-2); the label on the last point uses argmax (Week 4).",
+  "description": "Line chart: England's median house price divided by median full-time earnings, 1997 to 2025. It rises from 3.5 in 1997 to a peak of 8.9 in 2021, then falls to 7.5 in 2025.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_national.csv",
     "format": {
@@ -277,6 +277,46 @@
           }
         }
       ]
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year == 1997"
+        },
+        {
+          "calculate": "format(datum.ratio, '.1f') + '× in 1997'",
+          "as": "label"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 50,
+            "color": "#002FA7"
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 4,
+            "dy": 14,
+            "fontSize": 11,
+            "fontWeight": "bold",
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
     }
-  ]
+  ],
+  "usermeta": {
+    "notes": "Intro chart. England's median house price divided by median earnings, 1997 to 2025 (ONS Table 1c). A basic line chart (Weeks 1-2); the label on the last point uses argmax (Week 4)."
+  }
 }

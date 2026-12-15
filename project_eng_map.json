@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey. Colours run from pale to International Klein Blue: a neutral sequential scale, since red would label places as 'bad' (Lecture 7, honest maps). Buttons switch the colour between the price-to-earnings ratio and mortgage repayments as a share of earnings, worked out for each council from its ratio and that year's average mortgage rate (looked up from project_eng_mortgage_cost.csv), the same calculation as chart 3.",
+  "description": "Map of England's councils. A slider picks the year and buttons switch between price-to-earnings ratios and mortgage repayments as a share of earnings. Darker blue means less affordable; grey means no data.",
   "params": [
     {
       "name": "pickYear",
@@ -174,10 +174,84 @@
           }
         ]
       }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_ratio_long.csv"
+      },
+      "transform": [
+        {
+          "filter": "measure == 'Mortgage repayments' && datum.year == pickYear"
+        },
+        {
+          "lookup": "year",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_mortgage_cost.csv"
+            },
+            "key": "year",
+            "fields": [
+              "mortgage_rate"
+            ]
+          }
+        },
+        {
+          "calculate": "toNumber(datum.mortgage_rate) / 1200",
+          "as": "r"
+        },
+        {
+          "calculate": "toNumber(datum.ratio) * 0.75 * datum.r / (1 - pow(1 + datum.r, -300)) * 12 * 100",
+          "as": "share"
+        },
+        {
+          "calculate": "datum.share > 50 ? 1 : 0",
+          "as": "over"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "sum",
+              "field": "over",
+              "as": "n_over"
+            },
+            {
+              "op": "valid",
+              "field": "share",
+              "as": "n"
+            }
+          ]
+        },
+        {
+          "calculate": "'Repayments over half of earnings: ' + datum.n_over + ' of ' + datum.n + ' councils'",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#002FA7"
+      },
+      "encoding": {
+        "x": {
+          "value": 0
+        },
+        "y": {
+          "value": 0
+        },
+        "text": {
+          "field": "label"
+        }
+      }
     }
   ],
   "autosize": {
     "type": "pad",
     "resize": true
+  },
+  "usermeta": {
+    "notes": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey. Colours run from pale to International Klein Blue: a neutral sequential scale, since red would label places as 'bad' (Lecture 7, honest maps). Buttons switch the colour between the price-to-earnings ratio and mortgage repayments as a share of earnings, worked out for each council from its ratio and that year's average mortgage rate (looked up from project_eng_mortgage_cost.csv), the same calculation as chart 3."
   }
 }

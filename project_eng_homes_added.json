@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 7. Homes added in England each year: the change in England's total dwelling stock (sum of every council in GOV.UK Live Table 125). A basic bar chart (Week 2) with a rule for the government's target of 300,000 homes a year. A text layer adds up the shortfall against 300,000 a year since 2018, the first full year after the target was set (aggregate, sum).",
+  "description": "Bar chart of homes added in England each year, 2002 to 2025, against a target of 300,000. No year reaches the target; the shortfall from 2018 to 2025 is about 559,000 homes. Bars from 2022 on are red.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_homes_added.csv",
     "format": {
@@ -19,7 +19,8 @@
     "text": "How many homes does England add each year?",
     "subtitle": [
       "Change in England's total dwelling stock, by year. Red: since the 2021 affordability peak",
-      "Dark line: government target of 300,000 homes a year. Source: GOV.UK (MHCLG) Live Table 125"
+      "Dark line: 300,000 a year, the target set in the Autumn Budget 2017 (HM Treasury)",
+      "Source: GOV.UK (MHCLG) Live Table 125"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -155,5 +156,8 @@
         }
       }
     }
-  ]
+  ],
+  "usermeta": {
+    "notes": "Chart 7. Homes added in England each year: the change in England's total dwelling stock (sum of every council in GOV.UK Live Table 125). A basic bar chart (Week 2) with a rule for the government's target of 300,000 homes a year. A text layer adds up the shortfall against 300,000 a year since 2018, the first full year after the target was set (aggregate, sum)."
+  }
 }

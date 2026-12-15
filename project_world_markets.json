@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 3. Every housing market in Demographia's 2026 survey (every major market of over a million people in eight countries, Q3 2025): median house price divided by median household income. One row per country, ordered by its median market (order taken from the medians printed in notebook step 2); ticks mark each country's median (Week 8). England's 21 markets in navy, Greater London labelled. Dashed line: Demographia's 'affordable' threshold (3.0). Singapore's figure is for resale public (HDB) flats, so it is labelled on the chart.",
+  "description": "Dot plot: price-to-income ratios for the major housing markets of eight countries in 2025, one row per country. England's 21 markets range from 3.7 to 8.5 (Greater London); Hong Kong is highest at 14.1. No market is below the 'affordable' level of 3.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_world_markets.csv",
     "format": {
@@ -20,7 +20,7 @@
     "text": "Years of income to buy a home: England among the world's major markets",
     "subtitle": [
       "Each dot is a major housing market: median house price ÷ median household income, Q3 2025",
-      "Navy: England's markets. Tick: each country's median. Dashed line: 'affordable' (3.0)",
+      "Household income: not comparable with the ONS ratio. Navy: England. Tick: median",
       "Source: Demographia International Housing Affordability, 2026"
     ],
     "anchor": "start",
@@ -48,6 +48,34 @@
         "x": {
           "field": "x",
           "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 3,
+            "t": "Affordable: 3.0"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 4,
+        "baseline": "top",
+        "fontSize": 10,
+        "color": "#3C3C3B",
+        "y": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "t"
         }
       }
     },
@@ -372,5 +400,8 @@
         }
       }
     }
-  ]
+  ],
+  "usermeta": {
+    "notes": "Chart 3. Every housing market in Demographia's 2026 survey (every major market of over a million people in eight countries, Q3 2025): median house price divided by median household income. One row per country, ordered by its median market (order taken from the medians printed in notebook step 2); ticks mark each country's median (Week 8). England's 21 markets in navy, Greater London labelled. Dashed line: Demographia's 'affordable' threshold (3.0). Singapore's figure is for resale public (HDB) flats, so it is labelled on the chart."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since. A dashed counterfactual line shows the share if the mortgage rate had stayed at its 2021 level (Lecture 9: the counterfactual problem); dotted lines label two events (Tufte's principle 2). A text line, worked out from the data, sets the fall in the price-to-earnings ratio against the rise in repayments since 2021.",
+  "description": "Two line charts. Top: mortgage repayments as a share of median earnings, 1997 to 2025, 32% in 2021, peaking at 45% in 2023, 37% in 2025; a dashed line shows the share at 2021 mortgage rates. Bottom: the 2-year fixed mortgage rate.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_mortgage_cost.csv",
     "format": {
@@ -744,5 +744,8 @@
         }
       ]
     }
-  ]
+  ],
+  "usermeta": {
+    "notes": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since. A dashed counterfactual line shows the share if the mortgage rate had stayed at its 2021 level (Lecture 9: the counterfactual problem); dotted lines label two events (Tufte's principle 2). A text line, worked out from the data, sets the fall in the price-to-earnings ratio against the rise in repayments since 2021."
+  }
 }
