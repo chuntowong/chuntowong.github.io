@@ -52,6 +52,15 @@ E06000054,Wiltshire,South West,6.05,11.33,Rest of England
 E06000055,Bedford,East of England,22.47,16.27,Rest of England
 E06000056,Central Bedfordshire,East of England,18.76,18.0,Rest of England
 E06000057,Northumberland,North East,-5.42,9.56,Rest of England
+E06000058,"Bournemouth, Christchurch and Poole",South West,11.22,6.29,Rest of England
+E06000059,Dorset,South West,6.0,7.94,Rest of England
+E06000060,Buckinghamshire,South East,9.3,12.12,Rest of England
+E06000061,North Northamptonshire,East Midlands,18.59,12.78,Rest of England
+E06000062,West Northamptonshire,East Midlands,12.83,13.31,Rest of England
+E06000063,Cumberland,North West,-4.04,7.16,Rest of England
+E06000064,Westmorland and Furness,North West,-5.56,6.9,Rest of England
+E06000065,North Yorkshire,Yorkshire and The Humber,6.13,9.88,Rest of England
+E06000066,Somerset,South West,8.67,10.58,Rest of England
 E07000008,Cambridge,East of England,5.93,15.07,Rest of England
 E07000009,East Cambridgeshire,East of England,16.39,11.57,Rest of England
 E07000010,Fenland,East of England,25.87,11.08,Rest of England
@@ -214,6 +223,8 @@ E07000240,St Albans,East of England,15.76,7.09,Rest of England
 E07000241,Welwyn Hatfield,East of England,5.92,7.64,Rest of England
 E07000242,East Hertfordshire,East of England,7.2,13.3,Rest of England
 E07000243,Stevenage,East of England,44.03,6.0,Rest of England
+E07000244,East Suffolk,East of England,17.78,7.44,Rest of England
+E07000245,West Suffolk,East of England,6.48,10.12,Rest of England
 E08000001,Bolton,North West,23.45,4.77,Rest of England
 E08000002,Bury,North West,21.23,3.92,Rest of England
 E08000003,Manchester,North West,39.35,11.27,Rest of England

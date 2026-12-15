@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Scatter plot of 284 councils: growth in homes, 2014 to 2024, against the change in the price-to-earnings ratio, with a fit line. The slope is slightly negative and R-squared is close to zero. Buttons compare each council with its region's average.",
+  "description": "Scatter plot of 295 councils: growth in homes, 2014 to 2024, against the change in the price-to-earnings ratio, with a fit line. The slope is slightly negative and R-squared is close to zero. Buttons compare each council with its region's average.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_supply_v_affordability.csv",
     "format": {
@@ -59,7 +59,7 @@
   "title": {
     "text": "Did councils that built more see prices rise less?",
     "subtitle": {
-      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Slope: change in the ratio (%) for each extra 1% growth in homes', '284 councils: councils formed by recent mergers, and the Isles of Scilly, have no 2014 figures', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Slope: change in the ratio (%) for each extra 1% growth in homes', '284 councils: councils formed by recent mergers, and the Isles of Scilly, have no 2014 figures', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
+      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Slope: change in the ratio (%) for each extra 1% growth in homes', '295 councils; those merged since 2019 use their predecessors\\' totals. Isles of Scilly: no data', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Slope: change in the ratio (%) for each extra 1% growth in homes', '295 councils; those merged since 2019 use their predecessors\\' totals. Isles of Scilly: no data', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
     },
     "anchor": "start",
     "subtitleFontSize": 10,
