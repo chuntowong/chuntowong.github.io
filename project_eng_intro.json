@@ -211,6 +211,72 @@
           }
         }
       ]
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "d": "2008-09-15",
+            "label": "Financial crisis"
+          },
+          {
+            "d": "2021-12-16",
+            "label": "Bank Rate rises begin"
+          }
+        ]
+      },
+      "transform": [
+        {
+          "calculate": "toDate(datum.d)",
+          "as": "date"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "strokeDash": [
+              2,
+              3
+            ],
+            "color": "#595959"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal"
+            },
+            "y": {
+              "value": 0
+            },
+            "y2": {
+              "value": "height"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "dx": -4,
+            "fontSize": 10,
+            "color": "#595959",
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal"
+            },
+            "y": {
+              "value": 238
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
     }
   ]
 }

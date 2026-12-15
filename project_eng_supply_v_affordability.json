@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 8. Each dot is a council in England: growth in its dwelling stock 2014 to 2024 (GOV.UK Live Table 125) against the percentage change in its house price to earnings ratio (ONS). A radio button (Week 9, W2_radio) switches between all councils and a within-region comparison: a joinaggregate (Week 9 rebasing) finds each region's average council, and a calculate subtracts it, so regional gaps (London v the North) no longer drive the fit line. Line: least-squares fit (Week 9). Association, not cause.",
+  "description": "Chart 8. Each dot is a council in England: growth in its dwelling stock 2014 to 2024 (GOV.UK Live Table 125) against the percentage change in its house price to earnings ratio (ONS). A radio button (Week 9, W2_radio) switches between all councils and a within-region comparison: a joinaggregate (Week 9 rebasing) finds each region's average council, and a calculate subtracts it, so regional gaps (London v the North) no longer drive the fit line. Line: least-squares fit (Week 9). Association, not cause. A text layer shows the fit line's slope and R-squared for the view chosen (regression transform with params: true; Lecture 3: read coefficients and charts together).",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_supply_v_affordability.csv",
     "format": {
@@ -59,7 +59,7 @@
   "title": {
     "text": "Did councils that built more see prices rise less?",
     "subtitle": {
-      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
+      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Slope: change in the ratio (%) for each extra 1% growth in homes', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Slope: change in the ratio (%) for each extra 1% growth in homes', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
     },
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -177,6 +177,38 @@
           3
         ],
         "strokeWidth": 1.8
+      }
+    },
+    {
+      "transform": [
+        {
+          "regression": "y",
+          "on": "x",
+          "params": true
+        },
+        {
+          "calculate": "'Fit line: slope ' + format(datum.coef[1], '+.2f') + ', R² ' + format(datum.rSquared, '.2f')",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "top",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#3C3C3B"
+      },
+      "encoding": {
+        "x": {
+          "value": 456
+        },
+        "y": {
+          "value": 4
+        },
+        "text": {
+          "field": "label"
+        }
       }
     }
   ],

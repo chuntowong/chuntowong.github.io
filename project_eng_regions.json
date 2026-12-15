@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Small multiples (Week 9, A2_trellis): the middle council's house price to earnings ratio in each English region, 1997 to 2025. Unlike A2, all panels share one y-axis so regions can be compared directly.",
+  "description": "Small multiples (Week 9, A2_trellis): the middle council's house price to earnings ratio in each English region, 1997 to 2025. Unlike A2, all panels share one y-axis so regions can be compared directly. Each panel labels its 2025 value (Tufte's principle 2: clear labelling).",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_regions.csv",
     "format": {
@@ -124,7 +124,35 @@
           "color": "#E0112b",
           "strokeWidth": 2.5
         }
+      },
+      {
+        "transform": [
+          {
+            "filter": "datum.year == 2025"
+          },
+          {
+            "calculate": "format(datum.ratio, '.1f') + '×'",
+            "as": "label"
+          }
+        ],
+        "mark": {
+          "type": "text",
+          "align": "left",
+          "dx": 4,
+          "fontSize": 10,
+          "fontWeight": "bold",
+          "color": "#E0112b"
+        },
+        "encoding": {
+          "text": {
+            "field": "label"
+          }
+        }
       }
     ]
+  },
+  "spacing": {
+    "column": 34,
+    "row": 16
   }
 }

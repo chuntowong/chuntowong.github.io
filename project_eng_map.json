@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey.",
+  "description": "Chart 6. Affordability ratio for every council in England. A grey base layer draws every council (2026 boundaries); on top, following the Week 7 many-years pattern, the CSV is filtered to the year the slider picks (Week 9) and each council's shape is looked up by its code. Councils with no figure that year stay grey. Colours run from pale to International Klein Blue: a neutral sequential scale, since red would label places as 'bad' (Lecture 7, honest maps).",
   "params": [
     {
       "name": "pickYear",
@@ -110,12 +110,15 @@
           "type": "quantitative",
           "title": "Price ÷ earnings",
           "scale": {
-            "scheme": "orangered",
             "domain": [
               2,
               20
             ],
-            "clamp": true
+            "clamp": true,
+            "range": [
+              "#e9edf7",
+              "#002FA7"
+            ]
           },
           "legend": {
             "labelExpr": "datum.value >= 20 ? '20+' : datum.label"

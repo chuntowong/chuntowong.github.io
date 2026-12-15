@@ -1,12 +1,13 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year; the whole period stays on the chart, with both lines crossing 100 at the base year.",
+  "description": "England's median house price and median earnings, both rebased so the base year = 100 (Week 9, L4_rebase_slider): a calculate keeps the base-year value, a joinaggregate copies it to every row of that series, a second calculate divides. A slider picks the base year; the whole period stays on the chart, with both lines crossing 100 at the base year. Buttons switch between pounds of the day and inflation-adjusted 2025 pounds (ONS CPI, notebook step 4c), following Tufte's principle that money over time should be deflated.",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_prices_earnings.csv",
     "format": {
       "parse": {
         "year": "number",
-        "value": "number"
+        "value": "number",
+        "value_real": "number"
       }
     }
   },
@@ -21,11 +22,27 @@
         "step": 1,
         "name": "Base year "
       }
+    },
+    {
+      "name": "units",
+      "value": "Adjusted for inflation",
+      "bind": {
+        "input": "radio",
+        "options": [
+          "Adjusted for inflation",
+          "Pounds of the day"
+        ],
+        "name": "Show "
+      }
     }
   ],
   "transform": [
     {
-      "calculate": "datum.year == baseYear ? datum.value : null",
+      "calculate": "units == 'Adjusted for inflation' ? datum.value_real : datum.value",
+      "as": "v"
+    },
+    {
+      "calculate": "datum.year == baseYear ? datum.v : null",
       "as": "base_value"
     },
     {
@@ -41,7 +58,7 @@
       ]
     },
     {
-      "calculate": "datum.value / datum.base * 100",
+      "calculate": "datum.v / datum.base * 100",
       "as": "index"
     },
     {
@@ -56,12 +73,12 @@
   },
   "title": {
     "text": {
-      "expr": "'House prices and earnings in England, ' + baseYear + ' = 100'"
+      "expr": "'House prices and earnings in England, ' + baseYear + ' = 100' + (units == 'Adjusted for inflation' ? ', after inflation' : '')"
     },
     "subtitle": [
-      "Median price of existing homes and median full-time earnings, as an index. Move the",
-      "slider to change the base year",
-      "Source: ONS"
+      "Median price of existing homes and median full-time earnings, as an index",
+      "Slider: base year. Buttons: adjusted for inflation (CPI, 2025 pounds) or pounds of the day",
+      "Source: ONS (prices, earnings, CPI)"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -169,8 +186,8 @@
             "format": ".0f"
           },
           {
-            "field": "value",
-            "title": "£",
+            "field": "v",
+            "title": "£ (as shown)",
             "format": ",.0f"
           }
         ]

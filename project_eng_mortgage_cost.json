@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since.",
+  "description": "Chart 3. What the price-to-earnings ratio misses. Top: yearly repayments on a 25-year repayment mortgage for 75% of England's median house price, as a share of median full-time earnings (ONS prices and earnings; Bank of England quoted rate on 2-year fixed mortgages at 75% LTV, series IUMBV34, averaged over each October-to-September year). Bottom: the mortgage rate. Calculated in the project notebook, step 4b. Labels mark 2021 and the highest share since. A dashed counterfactual line shows the share if the mortgage rate had stayed at its 2021 level (Lecture 9: the counterfactual problem); dotted lines label two events (Tufte's principle 2).",
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_mortgage_cost.csv",
     "format": {
@@ -21,8 +21,8 @@
     "text": "What the headline measure misses: the monthly cost of a mortgage",
     "subtitle": [
       "Top: repayments on a 25-year mortgage for 75% of the median home, as a % of",
-      "median full-time earnings. Bottom: average 2-year fixed mortgage rate (75% LTV)",
-      "Shaded: since the 2021 peak in the price-to-earnings ratio",
+      "median full-time earnings. Dashed: if the mortgage rate had stayed at its 2021 level",
+      "Bottom: average 2-year fixed mortgage rate (75% LTV)",
       "Sources: ONS; Bank of England (series IUMBV34)"
     ],
     "anchor": "start",
@@ -166,6 +166,156 @@
           "transform": [
             {
               "filter": "datum.year >= 2021"
+            }
+          ],
+          "layer": [
+            {
+              "mark": {
+                "type": "line",
+                "color": "#E0112b",
+                "strokeDash": [
+                  5,
+                  4
+                ],
+                "strokeWidth": 2
+              },
+              "encoding": {
+                "x": {
+                  "field": "date",
+                  "type": "temporal",
+                  "title": null,
+                  "scale": {
+                    "domain": [
+                      {
+                        "year": 1997
+                      },
+                      {
+                        "year": 2025
+                      }
+                    ]
+                  },
+                  "axis": {
+                    "grid": false,
+                    "format": "%Y",
+                    "values": [
+                      {
+                        "year": 1997
+                      },
+                      {
+                        "year": 2001
+                      },
+                      {
+                        "year": 2005
+                      },
+                      {
+                        "year": 2009
+                      },
+                      {
+                        "year": 2013
+                      },
+                      {
+                        "year": 2017
+                      },
+                      {
+                        "year": 2021
+                      },
+                      {
+                        "year": 2025
+                      }
+                    ]
+                  }
+                },
+                "y": {
+                  "field": "share_at_2021_rate",
+                  "type": "quantitative"
+                },
+                "tooltip": [
+                  {
+                    "field": "year",
+                    "title": "Year"
+                  },
+                  {
+                    "field": "share_at_2021_rate",
+                    "title": "If rates had stayed at 2021 level (%)",
+                    "format": ".0f"
+                  }
+                ]
+              }
+            },
+            {
+              "transform": [
+                {
+                  "filter": "datum.year == 2025"
+                }
+              ],
+              "mark": {
+                "type": "text",
+                "align": "right",
+                "dy": 14,
+                "fontSize": 10,
+                "color": "#E0112b"
+              },
+              "encoding": {
+                "x": {
+                  "field": "date",
+                  "type": "temporal",
+                  "title": null,
+                  "scale": {
+                    "domain": [
+                      {
+                        "year": 1997
+                      },
+                      {
+                        "year": 2025
+                      }
+                    ]
+                  },
+                  "axis": {
+                    "grid": false,
+                    "format": "%Y",
+                    "values": [
+                      {
+                        "year": 1997
+                      },
+                      {
+                        "year": 2001
+                      },
+                      {
+                        "year": 2005
+                      },
+                      {
+                        "year": 2009
+                      },
+                      {
+                        "year": 2013
+                      },
+                      {
+                        "year": 2017
+                      },
+                      {
+                        "year": 2021
+                      },
+                      {
+                        "year": 2025
+                      }
+                    ]
+                  }
+                },
+                "y": {
+                  "field": "share_at_2021_rate",
+                  "type": "quantitative"
+                },
+                "text": {
+                  "value": "If rates had stayed at 2021 level"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.year >= 2021"
             },
             {
               "joinaggregate": [
@@ -280,6 +430,71 @@
                 "color": "#E0112b"
               },
               "encoding": {
+                "text": {
+                  "field": "label"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "data": {
+            "values": [
+              {
+                "d": "2008-09-15",
+                "label": "Financial crisis"
+              },
+              {
+                "d": "2021-12-16",
+                "label": "Bank Rate rises begin"
+              }
+            ]
+          },
+          "transform": [
+            {
+              "calculate": "toDate(datum.d)",
+              "as": "date"
+            }
+          ],
+          "layer": [
+            {
+              "mark": {
+                "type": "rule",
+                "strokeDash": [
+                  2,
+                  3
+                ],
+                "color": "#595959"
+              },
+              "encoding": {
+                "x": {
+                  "field": "date",
+                  "type": "temporal"
+                },
+                "y": {
+                  "value": 0
+                },
+                "y2": {
+                  "value": "height"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "right",
+                "dx": -4,
+                "fontSize": 10,
+                "color": "#595959"
+              },
+              "encoding": {
+                "x": {
+                  "field": "date",
+                  "type": "temporal"
+                },
+                "y": {
+                  "value": 12
+                },
                 "text": {
                   "field": "label"
                 }
@@ -409,6 +624,41 @@
                 "format": ".2f"
               }
             ]
+          }
+        },
+        {
+          "data": {
+            "values": [
+              {
+                "d": "2021-12-16"
+              }
+            ]
+          },
+          "transform": [
+            {
+              "calculate": "toDate(datum.d)",
+              "as": "date"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "strokeDash": [
+              2,
+              3
+            ],
+            "color": "#595959"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal"
+            },
+            "y": {
+              "value": 0
+            },
+            "y2": {
+              "value": "height"
+            }
           }
         }
       ]
