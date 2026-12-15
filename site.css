@@ -42,3 +42,9 @@
     font-size: 0.85em;
     color: #5d6675;
 }
+
+/* Phones: nothing wider than the screen (charts scroll inside their own box; images and long links shrink or wrap) */
+figure, .vega-embed { max-width: 100%; overflow-x: auto; }
+img { max-width: 100%; height: auto; }
+p, li, td, a { overflow-wrap: break-word; }
+.page-contents a { white-space: normal; display: inline-block; }

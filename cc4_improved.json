@@ -64,10 +64,7 @@
       "type": "quantitative",
       "title": null,
       "scale": {
-        "domain": [
-          25,
-          35
-        ]
+        "zero": true
       },
       "axis": {
         "gridDash": [

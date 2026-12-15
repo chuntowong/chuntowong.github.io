@@ -55,10 +55,7 @@
           "type": "quantitative",
           "title": null,
           "scale": {
-            "domain": [
-              2.5,
-              5.5
-            ]
+            "zero": true
           },
           "axis": {
             "gridDash": [

@@ -59,7 +59,7 @@
   "title": {
     "text": "Did councils that built more see prices rise less?",
     "subtitle": {
-      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Slope: change in the ratio (%) for each extra 1% growth in homes', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Slope: change in the ratio (%) for each extra 1% growth in homes', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
+      "expr": "compare == 'Within region' ? ['Each council compared with the average council in its own region (0 = region', 'average), 2014 to 2024, % changes. Line: least-squares fit', 'Slope: change in the ratio (%) for each extra 1% growth in homes', '284 councils: councils formed by recent mergers, and the Isles of Scilly, have no 2014 figures', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)'] : ['Each dot is a council in England, 2014 to 2024, % changes. Line: least-squares fit.', 'Red: London boroughs', 'Slope: change in the ratio (%) for each extra 1% growth in homes', '284 councils: councils formed by recent mergers, and the Isles of Scilly, have no 2014 figures', 'Sources: GOV.UK Live Table 125 (dwelling stock); ONS (affordability ratio)']"
     },
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -69,7 +69,7 @@
     "x": {
       "field": "x",
       "type": "quantitative",
-      "title": "Growth in number of homes, 2014 to 2024 (%)",
+      "title": null,
       "axis": {
         "gridDash": [
           2,
@@ -80,7 +80,7 @@
     "y": {
       "field": "y",
       "type": "quantitative",
-      "title": "Change in price-to-earnings ratio (%)",
+      "title": null,
       "axis": {
         "gridDash": [
           2,
@@ -208,6 +208,57 @@
         },
         "text": {
           "field": "label"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#3C3C3B",
+        "baseline": "top",
+        "text": {
+          "expr": "compare == 'Within region' ? 'Growth in homes, 2014 to 2024: difference from region average (% points)' : 'Growth in number of homes, 2014 to 2024 (%)'"
+        }
+      },
+      "encoding": {
+        "x": {
+          "value": 230.0
+        },
+        "y": {
+          "value": 346
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#3C3C3B",
+        "angle": 270,
+        "baseline": "bottom",
+        "text": {
+          "expr": "compare == 'Within region' ? 'Change in ratio: difference from region average (% points)' : 'Change in price-to-earnings ratio (%)'"
+        }
+      },
+      "encoding": {
+        "x": {
+          "value": -30
+        },
+        "y": {
+          "value": 160.0
         }
       }
     }
