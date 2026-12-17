@@ -63,27 +63,27 @@
     </section>
 
     <section>
-        <h3>Every region is less affordable than in 1997, and London remains far ahead</h3>
-        <figure id="Location3"></figure>
-        <p>The middle council's ratio fell in every region between 2021 and 2025, but London's (12.2 in 2025) remains far above the North East's (4.7).</p>
-    </section>
-
-    <section>
         <h3>Since 2021, earnings have outgrown house prices</h3>
-        <figure id="Location4"></figure>
+        <figure id="Location3"></figure>
         <p>Between 2021 and 2025, median earnings rose 25% in cash terms while median house prices rose 5%; after inflation, prices fell 15% and earnings were almost unchanged.</p>
     </section>
 
     <section>
         <h3>Mortgage repayments rose while the ratio fell</h3>
-        <figure id="Location5"></figure>
+        <figure id="Location4"></figure>
         <p>Repayments on a typical mortgage rose from 32% of median earnings in 2021 to 37% in 2025, but would have fallen to 27% had mortgage rates stayed at their 2021 level.</p>
     </section>
 
     <section>
         <h3>In most councils, mortgage repayments took a larger share of earnings in 2025 than in 2021</h3>
-        <figure id="Location6"></figure>
+        <figure id="Location5"></figure>
         <p>The ratio fell in 278 of 295 councils between 2021 and 2025, yet estimated mortgage repayments rose as a share of earnings in 286.</p>
+    </section>
+
+    <section>
+        <h3>[Short heading for chart 6]</h3>
+        <figure id="Location6"></figure>
+        <p>[One or two sentences: the headline fact for chart 6.]</p>
     </section>
 
     <section>
@@ -130,7 +130,7 @@
             For mortgage buyers, housing in England has not become more affordable since 2021, although the ratio fell from 8.9 to 7.5: a typical mortgage took 37% of median earnings in 2025, up from 32%. Cash buyers saw real prices fall 15% and the ratio fall; renters are not covered by these data. Because the standard method adjusts housing need by the ratio's five-year average, falling ratios will gradually lower calculated need even as mortgage costs rise. Can building more homes fix it? Not on its own, and not quickly. England has added fewer than 300,000 homes every year since 2002, and fell 558,800 short of the 2017 target in 2018 to 2025 (chart 7). Research finds that regulatory constraints on supply make house prices respond more strongly to local earnings (Hilber and Vermeulen, 2016). I am moderately confident that supply matters nationally over the long term. Chart 8 shows no clear council-level association, but association is not cause: prices reflect demand across wider markets, and building may be greatest where demand is strongest. I have low confidence that more local building improves local affordability.
         </p>
         <p>
-            These findings suggest two policy implications. Tracking affordability and setting local housing need should not only rely on the price-to-earnings ratio alone, as mortgage repayments moved the other way after 2021 (charts 5 and 6). Also, housebuilding targets are unlikely to ease affordability quickly, but persistent shortfalls and supply-constraint research still justify sustained long-run delivery.
+            These findings suggest two policy implications. Tracking affordability and setting local housing need should not only rely on the price-to-earnings ratio alone, as mortgage repayments moved the other way after 2021 (charts 4 and 5). Also, housebuilding targets are unlikely to ease affordability quickly, but persistent shortfalls and supply-constraint research still justify sustained long-run delivery.
         </p>
     </section>
 
@@ -168,16 +168,16 @@
         let figure_2_spec = "project_world_markets.json";
         vegaEmbed('#Location2', figure_2_spec)
 
-        let figure_3_spec = "project_eng_regions.json";
+        let figure_3_spec = "project_eng_prices_v_earnings.json";
         vegaEmbed('#Location3', figure_3_spec)
 
-        let figure_4_spec = "project_eng_prices_v_earnings.json";
+        let figure_4_spec = "project_eng_mortgage_cost.json";
         vegaEmbed('#Location4', figure_4_spec)
 
-        let figure_5_spec = "project_eng_mortgage_cost.json";
+        let figure_5_spec = "project_eng_map.json";
         vegaEmbed('#Location5', figure_5_spec)
 
-        let figure_6_spec = "project_eng_map.json";
+        let figure_6_spec = "project_eng_housing_need.json";
         vegaEmbed('#Location6', figure_6_spec)
 
         let figure_7_spec = "project_eng_homes_added.json";

@@ -1,0 +1,678 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Line chart: England's minimum housing need under the government's standard method, 2005 to 2025, with affordability measured two ways. With the price-to-earnings ratio, need peaks in 2021 (about 372,000 homes a year); with mortgage costs included, it is lowest around 2021 and peaks in 2023 (about 407,000).",
+  "usermeta": {
+    "notes": "Chart 6, the policy experiment. For each year: 0.8% of each council's housing stock (Live Table 125), times the standard method's affordability adjustment ((ratio - 5) / 5 x 0.95 + 1 where the ratio is above 5; MHCLG, 2024), summed over councils. Second line: each council's ratio is first scaled by that year's monthly repayment per pound borrowed (Bank of England 2-year fixed rate, 25 years) relative to the 1997-2025 average rate. Single-year figures; the method itself uses a five-year average. Made in notebook step 9b."
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_housing_need.csv",
+    "format": {
+      "parse": {
+        "year": "number",
+        "need_ratio": "number",
+        "need_mortgage": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datetime(datum.year, 0, 1)",
+      "as": "date"
+    }
+  ],
+  "width": 480,
+  "height": 260,
+  "view": {
+    "stroke": "transparent"
+  },
+  "title": {
+    "text": [
+      "How many homes should England plan for?",
+      "The standard method, with and without mortgage costs"
+    ],
+    "subtitle": [
+      "Minimum housing need: 0.8% of each council's homes, raised where homes are unaffordable",
+      "Grey: affordability from the price-to-earnings ratio (the current method)",
+      "Blue: the ratio scaled by each year's mortgage costs (v. the 1997-2025 average rate)",
+      "Each year's own figures (the method uses a five-year average). Shaded: since 2021",
+      "Sources: ONS; Bank of England; GOV.UK Live Table 125; formula: MHCLG (2024)"
+    ],
+    "anchor": "start",
+    "subtitleFontSize": 10,
+    "subtitleColor": "grey"
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "s": 2021,
+            "e": 2025
+          }
+        ]
+      },
+      "transform": [
+        {
+          "calculate": "datetime(datum.s, 0, 1)",
+          "as": "start"
+        },
+        {
+          "calculate": "datetime(datum.e, 0, 1)",
+          "as": "end"
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#E0112b",
+        "opacity": 0.13
+      },
+      "encoding": {
+        "x": {
+          "field": "start",
+          "type": "temporal"
+        },
+        "x2": {
+          "field": "end"
+        },
+        "y": {
+          "value": 0
+        },
+        "y2": {
+          "value": "height"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#3C3C3B",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "grid": false,
+            "format": "%Y",
+            "values": [
+              {
+                "year": 2005
+              },
+              {
+                "year": 2009
+              },
+              {
+                "year": 2013
+              },
+              {
+                "year": 2017
+              },
+              {
+                "year": 2021
+              },
+              {
+                "year": 2025
+              }
+            ]
+          }
+        },
+        "y": {
+          "field": "need_ratio",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "gridDash": [
+              2,
+              4
+            ],
+            "format": "~s"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "need_ratio",
+            "title": "Current method (homes a year)",
+            "format": ","
+          },
+          {
+            "field": "need_mortgage",
+            "title": "With mortgage costs",
+            "format": ","
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#002FA7",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "grid": false,
+            "format": "%Y",
+            "values": [
+              {
+                "year": 2005
+              },
+              {
+                "year": 2009
+              },
+              {
+                "year": 2013
+              },
+              {
+                "year": 2017
+              },
+              {
+                "year": 2021
+              },
+              {
+                "year": 2025
+              }
+            ]
+          }
+        },
+        "y": {
+          "field": "need_mortgage",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "need_ratio",
+            "title": "Current method (homes a year)",
+            "format": ","
+          },
+          {
+            "field": "need_mortgage",
+            "title": "With mortgage costs",
+            "format": ","
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year == 2021"
+        },
+        {
+          "calculate": "format(datum.need_ratio / 1000, '.0f') + 'k'",
+          "as": "t"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 45,
+            "color": "#3C3C3B"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_ratio",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "dy": -10,
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#3C3C3B"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_ratio",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "t"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year == 2021"
+        },
+        {
+          "calculate": "format(datum.need_mortgage / 1000, '.0f') + 'k'",
+          "as": "t"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 45,
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_mortgage",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "dy": 14,
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_mortgage",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "t"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year == 2023"
+        },
+        {
+          "calculate": "format(datum.need_mortgage / 1000, '.0f') + 'k'",
+          "as": "t"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 45,
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_mortgage",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "dy": -10,
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_mortgage",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "t"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year == 2023"
+        },
+        {
+          "calculate": "format(datum.need_ratio / 1000, '.0f') + 'k'",
+          "as": "t"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 45,
+            "color": "#3C3C3B"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_ratio",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "dy": 16,
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#3C3C3B"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2005
+                  },
+                  {
+                    "year": 2009
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2017
+                  },
+                  {
+                    "year": 2021
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_ratio",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "t"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transform": [
+        {
+          "joinaggregate": [
+            {
+              "op": "max",
+              "field": "year",
+              "as": "last"
+            }
+          ]
+        },
+        {
+          "filter": "datum.year >= datum.last - 4"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "need_ratio",
+              "as": "r"
+            },
+            {
+              "op": "mean",
+              "field": "need_mortgage",
+              "as": "m"
+            }
+          ]
+        },
+        {
+          "calculate": "'Five-year average: ' + format(datum.r / 1000, '.0f') + 'k (current) v ' + format(datum.m / 1000, '.0f') + 'k (with mortgage costs)'",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "bottom",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#595959"
+      },
+      "encoding": {
+        "x": {
+          "value": 4
+        },
+        "y": {
+          "value": 256
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ]
+}
