@@ -97,3 +97,11 @@ th { background: #f3f5fa; font-weight: 600; }
 /* Contents line as quiet pills */
 .page-contents a { background: #f3f5fa; border-radius: 999px; padding: 0.15em 0.75em; margin: 0 0.35em 0.4em 0; text-decoration: none; }
 .page-contents a:hover { background: #e4e9f5; }
+
+/* The line under each page title: quieter, since the navigation bar already shows the name */
+h1.big { margin-bottom: 0.2em; }
+.byline { margin-top: 0; font-size: 0.88em; color: #5d6675; }
+.byline a { color: #5d6675; text-decoration: underline; text-decoration-color: #c5cbd6; }
+
+/* CC4: Tufte's original chart image */
+.tufte-original { width: 400px; max-width: 100%; height: auto; }

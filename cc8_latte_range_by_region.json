@@ -20,7 +20,7 @@
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
-    "subtitleColor": "grey"
+    "subtitleColor": "#595959"
   },
   "encoding": {
     "y": {

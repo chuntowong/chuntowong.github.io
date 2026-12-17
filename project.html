@@ -2,8 +2,8 @@
 <html lang="en">
 
 <head>
-    <meta name="description" content="PP434 project on housing affordability in England">
     <meta charset="utf-8">
+    <meta name="description" content="PP434 project on housing affordability in England">
     <link rel="stylesheet" type="text/css" href="Example3.css">
     <link rel="stylesheet" type="text/css" href="site.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,12 +30,12 @@
         <span class="site-links"><a href="portfolio.html">Portfolio</a><a href="project.html" aria-current="page">Project</a></span>
     </nav>
 
-    <h1 class="big" style="margin-bottom: 0px;">
+    <h1 class="big">
         Has housing in England become more affordable since 2021, and can building more homes fix it?
     </h1>
-    <p style="margin-top: 0px; color: darkblue">
+    <p class="byline">
         Chun To Wong | <a href="https://www.linkedin.com/in/chun-to-wong/">LinkedIn</a> | <a
-            href="https://www.github.com/chuntowong">GitHub</a>
+            href="https://github.com/chuntowong">GitHub</a>
     </p>
     <p class="page-contents">
         <a href="#aims">Aims</a><a href="#charts">Charts</a><a href="#data">Data</a><a href="#tools">Tools and challenges</a><a href="#conclusions">Conclusions</a><a href="#references">References</a>
@@ -110,13 +110,17 @@
             ONS earnings come from a sample survey, and Bank of England quoted rates are advertised, not necessarily what borrowers pay. The change in dwelling stock is not identical to net additional dwellings. The Isles of Scilly is excluded from charts 5, 6 and 8 for lack of data.
         </p>
         <table>
+            <thead>
             <tr><th>Data</th><th>Source</th><th>How it is accessed</th></tr>
+            </thead>
+            <tbody>
             <tr><td>House price to earnings ratio, every council in England, 1997 to 2025</td><td><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/housepriceexistingdwellingstoworkplacebasedearningsratio">ONS</a></td><td>Downloaded by the notebook (Excel, read with pandas)</td></tr>
             <tr><td>Mortgage rates: average quoted 2-year fixed rate, 75% loan-to-value, monthly (series IUMBV34)</td><td><a href="https://www.bankofengland.co.uk/boeapps/database/">Bank of England Database</a></td><td>Downloaded by the notebook (CSV)</td></tr>
             <tr><td>Consumer prices index (CPI), monthly (series D7BT), to adjust for inflation</td><td><a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23">ONS</a></td><td>Downloaded by the notebook (JSON)</td></tr>
             <tr><td>Dwelling stock by council, 2001 to 2025 (Live Table 125, unrounded figures); England's total, by year</td><td><a href="https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants">GOV.UK (MHCLG)</a></td><td>Downloaded once, hosted on GitHub</td></tr>
             <tr><td>Price-to-income ratios, all markets in the survey (8 countries), Q3 2025</td><td><a href="https://frontiercentre.org/2026/06/11/demographia-international-housing-affordability-2026-edition/">Demographia International Housing Affordability, 2026</a></td><td>Table copied from the PDF into a CSV</td></tr>
                         <tr><td>Council boundaries</td><td><a href="https://github.com/jhellingsdata/map-data">jhellingsdata/map-data</a> (LAD_ENG_2026_05)</td><td>TopoJSON, linked directly</td></tr>
+            </tbody>
         </table>
     </section>
 
