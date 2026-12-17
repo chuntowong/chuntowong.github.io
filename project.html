@@ -13,13 +13,6 @@
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 
-    <style>
-        /* Table of data sources */
-        table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
-        th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #ddd; vertical-align: top; }
-        th { font-weight: 600; }
-        figure { margin: 10px 0 30px; overflow-x: auto; }
-    </style>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23002FA7'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3EC%3C/text%3E%3C/svg%3E">
 </head>
 
@@ -33,10 +26,7 @@
     <h1 class="big">
         Has housing in England become more affordable since 2021, and can building more homes fix it?
     </h1>
-    <p class="byline">
-        Chun To Wong | <a href="https://www.linkedin.com/in/chun-to-wong/">LinkedIn</a> | <a
-            href="https://github.com/chuntowong">GitHub</a>
-    </p>
+    <p class="byline">PP434 policy project · LSE · December 2026</p>
     <p class="page-contents">
         <a href="#aims">Aims</a><a href="#charts">Charts</a><a href="#data">Data</a><a href="#tools">Tools and challenges</a><a href="#conclusions">Conclusions</a><a href="#references">References</a>
     </p>
@@ -50,6 +40,7 @@
 
 
     <a id="charts"></a>
+    <p class="part-label">Part 1 · Has housing in England become more affordable since 2021?</p>
     <section>
         <h3>The ratio has fallen since 2021 but remains more than double its 1997 level</h3>
         <figure id="Location1"></figure>
@@ -80,6 +71,7 @@
         <p>The ratio fell in 278 of 295 councils between 2021 and 2025, yet estimated mortgage repayments rose as a share of earnings in 286.</p>
     </section>
 
+    <p class="part-label">Part 2 · Can building more homes fix it?</p>
     <section>
         <h3>Mortgage costs make simulated housing need swing sharply from year to year</h3>
         <figure id="Location6"></figure>
@@ -130,7 +122,7 @@
             I cleaned and analysed the data in Python (pandas) and built the charts in Vega-Lite (Satyanarayan et al., 2017), with sliders, buttons and tooltips. I used four analytical methods. First, I adjusted prices and earnings for CPI inflation, to 2025 pounds (chart 3). Second, I built a mortgage-cost counterfactual that holds the mortgage rate at its 2021 level, which separates price and earnings effects from interest-rate effects (chart 4). Third, I simulated the standard method's minimum housing need, scaling each council's ratio by that year's mortgage repayment relative to the 1997 to 2025 average (chart 6). Fourth, I regressed the change in the ratio on growth in homes, for all councils and within regions, reporting R² (chart 8).
         </p>
         <p>
-            Two challenges involved boundary changes. First, the eleven councils merged since 2019 had no earlier dwelling-stock figures. I summed their predecessor councils' dwelling stock, retaining all 295 current councils in chart 8. Second, nine councils created in the 2009 reorganisation, such as Cornwall and County Durham, have no dwelling-stock records before 2010. They entered the housing-need calculation only in 2010, causing an artificial jump. Starting chart 6 in 2010 gives a consistent panel.
+            Two challenges involved boundary changes. First, the eleven councils merged since 2019 had no earlier dwelling-stock figures. I summed their predecessor councils' dwelling stock, retaining all 295 current councils in chart 8. Second, nine councils created in the 2009 reorganisation, such as Cornwall and County Durham, have no dwelling-stock records before 2010. They entered the housing-need calculation only in 2010, causing an artificial jump. Starting chart 6 in 2010 gives a consistent panel. I used AI tools to assist with Python and Vega-Lite coding and debugging, while checking all data and outputs myself.
         </p>
     </section>
 
@@ -146,23 +138,23 @@
             For policy, relying on the ratio in monitoring and the standard method can misread affordability when borrowing costs rise. Even so, chart 6 shows that tying housing need to single-year mortgage rates creates sharp swings: simulated need rose by 118,000 homes between 2021 and 2023, while the 2021 to 2025 five-year averages stay close (358,000 against 349,000). A smoothed or combined indicator is therefore more sensible than a target linked to raw yearly rates. Housebuilding targets should be judged over the long term, not by short-run local ratios.
         </p>
         <p>
-            Further work could examine how many households actually hold mortgages and what share of household income they pay in practice, alongside renters and first-time buyers.
+            Further work could combine English Housing Survey data on actual mortgagor payments with council-level private rents to test how borrowing costs, rents and deposit barriers affect first-time buyers across local markets.
         </p>
     </section>
 
     <section>
         <h2 id="references">References</h2>
         <ul>
-            <li>Office for National Statistics (2026) <em>House price (existing dwellings) to workplace-based earnings ratio</em>. Released 26 March 2026. <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/housepriceexistingdwellingstoworkplacebasedearningsratio">ons.gov.uk</a></li>
-            <li>Bank of England (n.d.) <em>Quoted household interest rates: 2 year fixed-rate mortgages, 75% LTV (IUMBV34)</em>. Bank of England Database. Accessed 15 December 2026. <a href="https://www.bankofengland.co.uk/boeapps/database/">bankofengland.co.uk</a></li>
-            <li>Office for National Statistics (n.d.) <em>CPI index 00: all items, 2015 = 100 (D7BT)</em>. Consumer price inflation time series. Accessed 15 December 2026. <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23">ons.gov.uk</a></li>
             <li>Bank of England (2021) <em>Bank Rate increased to 0.25%: Monetary Policy Summary and minutes, December 2021</em>. Published 16 December 2021. <a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2021/december-2021">bankofengland.co.uk</a></li>
-            <li>Ministry of Housing, Communities and Local Government (MHCLG) (n.d.) <em>Live Table 125: dwelling stock estimates by local authority district</em>. Accessed 14 December 2026. <a href="https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants">gov.uk</a></li>
+            <li>Bank of England (n.d.) <em>Quoted household interest rates: 2 year fixed-rate mortgages, 75% LTV (IUMBV34)</em>. Bank of England Database. Accessed 15 December 2026. <a href="https://www.bankofengland.co.uk/boeapps/database/">bankofengland.co.uk</a></li>
             <li>Cox, W. (2026) <em>Demographia International Housing Affordability, 2026 Edition</em>. Center for Demographics and Policy, Chapman University, and Frontier Centre for Public Policy. <a href="https://frontiercentre.org/2026/06/11/demographia-international-housing-affordability-2026-edition/">frontiercentre.org</a></li>
             <li>Hellings, J. (n.d.) <em>map-data</em> [GitHub repository]. Accessed 15 December 2026. <a href="https://github.com/jhellingsdata/map-data">github.com/jhellingsdata/map-data</a></li>
-            <li>Ministry of Housing, Communities and Local Government (MHCLG) (2024) <em>Housing and economic development needs assessments</em>. Planning Practice Guidance, revised 12 December 2024. <a href="https://www.gov.uk/guidance/housing-and-economic-development-needs-assessments">gov.uk</a></li>
-            <li>HM Treasury (2017) <em>Autumn Budget 2017</em>. HC 587. London: HM Treasury. <a href="https://www.gov.uk/government/publications/autumn-budget-2017-documents/autumn-budget-2017">gov.uk</a></li>
             <li>Hilber, C.A.L. and Vermeulen, W. (2016) 'The impact of supply constraints on house prices in England', <em>The Economic Journal</em>, 126(591), pp. 358–405. <a href="https://doi.org/10.1111/ecoj.12213">doi:10.1111/ecoj.12213</a></li>
+            <li>HM Treasury (2017) <em>Autumn Budget 2017</em>. HC 587. London: HM Treasury. <a href="https://www.gov.uk/government/publications/autumn-budget-2017-documents/autumn-budget-2017">gov.uk</a></li>
+            <li>Ministry of Housing, Communities and Local Government (MHCLG) (2024) <em>Housing and economic development needs assessments</em>. Planning Practice Guidance, revised 12 December 2024. <a href="https://www.gov.uk/guidance/housing-and-economic-development-needs-assessments">gov.uk</a></li>
+            <li>Ministry of Housing, Communities and Local Government (MHCLG) (n.d.) <em>Live Table 125: dwelling stock estimates by local authority district</em>. Accessed 14 December 2026. <a href="https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants">gov.uk</a></li>
+            <li>Office for National Statistics (2026) <em>House price (existing dwellings) to workplace-based earnings ratio</em>. Released 26 March 2026. <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/housepriceexistingdwellingstoworkplacebasedearningsratio">ons.gov.uk</a></li>
+            <li>Office for National Statistics (n.d.) <em>CPI index 00: all items, 2015 = 100 (D7BT)</em>. Consumer price inflation time series. Accessed 15 December 2026. <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23">ons.gov.uk</a></li>
             <li>Satyanarayan, A., Moritz, D., Wongsuphasawat, K. and Heer, J. (2017) 'Vega-Lite: a grammar of interactive graphics', <em>IEEE Transactions on Visualization and Computer Graphics</em>, 23(1), pp. 341–350. <a href="https://doi.org/10.1109/TVCG.2016.2599030">doi:10.1109/TVCG.2016.2599030</a></li>
         </ul>
     </section>

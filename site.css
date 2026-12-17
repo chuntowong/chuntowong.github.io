@@ -105,3 +105,8 @@ h1.big { margin-bottom: 0.2em; }
 
 /* CC4: Tufte's original chart image */
 .tufte-original { width: 400px; max-width: 100%; height: auto; }
+
+/* Charts: a light frame, and labels for the two parts of the argument */
+figure { border: 1px solid #e6eaf2; border-radius: 8px; padding: 8px 10px; background: #fff; box-sizing: border-box; }
+.part-label { margin: 2.6em 0 0.4em; padding-top: 0.8em; border-top: 2px solid #002FA7; font-size: 0.82em; font-weight: 600;
+              letter-spacing: 0.04em; text-transform: uppercase; color: #002FA7; }

@@ -31,11 +31,9 @@
       "The standard method, with and without mortgage costs"
     ],
     "subtitle": [
-      "Minimum housing need: 0.8% of each council's homes, raised where homes are unaffordable",
-      "Grey: affordability from the price-to-earnings ratio (the current method)",
-      "Blue: the ratio scaled by each year's mortgage costs (v. the 1997-2025 average rate)",
-      "Same 295 councils each year, from 2010. Each year's own figures. Shaded: since 2021",
-      "Sources: ONS; Bank of England; GOV.UK Live Table 125; formula: MHCLG (2024)"
+      "Minimum housing need under the standard method: 0.8% of homes, raised where unaffordable",
+      "Grey: current method (price-to-earnings ratio). Blue: ratio scaled by mortgage costs",
+      "Same 295 councils, 2010-2025. Sources: ONS; Bank of England; Live Table 125; MHCLG (2024)"
     ],
     "anchor": "start",
     "subtitleFontSize": 10,
@@ -673,6 +671,130 @@
           "field": "label"
         }
       }
+    },
+    {
+      "transform": [
+        {
+          "joinaggregate": [
+            {
+              "op": "max",
+              "field": "year",
+              "as": "last"
+            }
+          ]
+        },
+        {
+          "filter": "datum.year == datum.last"
+        },
+        {
+          "calculate": "format(datum.need_mortgage / 1000, '.0f') + 'k with mortgage costs'",
+          "as": "lm"
+        },
+        {
+          "calculate": "format(datum.need_ratio / 1000, '.0f') + 'k current method'",
+          "as": "lr"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "dy": -7,
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#002FA7"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2010
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2016
+                  },
+                  {
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_mortgage",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "lm"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "dy": 9,
+            "fontSize": 10,
+            "fontWeight": "bold",
+            "color": "#3C3C3B"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {
+                "grid": false,
+                "format": "%Y",
+                "values": [
+                  {
+                    "year": 2010
+                  },
+                  {
+                    "year": 2013
+                  },
+                  {
+                    "year": 2016
+                  },
+                  {
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
+                  },
+                  {
+                    "year": 2025
+                  }
+                ]
+              }
+            },
+            "y": {
+              "field": "need_ratio",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "lr"
+            }
+          }
+        }
+      ]
     }
   ]
 }
