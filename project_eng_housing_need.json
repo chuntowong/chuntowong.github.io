@@ -1,8 +1,8 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
-  "description": "Line chart: England's minimum housing need under the government's standard method, 2005 to 2025, with affordability measured two ways. With the price-to-earnings ratio, need peaks in 2021 (about 372,000 homes a year); with mortgage costs included, it is lowest around 2021 and peaks in 2023 (about 407,000).",
+  "description": "Line chart: England's minimum housing need under the government's standard method, 2010 to 2025, for the same 295 councils each year, with affordability measured two ways. With mortgage costs included, need is lower than under the current method every year from 2010 to 2022, and higher from 2023, peaking at about 411,000 homes a year in 2023; the current method peaks at about 376,000 in 2021.",
   "usermeta": {
-    "notes": "Chart 6, the policy experiment. For each year: 0.8% of each council's housing stock (Live Table 125), times the standard method's affordability adjustment ((ratio - 5) / 5 x 0.95 + 1 where the ratio is above 5; MHCLG, 2024), summed over councils. Second line: each council's ratio is first scaled by that year's monthly repayment per pound borrowed (Bank of England 2-year fixed rate, 25 years) relative to the 1997-2025 average rate. Single-year figures; the method itself uses a five-year average. Made in notebook step 9b."
+    "notes": "Chart 6, the policy experiment. For each year: 0.8% of each council's housing stock (Live Table 125), times the standard method's affordability adjustment ((ratio - 5) / 5 x 0.95 + 1 where the ratio is above 5; MHCLG, 2024), summed over councils. Second line: each council's ratio is first scaled by that year's monthly repayment per pound borrowed (Bank of England 2-year fixed rate, 25 years) relative to the 1997-2025 average rate. From 2010 (after the 2009 reorganisation), for the 295 councils with figures in every year; single-year figures; the method itself uses a five-year average. Made in notebook step 9b."
   },
   "data": {
     "url": "https://raw.githubusercontent.com/chuntowong/chuntowong.github.io/refs/heads/main/project_eng_housing_need.csv",
@@ -34,7 +34,7 @@
       "Minimum housing need: 0.8% of each council's homes, raised where homes are unaffordable",
       "Grey: affordability from the price-to-earnings ratio (the current method)",
       "Blue: the ratio scaled by each year's mortgage costs (v. the 1997-2025 average rate)",
-      "Each year's own figures (the method uses a five-year average). Shaded: since 2021",
+      "Same 295 councils each year, from 2010. Each year's own figures. Shaded: since 2021",
       "Sources: ONS; Bank of England; GOV.UK Live Table 125; formula: MHCLG (2024)"
     ],
     "anchor": "start",
@@ -98,19 +98,19 @@
             "format": "%Y",
             "values": [
               {
-                "year": 2005
-              },
-              {
-                "year": 2009
+                "year": 2010
               },
               {
                 "year": 2013
               },
               {
-                "year": 2017
+                "year": 2016
               },
               {
-                "year": 2021
+                "year": 2019
+              },
+              {
+                "year": 2022
               },
               {
                 "year": 2025
@@ -167,19 +167,19 @@
             "format": "%Y",
             "values": [
               {
-                "year": 2005
-              },
-              {
-                "year": 2009
+                "year": 2010
               },
               {
                 "year": 2013
               },
               {
-                "year": 2017
+                "year": 2016
               },
               {
-                "year": 2021
+                "year": 2019
+              },
+              {
+                "year": 2022
               },
               {
                 "year": 2025
@@ -237,19 +237,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -281,19 +281,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -340,19 +340,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -384,19 +384,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -443,19 +443,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -487,19 +487,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -546,19 +546,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
@@ -590,19 +590,19 @@
                 "format": "%Y",
                 "values": [
                   {
-                    "year": 2005
-                  },
-                  {
-                    "year": 2009
+                    "year": 2010
                   },
                   {
                     "year": 2013
                   },
                   {
-                    "year": 2017
+                    "year": 2016
                   },
                   {
-                    "year": 2021
+                    "year": 2019
+                  },
+                  {
+                    "year": 2022
                   },
                   {
                     "year": 2025
