@@ -44,7 +44,7 @@
     <section>
         <h2 id="aims">Aims</h2>
         <p>
-            The ratio of median house prices to median full-time earnings is England's headline affordability measure and feeds into the standard method for assessing local housing need (MHCLG, 2024). This project asks whether the ratio's fall since its 2021 peak means housing has become more affordable, and whether building more homes can fix it. I expected the ratio to overstate any improvement because it ignores mortgage rates, but expected councils that built more to see smaller rises in the ratio.
+            The ratio of median house prices to median full-time earnings is England's headline affordability measure, and it feeds into the standard method for assessing local housing need (MHCLG, 2024). Affordability matters because it shapes who can buy a home, and because the ratio helps decide how many homes councils plan for. This project asks whether the ratio's fall since its 2021 peak means housing has become more affordable, and whether building more homes can fix it. I expected the ratio to overstate any improvement, because it ignores mortgage rates. I also expected councils that built more homes to see smaller rises in the ratio.
         </p>
     </section>
 
@@ -59,7 +59,7 @@
     <section>
         <h3>No English housing market meets the international "affordable" benchmark</h3>
         <figure id="Location2"></figure>
-        <p>In 2025, England's 21 major markets ranged from 3.7 (Sheffield) to 8.5 (Greater London), all above Demographia's 3.0 threshold for "affordable".</p>
+        <p>In 2025, England's 21 major markets ranged from 3.7 (Sheffield) to 8.5 (Greater London), all above the 3.0 threshold for "affordable" used by Cox (2026).</p>
     </section>
 
     <section>
@@ -81,9 +81,9 @@
     </section>
 
     <section>
-        <h3>Adding mortgage costs to the standard method reverses its signal after 2021</h3>
+        <h3>Mortgage costs make simulated housing need swing sharply from year to year</h3>
         <figure id="Location6"></figure>
-        <p>On single-year figures, the current method peaks at 376,000 homes a year in 2021 and falls to 340,000 in 2025, whereas scaling the ratio by mortgage costs lifts need from 293,000 in 2021 to 411,000 in 2023 before easing to 350,000 in 2025; over the 2021 to 2025 five-year average, the two are close (358,000 against 349,000).</p>
+        <p>With mortgage costs included, simulated minimum housing need rose from 293,000 homes in 2021 to 411,000 in 2023, yet the 2021 to 2025 averages were 358,000 under the current method and 349,000 with mortgage costs.</p>
     </section>
 
     <section>
@@ -101,10 +101,13 @@
     <section>
         <h2 id="data">Data</h2>
         <p>
-            The main source is the ONS house price to workplace-based earnings ratio (existing dwellings), England and councils, 1997 to 2025. Other sources are Bank of England mortgage rates (IUMBV34), the ONS consumer prices index (D7BT, 2025 pounds), MHCLG Live Table 125 (dwelling stock) and Demographia (Cox, 2026).
+            The main source is the ONS house price to workplace-based earnings ratio (existing dwellings), England and councils, 1997 to 2025. Mortgage rates are the Bank of England's quoted two-year fixed rate at 75% loan-to-value (IUMBV34). Prices and earnings are adjusted to 2025 pounds using the ONS consumer prices index (D7BT). Dwelling stock comes from MHCLG Live Table 125, international comparisons from Cox (2026), and council boundaries from a TopoJSON file (jhellingsdata/map-data). The notebook downloads the ONS Excel file, Bank of England CSV and ONS CPI JSON directly, so re-running it updates the charts. Live Table 125 and the Cox data are hosted on GitHub; the boundaries are linked directly.
         </p>
         <p>
-            Mortgage costs are modelled: a 25-year repayment mortgage for 75% of the median home, paid by one full-time earner on median workplace earnings, at each year's quoted rate, applied uniformly across councils. Chart 8 covers 295 councils; those merged since 2019 use their predecessors' totals, and the Isles of Scilly is excluded for lack of data. Stock change is not identical to net additional dwellings.
+            Mortgage costs are modelled as a 25-year repayment mortgage for 75% of the median home, paid by one full-time earner on median workplace earnings, at each year's quoted rate, applied uniformly across councils.
+        </p>
+        <p>
+            ONS earnings come from a sample survey, and Bank of England quoted rates are advertised, not necessarily what borrowers pay. The change in dwelling stock is not identical to net additional dwellings. The Isles of Scilly is excluded from charts 5, 6 and 8 for lack of data.
         </p>
         <table>
             <tr><th>Data</th><th>Source</th><th>How it is accessed</th></tr>
@@ -120,17 +123,26 @@
     <section>
         <h2 id="tools">Tools and challenges</h2>
         <p>
-            Data were cleaned in Python (pandas) and charted in Vega-Lite (Satyanarayan et al., 2017), whose sliders and buttons power the interactive charts. The main challenge was matching councils across boundary changes, solved by summing predecessor councils' figures.
+            I cleaned and analysed the data in Python (pandas) and built the charts in Vega-Lite (Satyanarayan et al., 2017), with sliders, buttons and tooltips. I used four analytical methods. First, I adjusted prices and earnings for CPI inflation, to 2025 pounds (chart 3). Second, I built a mortgage-cost counterfactual that holds the mortgage rate at its 2021 level, which separates price and earnings effects from interest-rate effects (chart 4). Third, I simulated the standard method's minimum housing need, scaling each council's ratio by that year's mortgage repayment relative to the 1997 to 2025 average (chart 6). Fourth, I regressed the change in the ratio on growth in homes, for all councils and within regions, reporting R² (chart 8).
+        </p>
+        <p>
+            Two challenges involved boundary changes. First, the eleven councils merged since 2019 had no earlier dwelling-stock figures. I summed their predecessor councils' dwelling stock, retaining all 295 current councils in chart 8. Second, nine councils created in the 2009 reorganisation, such as Cornwall and County Durham, have no dwelling-stock records before 2010. They entered the housing-need calculation only in 2010, causing an artificial jump. Starting chart 6 in 2010 gives a consistent panel.
         </p>
     </section>
 
     <section>
         <h2 id="conclusions">Conclusions</h2>
         <p>
-            For mortgage buyers, housing in England has not become more affordable since 2021, although the ratio fell from 8.9 to 7.5: a typical mortgage took 37% of median earnings in 2025, up from 32%. Cash buyers saw real prices fall 15% and the ratio fall; renters are not covered by these data. Because the standard method adjusts housing need by the ratio's five-year average, falling ratios will gradually lower calculated need even as mortgage costs rise. Can building more homes fix it? Not on its own, and not quickly. England has added fewer than 300,000 homes every year since 2002, and fell 558,800 short of the 2017 target in 2018 to 2025 (chart 7). Research finds that regulatory constraints on supply make house prices respond more strongly to local earnings (Hilber and Vermeulen, 2016). I am moderately confident that supply matters nationally over the long term. Chart 8 shows no clear council-level association, but association is not cause: prices reflect demand across wider markets, and building may be greatest where demand is strongest. I have low confidence that more local building improves local affordability.
+            For mortgage buyers, housing in England has not become more affordable since 2021, despite the ratio falling from 8.9 to 7.5. A typical mortgage took 37% of median earnings in 2025, up from 32% in 2021 (chart 4), and repayments rose as a share of earnings in 286 of 295 councils (chart 5). Cash buyers, in contrast, saw real prices fall 15%. Renters are not covered by these data.
         </p>
         <p>
-            These findings suggest two policy implications. Tracking affordability and setting local housing need should not only rely on the price-to-earnings ratio alone, as mortgage repayments moved the other way after 2021 (charts 4 and 5). Also, housebuilding targets are unlikely to ease affordability quickly, but persistent shortfalls and supply-constraint research still justify sustained long-run delivery.
+            Can building more homes fix it? Not quickly or on its own. England added fewer than 300,000 homes every year since 2002 and fell 558,800 short of the 2017 target in 2018 to 2025 (chart 7). Alongside research finding that regulatory supply constraints make house prices respond more strongly to local earnings (Hilber and Vermeulen, 2016), this gives moderate confidence that supply matters nationally over the long term. Chart 8, however, shows no clear link between council-level building and ratio changes. Association is not cause, and demand spans wider housing markets, so I have low confidence that local building improves local affordability.
+        </p>
+        <p>
+            For policy, relying on the ratio in monitoring and the standard method can misread affordability when borrowing costs rise. Even so, chart 6 shows that tying housing need to single-year mortgage rates creates sharp swings: simulated need rose by 118,000 homes between 2021 and 2023, while the 2021 to 2025 five-year averages stay close (358,000 against 349,000). A smoothed or combined indicator is therefore more sensible than a target linked to raw yearly rates. Housebuilding targets should be judged over the long term, not by short-run local ratios.
+        </p>
+        <p>
+            Further work could examine how many households actually hold mortgages and what share of household income they pay in practice, alongside renters and first-time buyers.
         </p>
     </section>
 
